@@ -72,6 +72,18 @@ public final class Evacuation {
         // An opaque mod component may hold a portable machine inventory or a captured block.
         for (var entry : stack.getComponentsPatch().entrySet()) {
             if (entry.getKey() == MekanismDataComponents.ATTACHED_ENERGY.get()) continue;
+            if (entry.getKey() == MekanismDataComponents.MODULE_CONTAINER.get()) {
+                var modules = stack.get(MekanismDataComponents.MODULE_CONTAINER);
+                if (modules != null) {
+                    for (var module : modules.modules()) {
+                        for (var config : module.getConfigs()) {
+                            var value = config.get();
+                            if (!(value instanceof Boolean || value instanceof Integer || value instanceof Enum<?>)) return true;
+                        }
+                    }
+                }
+                continue;
+            }
             if (entry.getValue().isPresent() && !BuiltInRegistries.DATA_COMPONENT_TYPE.getKey(entry.getKey())
                     .getNamespace().equals("minecraft")) return true;
         }

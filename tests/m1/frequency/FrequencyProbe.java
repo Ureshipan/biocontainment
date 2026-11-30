@@ -4,6 +4,9 @@ import static net.minecraft.commands.Commands.literal;
 import mekanism.api.Action;
 import mekanism.api.AutomationType;
 import mekanism.api.event.MekanismTeleportEvent;
+import mekanism.common.content.gear.ModuleContainer;
+import mekanism.common.registries.MekanismItems;
+import mekanism.common.registries.MekanismModules;
 import mekanism.common.tile.TileEntityQuantumEntangloporter;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
@@ -51,6 +54,14 @@ public final class FrequencyProbe {
         var delivered = output.extractItem(3, Action.EXECUTE, mode);
         System.out.printf("M1_FREQUENCY simReject=%d actualReject=%d remoteEmpty=%s legacyHeld=%s stoneRemainder=%d stoneReceived=%d finalEmpty=%s%n",
             simulated.getCount(), actual.getCount(), empty, legacy, remainder.getCount(), delivered.getCount(), output.isEmpty());
+        var suit = MekanismItems.MEKASUIT_BODYARMOR.asStack();
+        if (ModuleContainer.EMPTY.addModule(refuge.registryAccess(), suit, MekanismModules.ENERGY_UNIT, 1) != 1) {
+            throw new IllegalStateException("Could not install an energy unit");
+        }
+        var suitRemainder = input.insertItem(suit, Action.EXECUTE, mode);
+        var extractedSuit = output.extractItem(1, Action.EXECUTE, mode);
+        System.out.printf("M1_MODULE_SUIT accepted=%s deliveredUnchanged=%s%n",
+            suitRemainder.isEmpty(), ItemStack.matches(suit, extractedSuit));
         for (var destination : java.util.List.of(homeKey, Level.NETHER, Level.OVERWORLD)) {
             var teleport = new MekanismTeleportEvent.Teleporter(EntityType.COW.create(refuge), BlockPos.ZERO, destination, 1000);
             System.out.printf("M1_MACHINE_EVENT destination=%s canceled=%s%n",destination.location(),NeoForge.EVENT_BUS.post(teleport).isCanceled());

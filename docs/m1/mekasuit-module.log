@@ -1,0 +1,10 @@
+Before
+M1_FREQUENCY simReject=1 actualReject=1 remoteEmpty=true legacyHeld=true stoneRemainder=0 stoneReceived=3 finalEmpty=true
+M1_MODULE_SUIT accepted=false deliveredUnchanged=false
+After
+M1_FREQUENCY simReject=1 actualReject=1 remoteEmpty=true legacyHeld=true stoneRemainder=0 stoneReceived=3 finalEmpty=true
+M1_MODULE_SUIT accepted=true deliveredUnchanged=true
+M1_MACHINE_EVENT destination=lostcities:lostcity canceled=true
+M1_MACHINE_EVENT destination=minecraft:the_nether canceled=false
+M1_MACHINE_EVENT destination=minecraft:overworld canceled=false
+[00:26:41] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
