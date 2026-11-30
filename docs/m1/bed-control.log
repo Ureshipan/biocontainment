@@ -1,0 +1,4 @@
+WORLD {"levelId":"M0 MCTest Smoke (1)","name":"M0 MCTest Smoke","seed":"211248","state":"in-world","loadMs":6743}
+BED_CLICK {"block":"minecraft:red_bed","result":"CONSUME","consumesAction":true,"distance":2.093895891851546,"screenAfter":null,"screenChanged":false}
+BED_RESULT lostcities:lostcity null survival
+SAVED "title"
