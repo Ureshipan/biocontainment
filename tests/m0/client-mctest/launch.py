@@ -13,6 +13,7 @@ parser.add_argument('manifest_root', type=Path)
 parser.add_argument('assets', type=Path)
 parser.add_argument('mctest', type=Path)
 parser.add_argument('java', type=Path)
+parser.add_argument('--m1-adapter', type=Path, help='local build of the independent M1 adapter for integration tests')
 parser.add_argument('--port', type=int, default=25599)
 options = parser.parse_args()
 area = options.game_dir.resolve()
@@ -126,6 +127,9 @@ for entry in tomllib.loads(index_content.decode())['files']:
             raise SystemExit(f'SHA256 mismatch: {filename}')
     target = mods/filename
     link(artifact, target)
+if options.m1_adapter:
+    allowed_mods.add('biocontainment.jar')
+    link(options.m1_adapter.resolve(strict=True), mods/'biocontainment.jar')
 if {path.name for path in mods.iterdir()} - allowed_mods:
     raise SystemExit('Unexpected entries in the test profile mods directory')
 link(options.mctest, mods/'mctest-client.jar')

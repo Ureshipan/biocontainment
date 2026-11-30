@@ -56,7 +56,9 @@ try {
   await screenshot('m0-title');
   const world = await call('mc_world_create',{name:'M0 MCTest Smoke',seed:'211248',flat:true,structures:false,cheats:true,gamemode:'creative',timeoutMs:120_000},145_000);
   console.log('WORLD',contentText(world)[0]);
-  if (process.argv[3]) {
+  if (process.argv[3] === 'egg') {
+    await (await import('../../m1/egg.mjs')).testEgg(call);
+  } else if (process.argv[3]) {
     const expected = process.argv[3];
     if (!['lostcities:lostcity','minecraft:overworld'].includes(expected)) throw Error('Unknown expected bed destination');
     await (await import('../../m1/bed.mjs')).testBed(call,expected);
