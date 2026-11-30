@@ -1,3 +1,9 @@
 [autospawn]
 enabled = false
 respawnEnabled = false
+
+[general]
+moveWorldSpawn = false
+forceLoadFullRadius = false
+frontChunkLoading = false
+keepNexusLoaded = false

@@ -1,0 +1,6 @@
+PORTAL lostcities:lostcity end_portal => lostcities:lostcity
+PORTAL lostcities:lostcity nether_portal => lostcities:lostcity
+PORTAL minecraft:overworld nether_portal => minecraft:the_nether
+PORTAL minecraft:overworld end_portal => minecraft:the_end
+SAVED "title"
+[23:48:55] [Server thread/ERROR] [minecraft/EntityStorage]: An Entity type entity.minecraft.arrow has thrown an exception trying to write state. It will not persist. Report this to the mod author

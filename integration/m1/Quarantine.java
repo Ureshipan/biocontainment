@@ -19,6 +19,7 @@ import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
 import net.povstalec.sgjourney.common.events.custom.StargateEvent;
+import net.povstalec.sgjourney.common.events.custom.TransporterEvent;
 
 @Mod("biocontainment")
 public final class Quarantine {
@@ -30,11 +31,19 @@ public final class Quarantine {
     public Quarantine() {
         NeoForge.EVENT_BUS.addListener(this::beforeTravel);
         NeoForge.EVENT_BUS.addListener(this::beforeMachineTeleport);
+        NeoForge.EVENT_BUS.addListener(this::beforeRingConnection);
         NeoForge.EVENT_BUS.addListener(Evacuation::register);
         NeoForge.EVENT_BUS.addListener(this::beforeJoin);
         NeoForge.EVENT_BUS.addListener(this::beforeEffect);
         NeoForge.EVENT_BUS.addListener(this::beforeConversion);
         NeoForge.EVENT_BUS.addListener(this::beforeUse);
+    }
+
+    private void beforeRingConnection(TransporterEvent.Connect event) {
+        if (Homeworld.KEY.equals(event.getTransporter().getDimension())
+                != Homeworld.KEY.equals(event.getConnectedTransporter().getDimension())) {
+            event.setCanceled(true);
+        }
     }
 
     private void beforeMachineTeleport(MekanismTeleportEvent.GlobalTeleport event) {

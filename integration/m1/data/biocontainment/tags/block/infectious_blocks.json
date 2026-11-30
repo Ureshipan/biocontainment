@@ -7,6 +7,9 @@
     "#spore:underwater_blocks",
     "spore:hive_spawn",
     "spore:overgrown_spawner",
-    "spore:infested_cobblestone"
+    "spore:infested_cobblestone",
+    "spore:infested_bricks",
+    "spore:infested_stone_bricks",
+    "spore:rooted_mycelium"
   ]
 }

@@ -3,6 +3,6 @@
   "minVersion": "0.8",
   "package": "biocontainment.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["NexusCommandsMixin", "NexusEntityMixin", "NexusManagerMixin", "NexusSavedDataMixin", "ModEventsMixin", "StructureStateAccess", "ChunkMapMixin", "PlacedFeatureMixin", "LevelChunkMixin", "EntangloporterSlotMixin"],
+  "mixins": ["NexusCommandsMixin", "NexusEntityMixin", "NexusManagerMixin", "NexusSavedDataMixin", "ModEventsMixin", "StructureStateAccess", "ChunkMapMixin", "PlacedFeatureMixin", "LevelChunkMixin", "EntangloporterSlotMixin", "HomePortalMixin"],
   "injectors": {"defaultRequire": 1}
 }
