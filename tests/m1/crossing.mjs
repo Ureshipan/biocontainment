@@ -37,7 +37,6 @@ export async function testCrossing(call, worldId) {
     await call('mc_teleport',{x:5.5,y:213,z:front+0.5,yaw,pitch:0});
     await call('mc_keybind',{name:'forward',action:'hold',ticks:25});
     const result = await player();
-    console.log('WALK',JSON.stringify(result));
     if (result.dimension === city) {
       arrived = result;
       break;
@@ -46,6 +45,14 @@ export async function testCrossing(call, worldId) {
   assert.ok(arrived,'Player did not cross the active horizon');
   assert.equal(arrived.gamemode,'survival');
   console.log('CROSSED',arrived.dimension,arrived.gamemode,JSON.stringify(arrived.pos));
+  const grounded = await until(async () => {
+    const p = await player();
+    assert.equal(p.dimension,city);
+    assert.ok(p.health > 0,'Player died on arrival');
+    return Math.abs(p.pos.y - (await player()).pos.y) < 0.0001 &&
+      (await cmd('execute if entity @s[nbt={OnGround:1b}] run say LANDING_STABLE')).includes('LANDING_STABLE') && p;
+  }, 'living player on the landing surface');
+  console.log('LANDED',grounded.dimension,grounded.health,JSON.stringify(grounded.pos));
   await cmd('evacuate');
   const back=await until(async()=>{const p=await player();return p.dimension==='minecraft:overworld'&&p;},'evacuation after first entry');
   console.log('RETURNED',back.dimension,back.health);
