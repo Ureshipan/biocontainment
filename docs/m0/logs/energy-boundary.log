@@ -1,0 +1,19 @@
+entangle-large.log
+[21:44:24] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 280, 9 has the following block data: [{container: 0b, stored: 5500000000L}]
+[21:44:24] [Server thread/INFO] [minecraft/MinecraftServer]: 10, 230, 9 has the following block data: {current_redstone: 0, component_config: {eject0: 0b, config3: [I; 0, 0, 0, 0, 0, 0], eject3: 0b, config0: [I; 1, 1, 1, 1, 1, 1]}, x: 10, y: 230, z: 9, id: "mekanism:ultimate_energy_cube", redstone: 0b, control_type: 0}
+[21:44:24] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 40 tick(s)
+[21:44:28] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 280, 9 has the following block data: {current_redstone: 0, component_config: {eject0: 1b, config3: [I; 0, 0, 0, 0, 0, 0], eject3: 0b, config0: [I; 4, 4, 4, 4, 4, 4]}, x: 8, y: 280, z: 9, id: "mekanism:ultimate_energy_cube", redstone: 0b, control_type: 0}
+[21:44:28] [Server thread/INFO] [minecraft/MinecraftServer]: 10, 230, 9 has the following block data: [{container: 0b, stored: 5500000000L}]
+[21:44:29] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+entangle-bridge.log
+[21:45:59] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 40 tick(s)
+[21:46:03] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 280, 12 has the following block data: [{container: 0b, stored: 5500000000L}]
+[21:46:03] [Server thread/INFO] [minecraft/MinecraftServer]: 9, 280, 12 has the following block data: 0L
+[21:46:03] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 1 tick(s)
+[21:46:04] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 280, 12 has the following block data: [{container: 0b, stored: 131290885L}]
+[21:46:04] [Server thread/INFO] [minecraft/MinecraftServer]: 9, 280, 12 has the following block data: 2147483646L
+[21:46:04] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 2 tick(s)
+[21:46:05] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 280, 12 has the following block data: {current_redstone: 0, component_config: {eject0: 1b, config3: [I; 0, 0, 0, 0, 0, 0], eject3: 0b, config0: [I; 4, 4, 4, 4, 4, 4]}, x: 8, y: 280, z: 12, id: "mekanism:ultimate_energy_cube", redstone: 0b, control_type: 0}
+[21:46:05] [Server thread/INFO] [minecraft/MinecraftServer]: 9, 280, 12 has the following block data: 2200000000L
+[21:46:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

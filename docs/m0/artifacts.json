@@ -1,0 +1,523 @@
+[
+  {
+    "file": "nuclearsq-0.99.6.2-all.jar",
+    "project_id": 1803929,
+    "file_id": 9845443,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/sq-nuclear/files/9845443",
+    "sha256": "90822c3f47a1e052c81685dd324c2d3274c895c7d51cca12760ae43a5ac14779",
+    "license": "MIT",
+    "side": "both",
+    "dependencies": {
+      "nuclearsq": [
+        {
+          "modId": "neoforge",
+          "type": "required",
+          "versionRange": "[21.1.234,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "type": "required",
+          "versionRange": "[1.21.1]",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "geckolib",
+          "type": "required",
+          "versionRange": "[4.9.3,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "computercraft",
+          "type": "optional",
+          "versionRange": "[1.110,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "create",
+          "type": "optional",
+          "versionRange": "[6.0.0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "sablecompanion",
+          "type": "optional",
+          "versionRange": "[1.6.0,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mekanism",
+          "type": "optional",
+          "versionRange": "[10.7.0,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "powergrid",
+          "type": "optional",
+          "versionRange": "[0.6.0,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "sable",
+          "type": "optional",
+          "versionRange": "[2.0.0,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "0.99.6.2"
+    ],
+    "mod_id": "nuclearsq",
+    "source_commit": {
+      "url": "https://github.com/SideQuestServer/SQ-Nuclear/tree/b2f7138693fe1db3acea0ebd29ee8a911e587759",
+      "basis": "versioned export"
+    },
+    "embedded_jars": [
+      {
+        "identifier": {
+          "group": "dev.ryanhcode.sable-companion",
+          "artifact": "sable-companion-common-1.21.1"
+        },
+        "version": {
+          "range": "[1.6.0,)",
+          "artifactVersion": "1.6.0"
+        },
+        "path": "META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar",
+        "isObfuscated": false
+      }
+    ]
+  },
+  {
+    "file": "geckolib-neoforge-1.21.1-4.9.5.jar",
+    "project_id": 388172,
+    "file_id": 9843659,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9843659",
+    "sha256": "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca",
+    "license": "MIT",
+    "side": "both",
+    "dependencies": {
+      "geckolib": [
+        {
+          "modId": "neoforge",
+          "type": "required",
+          "versionRange": "[21.1.150,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "type": "required",
+          "versionRange": "[1.21,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "geckoanimfix",
+          "type": "incompatible",
+          "side": "BOTH"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "4.9.5"
+    ],
+    "mod_id": "geckolib",
+    "source_commit": {
+      "url": "https://github.com/bernie-g/geckolib/tree/37a2018f776ae1a75285ec07a0568418119f1b3a",
+      "basis": "matching branch version"
+    }
+  },
+  {
+    "file": "sgjourney-1.21.1-0.6.55.jar",
+    "project_id": 689083,
+    "file_id": 9764352,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/sgjourney/files/9764352",
+    "sha256": "29d33ea7c50c19c3ace84b9a812cab350ff9cbd9ff7805228cbfe70a370ad9e2",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License",
+    "side": "both",
+    "dependencies": {
+      "sgjourney": [
+        {
+          "modId": "neoforge",
+          "type": "required",
+          "versionRange": "[21.1.248,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "type": "required",
+          "versionRange": "[1.21.1, 1.22)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "computercraft",
+          "type": "optional",
+          "versionRange": "[1.113.1,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "stellarview",
+          "type": "optional",
+          "versionRange": "[0.5.2,0.6.0)",
+          "ordering": "AFTER",
+          "side": "CLIENT"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "0.6.55"
+    ],
+    "mod_id": "sgjourney",
+    "source_commit": {
+      "url": "https://github.com/Povstalec/StargateJourney/tree/5ff4554e4f69cca4faf2e6a60756ab54d4d58040",
+      "basis": "release tag"
+    }
+  },
+  {
+    "file": "lostcities-1.21-8.4.8.jar",
+    "project_id": 269024,
+    "file_id": 9730707,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/the-lost-cities/files/9730707",
+    "sha256": "b7de5c873f1b78612c862a711a3ce19c44d057bf9da4b81b5506c84fbe627b5b",
+    "license": "MIT License https://github.com/McJtyMods/LostCities/blob/1.21_neo/LICENSE",
+    "side": "both",
+    "dependencies": {
+      "lostcities": [
+        {
+          "modId": "neoforge",
+          "type": "required",
+          "versionRange": "[21.0,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "${file.jarVersion}"
+    ],
+    "mod_id": "lostcities",
+    "source_commit": {
+      "url": "https://github.com/McJtyMods/LostCities/tree/f51134688e33157c59ac5e8bf534c85c73ffb80d",
+      "basis": "matching branch version"
+    }
+  },
+  {
+    "file": "spore_1.21.1_2.2.0j_neo.jar",
+    "project_id": 678295,
+    "file_id": 8342823,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/fungal-infection-spore/files/8342823",
+    "sha256": "0cdb027eb53e6872bdb8de601dc52c176fcb6ddd33a0a2e20a66392937c3d5fe",
+    "license": "All Rights Reserved",
+    "side": "both",
+    "dependencies": {
+      "spore": [
+        {
+          "modId": "neoforge",
+          "type": "required",
+          "versionRange": "[21.1.212,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "type": "required",
+          "versionRange": "[1.21.1]",
+          "ordering": "NONE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "2.2.0j"
+    ],
+    "mod_id": "spore",
+    "source_commit": null
+  },
+  {
+    "file": "Infnexus-2.0.4-1.21.1.jar",
+    "project_id": 1543648,
+    "file_id": 8674335,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/fungal-infection-spore-infnexus/files/8674335",
+    "sha256": "ee80f0ee15ecd81007af5ac310fe248b6d3344a3560dd835f11f1a74fa7bb40d",
+    "license": "MIT",
+    "side": "both",
+    "dependencies": {
+      "infnexus": [
+        {
+          "modId": "neoforge",
+          "type": "required",
+          "versionRange": "[21.1.0,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "type": "required",
+          "versionRange": "[1.21.1,1.21.2)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "spore",
+          "type": "required",
+          "versionRange": "[2.2,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "2.0.4"
+    ],
+    "mod_id": "infnexus",
+    "source_commit": null,
+    "hosting_license": "All Rights Reserved",
+    "hosting_license_source": "https://www.curseforge.com/minecraft/mc-mods/fungal-infection-spore-infnexus/files/all"
+  },
+  {
+    "file": "defenseturrets-neoforge-1.21.1-1.3.0.jar",
+    "project_id": 1547729,
+    "file_id": 9169041,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/defenseturrets/files/9169041",
+    "sha256": "6df171dc2d669928924b16a5412c8f1494138cdbdf8cf26906ec0bf99a79a83d",
+    "license": "MIT",
+    "side": "both",
+    "dependencies": {
+      "defenseturrets": [
+        {
+          "modId": "neoforge",
+          "type": "required",
+          "versionRange": "[21.1.230,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "type": "required",
+          "versionRange": "[1.21.1,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "1.3.0"
+    ],
+    "mod_id": "defenseturrets",
+    "source_commit": null
+  },
+  {
+    "file": "Mekanism-1.21.1-10.7.19.85.jar",
+    "project_id": 268560,
+    "file_id": 7904058,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/mekanism/files/7904058",
+    "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+    "license": "MIT",
+    "side": "both",
+    "dependencies": {
+      "mekanism": [
+        {
+          "modId": "minecraft",
+          "type": "required",
+          "versionRange": "[1.21.1]",
+          "side": "BOTH"
+        },
+        {
+          "modId": "neoforge",
+          "type": "required",
+          "versionRange": "[21.1.194,)",
+          "side": "BOTH"
+        },
+        {
+          "modId": "jei",
+          "type": "optional",
+          "versionRange": "[19.19.0.219,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "appmek",
+          "type": "incompatible",
+          "reason": "Requires an update to support changes to Mekanism's Chemical API",
+          "versionRange": "[,1.6.0-alpha.2]",
+          "side": "BOTH"
+        },
+        {
+          "modId": "enderio_conduits_modded",
+          "type": "incompatible",
+          "reason": "Requires an update to support changes to Mekanism's Chemical API",
+          "versionRange": "[,6.0.24.351-nightly+d8261275]",
+          "side": "BOTH"
+        },
+        {
+          "modId": "laserio",
+          "type": "incompatible",
+          "reason": "Requires an update to support changes to Mekanism's Chemical API",
+          "versionRange": "[,1.9.9]",
+          "side": "BOTH"
+        },
+        {
+          "modId": "jaopca",
+          "type": "incompatible",
+          "reason": "Requires an update to support changes to Mekanism's Chemical API",
+          "versionRange": "[,5.0.1.2]",
+          "side": "BOTH"
+        },
+        {
+          "modId": "fissionrecipe",
+          "type": "incompatible",
+          "reason": "Requires an update to support changes to Mekanism's Chemical API",
+          "versionRange": "[,3.0.7]",
+          "side": "BOTH"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "10.7.19"
+    ],
+    "mod_id": "mekanism",
+    "source_commit": {
+      "url": "https://github.com/mekanism/Mekanism/tree/a00109e4856fd38b9c5b3dd7f22ce4a59cd65a80",
+      "basis": "release tag"
+    }
+  },
+  {
+    "file": "MekanismTools-1.21.1-10.7.19.85.jar",
+    "project_id": 268567,
+    "file_id": 7904062,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/mekanism-tools/files/7904062",
+    "sha256": "e1dbca7d70df150101da535f6ab4b165a2e402fde830d34df75b58d9aad24dd8",
+    "license": "MIT",
+    "side": "both",
+    "dependencies": {
+      "mekanismtools": [
+        {
+          "modId": "mekanism",
+          "type": "required",
+          "versionRange": "[10.7.19]",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "10.7.19"
+    ],
+    "mod_id": "mekanismtools",
+    "source_commit": {
+      "url": "https://github.com/mekanism/Mekanism/tree/a00109e4856fd38b9c5b3dd7f22ce4a59cd65a80",
+      "basis": "release tag"
+    }
+  },
+  {
+    "file": "MekanismWeapons-1.21.1-4.3.jar",
+    "project_id": 929829,
+    "file_id": 8951656,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/mekanism-weapons/files/8951656",
+    "sha256": "dec6bc7304856a2cb14efc7670f73436dd23fce65284aee456eb22716d164cde",
+    "license": "MIT",
+    "side": "both",
+    "dependencies": {
+      "mekaweapons": [
+        {
+          "modId": "neoforge",
+          "type": "required",
+          "versionRange": "[21.1.55,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "type": "required",
+          "versionRange": "[1.21.1]",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mekanism",
+          "type": "required",
+          "versionRange": "10.7.19.85",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "4.3"
+    ],
+    "mod_id": "mekaweapons",
+    "source_commit": {
+      "url": "https://github.com/omeranha/MekaWeapons/tree/b069f3e15237d2402117224680d353268819ae11",
+      "basis": "matching version before upstream fix"
+    }
+  },
+  {
+    "file": "mekanism_extra_modules-0.1.0-beta.3.jar",
+    "project_id": 1604167,
+    "file_id": 8873324,
+    "source": "https://www.curseforge.com/minecraft/mc-mods/mekanism-extra-modules/files/8873324",
+    "sha256": "e1dad061ae5ab9e066441ce6e0c59bcd1c1cf6efc364293edbfeb39774962537",
+    "license": "LGPL-3.0-or-later",
+    "side": "both",
+    "dependencies": {
+      "mekanism_extra_modules": [
+        {
+          "modId": "neoforge",
+          "type": "required",
+          "versionRange": "[21.1.0,21.2.0)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "type": "required",
+          "versionRange": "[1.21.1]",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mekanism",
+          "type": "required",
+          "versionRange": "[10.7.0,11.0.0)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mekanismtools",
+          "type": "required",
+          "versionRange": "[10.7.0,11.0.0)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "draconicevolution",
+          "type": "optional",
+          "versionRange": "[3.1.0,4.0.0)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        }
+      ]
+    },
+    "metadata_versions": [
+      "0.1.0-beta.3"
+    ],
+    "mod_id": "mekanism_extra_modules",
+    "source_commit": {
+      "url": "https://github.com/Lumysia/mekanism-extra-modules/tree/1548dd6f2d41906e845c626895cb35769a33a61e",
+      "basis": "release tag"
+    }
+  }
+]

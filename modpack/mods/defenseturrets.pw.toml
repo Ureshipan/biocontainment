@@ -1,0 +1,12 @@
+name = "Defense Turrets"
+filename = "defenseturrets-neoforge-1.21.1-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9169/41/defenseturrets-neoforge-1.21.1-1.3.0.jar"
+hash-format = "sha256"
+hash = "6df171dc2d669928924b16a5412c8f1494138cdbdf8cf26906ec0bf99a79a83d"
+
+[update.curseforge]
+file-id = 9169041
+project-id = 1547729

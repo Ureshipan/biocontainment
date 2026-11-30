@@ -1,0 +1,34 @@
+
+weapons-build.log
+> Task :jarJar NO-SOURCE
+> Task :compileJava
+> Task :test NO-SOURCE
+> Task :jar
+BUILD SUCCESSFUL in 4m 35s
+
+weapons-421.log
+		Mekanism: Weapons 4.2.1 (mekaweapons)
+		NeoForge 21.1.248 (neoforge)
+[21:35:46] [modloading-worker-0/INFO] [me.me.MekaWeapons/]: Loaded 'Mekanism: Weapons' module.
+[21:35:48] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:crushing/amethyst_dust
+[21:35:48] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:milling/amethyst_dust
+[21:35:48] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe farmersdelight:organic_compost_from_body_parts
+[21:35:48] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:pressing/compound_plate
+[21:35:48] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:mixing/compound
+[21:35:48] [main/INFO] [minecraft/RecipeManager]: Loaded 4425 recipes
+[21:36:11] [Server thread/INFO] [minecraft/DedicatedServer]: Done (20.196s)! For help, type "help"
+[21:36:37] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+[21:36:40] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+weapons-runtime.log
+		Mekanism: Weapons 4.3 (mekaweapons)
+		NeoForge 21.1.248 (neoforge)
+[21:35:54] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:crushing/amethyst_dust
+[21:35:54] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:milling/amethyst_dust
+[21:35:54] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe farmersdelight:organic_compost_from_body_parts
+[21:35:54] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:pressing/compound_plate
+[21:35:54] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:mixing/compound
+[21:35:54] [main/INFO] [minecraft/RecipeManager]: Loaded 4426 recipes
+[21:36:21] [Server thread/INFO] [minecraft/DedicatedServer]: Done (23.221s)! For help, type "help"
+[21:36:43] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+[21:36:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

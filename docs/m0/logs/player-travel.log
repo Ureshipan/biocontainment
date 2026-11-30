@@ -1,0 +1,42 @@
+[22:01:52] [Server thread/INFO] [minecraft/MinecraftServer]: Stellar update applied
+[22:01:52] [Server thread/INFO] [minecraft/MinecraftServer]: Address of Dimension lostcities:lostcity in Galaxy Milky Way is -3-7-11-15-19-23-
+[22:02:07] [Server thread/INFO] [minecraft/MinecraftServer]: Primary Stargate set
+[22:02:16] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[22:05:20] [server] Authenticated client joined at 5.5, 212.0, 14.5.
+[22:05:20] [Server thread/INFO] [minecraft/MinecraftServer]: [player] joined the game
+[22:05:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [[player]] M0_PLAYER_OVERWORLD
+[22:05:33] [Server thread/INFO] [minecraft/MinecraftServer]: [player] has the following entity data: [5.5d, 212.0d, 14.5d]
+[22:05:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [[player]] M0_PLAYER_LOSTCITY
+[22:06:06] [Server thread/INFO] [minecraft/MinecraftServer]: [player] has the following entity data: [5.721697739719923d, 212.0d, 15.489175508860065d]
+[22:06:06] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[22:06:07] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[22:06:20] [Server thread/INFO] [minecraft/MinecraftServer]: [player] has the following entity data: [5.721697739719923d, 212.0d, 15.489175508860065d]
+[22:06:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [[player]] M0_PLAYER_RETURNED
+[22:06:33] [Server thread/INFO] [minecraft/MinecraftServer]: [player] has the following entity data: [5.4377141294213445d, 212.0d, 16.603388291562055d]
+[22:06:49] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+
+Manual DHD dialing
+[22:08:20] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 212, 9 has the following block data: [I; 3, 7, 11, 15]
+[22:08:20] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 212, 9 has the following block data: 280000L
+[22:08:20] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0b
+[22:08:35] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 212, 9 has the following block data: [I;]
+[22:08:35] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 212, 9 has the following block data: 265000L
+[22:08:35] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0b
+[22:09:25] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 212, 9 has the following block data: [I; 3, 7, 11, 15, 19, 23]
+[22:09:25] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 212, 9 has the following block data: 235000L
+[22:09:25] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0b
+[22:09:25] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 2
+[22:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 212, 9 has the following block data: [I; 3, 7, 11, 15, 19, 23, 0]
+[22:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 212, 9 has the following block data: 225000L
+[22:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 1b
+[22:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 3
+[22:12:16] [Server thread/INFO] [minecraft/MinecraftServer]: Percentiles: P50: 2.6ms P95: 4.1ms P99: 6.3ms, sample: 100
+[22:30:56] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: <tester> lost connection: Disconnected
+[22:31:05] [Server thread/INFO] [minecraft/PlayerList]: <tester> logged in with entity id 872 at (6.994178967273789, 212.0, 10.043115904221256)
+[22:31:38] [Server thread/INFO] [minecraft/MinecraftServer]: <tester> has the following entity data: "minecraft:overworld"
+
+V01 visual inspection, second disposable server
+[22:11:34] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25592
+[22:11:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_VISUAL_READY
+[22:32:04] [Server thread/INFO] [minecraft/MinecraftServer]: <tester> joined the game
+[22:32:46] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: <tester> lost connection: Disconnected

@@ -1,0 +1,12 @@
+name = "Fungal Infection: Spore"
+filename = "spore_1.21.1_2.2.0j_neo.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8342/823/spore_1.21.1_2.2.0j_neo.jar"
+hash-format = "sha256"
+hash = "0cdb027eb53e6872bdb8de601dc52c176fcb6ddd33a0a2e20a66392937c3d5fe"
+
+[update.curseforge]
+file-id = 8342823
+project-id = 678295

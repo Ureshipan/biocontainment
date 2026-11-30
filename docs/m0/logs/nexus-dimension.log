@@ -1,0 +1,15 @@
+[21:31:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_NEXUS_CONTROL_OVERWORLD_CLEAR
+[21:31:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_NEXUS_CONTROL_LOSTCITY_CLEAR
+[21:31:50] [Server thread/INFO] [minecraft/MinecraftServer]: Nexus summoned at x=48 y=96 z=48.
+[21:31:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_NEXUS_AFTER_NATIVE_SUMMON_LOSTCITY_CLEAR
+[21:31:50] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Infection Nexus
+[21:31:52] [Server thread/INFO] [minecraft/MinecraftServer]: Nexus #1 at (48,96,48): phase=I state=ACTIVE points=0/100 (total 0/500) age=12t
+[21:31:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+Read-only check after clean shutdown, entity-region r.0.0.mca, chunk [3,3]:
+minecraft:overworld        infnexus:nexus=1 m0_manual_lostcity=0
+lostcities:lostcity       infnexus:nexus=1 m0_manual_lostcity=1
+
+Follow-up after a restart: a 1200-tick sprint finished with the Lost Cities chunk force-loaded.
+The entity selector returned no data during the sprint. Its saved entity record remained in
+Lost Cities, chunk [3,3], with nx_age=0 and empty growth frontier after shutdown.

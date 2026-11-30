@@ -1,0 +1,60 @@
+[autospawn]
+	#Spawn the world's first Nexus automatically, shortly after the world
+	#is first loaded.
+	enabled = true
+	#Ticks after a world is first loaded before the automatic Nexus
+	#appears. The default is five minutes, so a new world is not an
+	#outbreak before anyone has found a tree.
+	# Default: 6000
+	# Range: 0 ~ 10000000
+	delayTicks = 6000
+	#Bring the infection back some time after a Nexus is destroyed, so
+	#killing it buys a reprieve rather than ending the threat. Off by
+	#default: a destroyed Nexus staying destroyed is the normal game.
+	#
+	#Whatever the last Nexus infected stays infected either way - the
+	#ground is not cleaned up, and clearing it is the players' problem.
+	respawnEnabled = false
+	#Ticks after a Nexus dies before the next one appears.
+	#24000 ticks is one Minecraft day, so the default 120000 is five days.
+	# Default: 120000
+	# Range: 1200 ~ 100000000
+	respawnDelayTicks = 120000
+	#Extra random ticks added to the delay, rolled per respawn, so the
+	#return is not on a schedule players can set a clock by. 0 disables.
+	# Default: 48000
+	# Range: 0 ~ 100000000
+	respawnDelayExtraTicks = 48000
+	#Respawn on the spot where the last Nexus died. When false the new
+	#one appears at world spawn instead, the same place autospawn uses.
+	respawnAtDeathSite = true
+	#How many times the infection may come back. 0 means no limit.
+	#Counts respawns only, not the first Nexus.
+	# Default: 0
+	# Range: 0 ~ 1000
+	respawnMax = 0
+	#Only respawn while at least one player is within this many blocks
+	#of the chosen spot, so the infection returns where somebody will
+	#actually meet it. 0 respawns regardless of who is around.
+	# Default: 0
+	# Range: 0 ~ 100000
+	respawnPlayerRange = 0
+
+[cdu]
+	#Active CDUs within cduRadius needed to make the Nexus vulnerable.
+	#
+	#This is how the Nexus is beaten. It is invulnerable and self-healing
+	#until the ring is up, so the fight is a construction problem first
+	#and a damage problem second: build and fuel this many of Spore's
+	#CDUs close enough to it, while it hunts and besieges you for doing
+	#so. A CDU that runs out of fuel, or that hostile Spore mobs have
+	#infested, does not count.
+	# Default: 4
+	# Range: 1 ~ 64
+	cduNeeded = 4
+	#How close a CDU has to be to count towards cduNeeded. Measured as a
+	#cube around the Nexus, so a CDU placed on a diagonal counts at the
+	#same distance as one placed on an axis.
+	# Default: 20
+	# Range: 2 ~ 64
+	cduRadius = 20

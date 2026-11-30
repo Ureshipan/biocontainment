@@ -1,0 +1,220 @@
+M0 F02 | seed 211248 | one explicitly forced chunk at a time | no clients
+[22:17:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_BEGIN
+[22:17:40] [Server thread/INFO] [minecraft/MinecraftServer]: The time is 626
+[22:17:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_00
+[22:17:50] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [512, 512] in lostcities:lostcity to be force loaded
+[22:17:50] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [512, 512] in lostcities:lostcity for force loading
+[22:17:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_01
+[22:17:54] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [515, 512] in lostcities:lostcity to be force loaded
+[22:17:54] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 14079ms or 281 ticks behind
+[22:18:00] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [515, 512] in lostcities:lostcity for force loading
+[22:18:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_02
+[22:18:02] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [518, 512] in lostcities:lostcity to be force loaded
+[22:18:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [518, 512] in lostcities:lostcity for force loading
+[22:18:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_03
+[22:18:10] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [521, 512] in lostcities:lostcity to be force loaded
+[22:18:20] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [521, 512] in lostcities:lostcity for force loading
+[22:18:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_04
+[22:18:20] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [524, 512] in lostcities:lostcity to be force loaded
+[22:18:24] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2897ms or 57 ticks behind
+[22:18:30] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [524, 512] in lostcities:lostcity for force loading
+[22:18:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_05
+[22:18:30] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [527, 512] in lostcities:lostcity to be force loaded
+[22:18:40] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [527, 512] in lostcities:lostcity for force loading
+[22:18:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_06
+[22:18:40] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [530, 512] in lostcities:lostcity to be force loaded
+[22:18:50] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [530, 512] in lostcities:lostcity for force loading
+[22:18:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_07
+[22:18:50] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [533, 512] in lostcities:lostcity to be force loaded
+[22:18:54] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2001ms or 40 ticks behind
+[22:19:00] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [533, 512] in lostcities:lostcity for force loading
+[22:19:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_08
+[22:19:01] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [536, 512] in lostcities:lostcity to be force loaded
+[22:19:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [536, 512] in lostcities:lostcity for force loading
+[22:19:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_09
+[22:19:10] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [539, 512] in lostcities:lostcity to be force loaded
+[22:19:20] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [539, 512] in lostcities:lostcity for force loading
+[22:19:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_10
+[22:19:20] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [542, 512] in lostcities:lostcity to be force loaded
+[22:19:23] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2229ms or 44 ticks behind
+[22:19:30] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [542, 512] in lostcities:lostcity for force loading
+[22:19:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_11
+[22:19:30] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [545, 512] in lostcities:lostcity to be force loaded
+[22:19:40] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [545, 512] in lostcities:lostcity for force loading
+[22:19:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_12
+[22:19:40] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [548, 512] in lostcities:lostcity to be force loaded
+[22:19:50] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [548, 512] in lostcities:lostcity for force loading
+[22:19:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_13
+[22:19:50] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [551, 512] in lostcities:lostcity to be force loaded
+[22:20:00] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [551, 512] in lostcities:lostcity for force loading
+[22:20:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_14
+[22:20:00] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [554, 512] in lostcities:lostcity to be force loaded
+[22:20:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [554, 512] in lostcities:lostcity for force loading
+[22:20:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_15
+[22:20:11] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [557, 512] in lostcities:lostcity to be force loaded
+[22:20:17] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3344ms or 66 ticks behind
+[22:20:20] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [557, 512] in lostcities:lostcity for force loading
+[22:20:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_16
+[22:20:21] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [560, 512] in lostcities:lostcity to be force loaded
+[22:20:30] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [560, 512] in lostcities:lostcity for force loading
+[22:20:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_17
+[22:20:30] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [563, 512] in lostcities:lostcity to be force loaded
+[22:20:40] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [563, 512] in lostcities:lostcity for force loading
+[22:20:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_18
+[22:20:41] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [566, 512] in lostcities:lostcity to be force loaded
+[22:20:50] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [566, 512] in lostcities:lostcity for force loading
+[22:20:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_19
+[22:20:50] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [569, 512] in lostcities:lostcity to be force loaded
+[22:21:00] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [569, 512] in lostcities:lostcity for force loading
+[22:21:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_20
+[22:21:00] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [572, 512] in lostcities:lostcity to be force loaded
+[22:21:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [572, 512] in lostcities:lostcity for force loading
+[22:21:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_21
+[22:21:11] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [575, 512] in lostcities:lostcity to be force loaded
+[22:21:20] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [575, 512] in lostcities:lostcity for force loading
+[22:21:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_22
+[22:21:20] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [578, 512] in lostcities:lostcity to be force loaded
+[22:21:23] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2194ms or 43 ticks behind
+[22:21:30] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [578, 512] in lostcities:lostcity for force loading
+[22:21:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_23
+[22:21:30] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [581, 512] in lostcities:lostcity to be force loaded
+[22:21:40] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [581, 512] in lostcities:lostcity for force loading
+[22:21:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_24
+[22:21:40] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [584, 512] in lostcities:lostcity to be force loaded
+[22:21:50] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [584, 512] in lostcities:lostcity for force loading
+[22:21:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_25
+[22:21:50] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [587, 512] in lostcities:lostcity to be force loaded
+[22:21:54] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2362ms or 47 ticks behind
+[22:22:02] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [587, 512] in lostcities:lostcity for force loading
+[22:22:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_26
+[22:22:02] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [590, 512] in lostcities:lostcity to be force loaded
+[22:22:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [590, 512] in lostcities:lostcity for force loading
+[22:22:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_27
+[22:22:11] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [593, 512] in lostcities:lostcity to be force loaded
+[22:22:20] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [593, 512] in lostcities:lostcity for force loading
+[22:22:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_28
+[22:22:21] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [596, 512] in lostcities:lostcity to be force loaded
+[22:22:24] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2816ms or 56 ticks behind
+[22:22:30] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [596, 512] in lostcities:lostcity for force loading
+[22:22:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_29
+[22:22:30] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [599, 512] in lostcities:lostcity to be force loaded
+[22:22:40] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [599, 512] in lostcities:lostcity for force loading
+[22:22:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_30
+[22:22:40] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [602, 512] in lostcities:lostcity to be force loaded
+[22:22:50] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [602, 512] in lostcities:lostcity for force loading
+[22:22:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_31
+[22:22:51] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [605, 512] in lostcities:lostcity to be force loaded
+[22:23:00] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [605, 512] in lostcities:lostcity for force loading
+[22:23:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_32
+[22:23:01] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [608, 512] in lostcities:lostcity to be force loaded
+[22:23:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [608, 512] in lostcities:lostcity for force loading
+[22:23:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_33
+[22:23:11] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [611, 512] in lostcities:lostcity to be force loaded
+[22:23:20] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [611, 512] in lostcities:lostcity for force loading
+[22:23:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_34
+[22:23:21] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [614, 512] in lostcities:lostcity to be force loaded
+[22:23:30] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [614, 512] in lostcities:lostcity for force loading
+[22:23:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_35
+[22:23:31] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [617, 512] in lostcities:lostcity to be force loaded
+[22:23:40] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [617, 512] in lostcities:lostcity for force loading
+[22:23:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_36
+[22:23:41] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [620, 512] in lostcities:lostcity to be force loaded
+[22:23:50] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [620, 512] in lostcities:lostcity for force loading
+[22:23:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_37
+[22:23:51] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [623, 512] in lostcities:lostcity to be force loaded
+[22:24:00] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [623, 512] in lostcities:lostcity for force loading
+[22:24:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_38
+[22:24:01] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [626, 512] in lostcities:lostcity to be force loaded
+[22:24:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [626, 512] in lostcities:lostcity for force loading
+[22:24:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_39
+[22:24:11] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [629, 512] in lostcities:lostcity to be force loaded
+[22:24:20] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [629, 512] in lostcities:lostcity for force loading
+[22:24:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_40
+[22:24:21] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [632, 512] in lostcities:lostcity to be force loaded
+[22:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [632, 512] in lostcities:lostcity for force loading
+[22:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_41
+[22:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [635, 512] in lostcities:lostcity to be force loaded
+[22:24:40] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [635, 512] in lostcities:lostcity for force loading
+[22:24:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_42
+[22:24:40] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [638, 512] in lostcities:lostcity to be force loaded
+[22:24:50] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [638, 512] in lostcities:lostcity for force loading
+[22:24:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_43
+[22:24:50] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [641, 512] in lostcities:lostcity to be force loaded
+[22:25:00] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [641, 512] in lostcities:lostcity for force loading
+[22:25:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_44
+[22:25:00] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [644, 512] in lostcities:lostcity to be force loaded
+[22:25:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [644, 512] in lostcities:lostcity for force loading
+[22:25:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_45
+[22:25:10] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [647, 512] in lostcities:lostcity to be force loaded
+[22:25:20] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [647, 512] in lostcities:lostcity for force loading
+[22:25:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_46
+[22:25:20] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [650, 512] in lostcities:lostcity to be force loaded
+[22:25:23] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2554ms or 51 ticks behind
+[22:25:30] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [650, 512] in lostcities:lostcity for force loading
+[22:25:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_47
+[22:25:30] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [653, 512] in lostcities:lostcity to be force loaded
+[22:25:40] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [653, 512] in lostcities:lostcity for force loading
+[22:25:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_48
+[22:25:40] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [656, 512] in lostcities:lostcity to be force loaded
+[22:25:50] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [656, 512] in lostcities:lostcity for force loading
+[22:25:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_49
+[22:25:50] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [659, 512] in lostcities:lostcity to be force loaded
+[22:26:00] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [659, 512] in lostcities:lostcity for force loading
+[22:26:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_50
+[22:26:00] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [662, 512] in lostcities:lostcity to be force loaded
+[22:26:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [662, 512] in lostcities:lostcity for force loading
+[22:26:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_51
+[22:26:10] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [665, 512] in lostcities:lostcity to be force loaded
+[22:26:20] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [665, 512] in lostcities:lostcity for force loading
+[22:26:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_52
+[22:26:20] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [668, 512] in lostcities:lostcity to be force loaded
+[22:26:30] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [668, 512] in lostcities:lostcity for force loading
+[22:26:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_53
+[22:26:30] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [671, 512] in lostcities:lostcity to be force loaded
+[22:26:40] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [671, 512] in lostcities:lostcity for force loading
+[22:26:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_54
+[22:26:40] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [674, 512] in lostcities:lostcity to be force loaded
+[22:26:50] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [674, 512] in lostcities:lostcity for force loading
+[22:26:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_55
+[22:26:50] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [677, 512] in lostcities:lostcity to be force loaded
+[22:27:00] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [677, 512] in lostcities:lostcity for force loading
+[22:27:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_56
+[22:27:00] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [680, 512] in lostcities:lostcity to be force loaded
+[22:27:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [680, 512] in lostcities:lostcity for force loading
+[22:27:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_57
+[22:27:10] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [683, 512] in lostcities:lostcity to be force loaded
+[22:27:20] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [683, 512] in lostcities:lostcity for force loading
+[22:27:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_58
+[22:27:20] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [686, 512] in lostcities:lostcity to be force loaded
+[22:27:30] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [686, 512] in lostcities:lostcity for force loading
+[22:27:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_CHUNK_59
+[22:27:30] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [689, 512] in lostcities:lostcity to be force loaded
+[22:27:40] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [689, 512] in lostcities:lostcity for force loading
+[22:27:40] [Server thread/INFO] [minecraft/MinecraftServer]: The time is 11941
+[22:27:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_WORLDGEN_END
+[22:27:40] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+Heap via jcmd GC.heap_info. Format: elapsed_seconds, committed_KiB, used_KiB
+0,2271232,1737778
+60,2271232,1522684
+120,2271232,1642612
+180,2271232,862169
+240,2271232,1725567
+300,2271232,1484903
+360,2271232,1899064
+420,2271232,1918033
+480,2271232,2000079
+540,2271232,1486708
+
+Vanilla 10-second perf snapshots. Chunk rows are all tracked entries, including inaccessible ones.
+snapshot,profile_ticks,tracked_chunk_rows,full,ticking,entity_ticking,forced_tickets
+2026-11-30_22_18_24,218,729,7,3,1,1
+2026-11-30_22_19_23,218,729,7,3,1,1
+2026-11-30_22_20_23,149,729,7,3,1,1
+2026-11-30_22_21_23,227,729,7,3,1,1
+2026-11-30_22_22_24,200,729,7,3,1,1
+2026-11-30_22_23_23,228,729,7,3,1,1
+2026-11-30_22_24_23,201,729,7,3,1,1
+2026-11-30_22_25_23,213,729,7,3,1,1
+2026-11-30_22_26_22,200,729,7,3,1,1
+2026-11-30_22_27_22,200,729,7,3,1,1

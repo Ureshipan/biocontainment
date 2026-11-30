@@ -1,0 +1,45 @@
+entangle.log
+[21:41:05] [Server thread/INFO] [minecraft/MinecraftServer]: No chunks were marked for force loading
+[21:41:05] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 0] in lostcities:lostcity to be force loaded
+[21:41:12] [Server thread/INFO] [minecraft/MinecraftServer]: That position is out of this world!
+[21:41:12] [Server thread/INFO] [minecraft/MinecraftServer]: That position is out of this world!
+[21:41:13] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 933 ticks per second, or 1.07 ms per tick
+[21:41:23] [Server thread/INFO] [minecraft/MinecraftServer]: 9, 280, 5 has the following block data: {component_config: {config2: [I; 0, 0, 0, 0, 0, 0], eject0: 0b, config3: [I; 0, 0, 0, 0, 0, 0], config4: [I; 0, 0, 0, 0, 0, 0], eject3: 0b, eject4: 0b, config0: [I; 1, 1, 1, 1, 1, 1], eject1: 0b, config1: [I; 0, 0, 0, 0, 0, 0], eject2: 0b}, x: 9, y: 280, z: 5, id: "mekanism:quantum_entangloporter", redstone: 0b, component_frequency: {Inventory: {owner: [I; 1, 2, 3, 4], security_mode: "public", name: "m0-fe-test"}}, control_type: 0}
+[21:41:23] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 280, 5 has the following block data: {capsule: {components: {"minecraft:damage": 5}, count: 1, id: "nuclearsq:plutonium_capsule_sqc"}, x: 8, y: 280, z: 5, id: "nuclearsq:rtg", age: 0}
+[21:41:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[21:41:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+Saved NBT data.freq_list[0].energy: 26878125 J
+
+entangle-resume.log
+[21:41:54] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 40 tick(s)
+[21:41:58] [Server thread/INFO] [minecraft/MinecraftServer]: 10, 230, 5 has the following block data: [{container: 0b, stored: 26878125L}]
+[21:42:01] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 539 ticks per second, or 1.85 ms per tick
+[21:42:02] [Server thread/INFO] [minecraft/MinecraftServer]: 10, 230, 5 has the following block data: [{container: 0b, stored: 53846250L}]
+[21:42:02] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [0, 0] in lostcities:lostcity for force loading
+[21:42:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_RECEIVER_UNLOADED
+[21:42:16] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 1975 ticks per second, or 0.51 ms per tick
+[21:42:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_RECEIVER_STILL_UNLOADED
+[21:42:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[21:42:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+Saved NBT data.freq_list[0].energy: 26990570 J
+
+entangle-reload.log
+[21:42:48] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [0, 0] in Overworld for force loading
+[21:43:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_SOURCE_UNLOADED
+[21:43:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_RECEIVER_UNLOADED_AT_RESTART
+[21:43:02] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 0] in lostcities:lostcity to be force loaded
+[21:43:09] [Server thread/INFO] [minecraft/MinecraftServer]: 10, 230, 5 has the following block data: [{container: 0b, stored: 80836820L}]
+[21:43:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_SOURCE_STILL_UNLOADED
+[21:43:10] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [0, 0] in lostcities:lostcity for force loading
+[21:43:10] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 0] in Overworld to be force loaded
+[21:43:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_RECEIVER_UNLOADED_FOR_CAP
+[21:43:24] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 280, 5 has the following block data: [{container: 0b, stored: 256000000L}]
+[21:43:24] [Server thread/INFO] [minecraft/MinecraftServer]: 10, 280, 5 has the following block data: [{container: 0b, stored: 256000000L}]
+[21:43:25] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 1668 ticks per second, or 0.60 ms per tick
+[21:43:25] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 280, 5 has the following block data: [{container: 0b, stored: 128000000L}]
+[21:43:25] [Server thread/INFO] [minecraft/MinecraftServer]: 10, 280, 5 has the following block data: [{container: 0b, stored: 128000000L}]
+[21:43:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_RECEIVER_STILL_UNLOADED_FOR_CAP
+[21:43:25] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [0, 0] in Overworld for force loading
+[21:43:25] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[21:43:26] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+Saved NBT data.freq_list[0].energy: 256000000 J

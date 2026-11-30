@@ -1,0 +1,65 @@
+0 20670:
+ garbage-first heap   total 1361920K, used 1034276K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 121 young (247808K), 12 survivors (24576K)
+ Metaspace       used 149175K, committed 150784K, reserved 1179648K
+  class space    used 25866K, committed 26560K, reserved 1048576K
+
+60 20670:
+ garbage-first heap   total 1361920K, used 1069092K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 138 young (282624K), 12 survivors (24576K)
+ Metaspace       used 149180K, committed 150784K, reserved 1179648K
+  class space    used 25867K, committed 26560K, reserved 1048576K
+
+120 20670:
+ garbage-first heap   total 1361920K, used 1103908K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 155 young (317440K), 12 survivors (24576K)
+ Metaspace       used 149186K, committed 150784K, reserved 1179648K
+  class space    used 25867K, committed 26560K, reserved 1048576K
+
+180 20670:
+ garbage-first heap   total 1361920K, used 1139748K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 173 young (354304K), 12 survivors (24576K)
+ Metaspace       used 149226K, committed 150912K, reserved 1179648K
+  class space    used 25869K, committed 26624K, reserved 1048576K
+
+240 20670:
+ garbage-first heap   total 1361920K, used 1172519K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 189 young (387072K), 12 survivors (24576K)
+ Metaspace       used 149236K, committed 150912K, reserved 1179648K
+  class space    used 25869K, committed 26624K, reserved 1048576K
+
+300 20670:
+ garbage-first heap   total 1361920K, used 1208356K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 206 young (421888K), 12 survivors (24576K)
+ Metaspace       used 149262K, committed 150912K, reserved 1179648K
+  class space    used 25869K, committed 26624K, reserved 1048576K
+
+360 20670:
+ garbage-first heap   total 1361920K, used 1242148K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 223 young (456704K), 12 survivors (24576K)
+ Metaspace       used 149318K, committed 150976K, reserved 1179648K
+  class space    used 25869K, committed 26624K, reserved 1048576K
+
+420 20670:
+ garbage-first heap   total 1361920K, used 1275940K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 239 young (489472K), 12 survivors (24576K)
+ Metaspace       used 149333K, committed 150976K, reserved 1179648K
+  class space    used 25869K, committed 26624K, reserved 1048576K
+
+480 20670:
+ garbage-first heap   total 1361920K, used 810795K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 12 young (24576K), 2 survivors (4096K)
+ Metaspace       used 149341K, committed 150976K, reserved 1179648K
+  class space    used 25869K, committed 26624K, reserved 1048576K
+
+540 20670:
+ garbage-first heap   total 1361920K, used 845611K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 29 young (59392K), 2 survivors (4096K)
+ Metaspace       used 149348K, committed 150976K, reserved 1179648K
+  class space    used 25869K, committed 26624K, reserved 1048576K
+
+600 20670:
+ garbage-first heap   total 1361920K, used 880427K [0x000000070be00000, 0x0000000800000000)
+  region size 2048K, 46 young (94208K), 2 survivors (4096K)
+ Metaspace       used 149366K, committed 151040K, reserved 1179648K
+  class space    used 25869K, committed 26624K, reserved 1048576K

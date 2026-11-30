@@ -1,0 +1,10 @@
+{
+  "name": "M0 Homeworld",
+  "point_of_origin": "sgjourney:terra",
+  "symbols": "sgjourney:terra",
+  "symbol_prefix": 1,
+  "extragalactic_address": {"symbols": [3, 7, 11, 15, 19, 23, 27], "randomizable": false},
+  "galactic_addresses": {
+    "sgjourney:milky_way": {"address": {"symbols": [3, 7, 11, 15, 19, 23], "randomizable": false}}
+  }
+}

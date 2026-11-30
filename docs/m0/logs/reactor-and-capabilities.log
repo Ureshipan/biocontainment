@@ -1,0 +1,23 @@
+reactor-runtime.log
+M0_REACTOR_BUILT Test build primary placed. hull 15, 100, 0; drive 15, 125, 13; sg 7, 100, 18; pump 6, 100, 8; emc 37, 100, 12; intake 44, 100, 25; treat 39, 100, 36; sep -7, 100, 13; tur -10, 101, 5; akku -13, 100, -8; Rod target is 0. forced=32
+M0_REACTOR_FILL formed=true coldWater=25400 battery=0 turbineFormed=true
+M0_REACTOR_SAMPLE_START totalFE=7536584 batteryFE=5976584 turbineFE=0 turbineSteam=285 reactorPower=198
+M0_REACTOR_SAMPLE_END ticks=1200 totalFE=74183360 batteryFE=64000000 turbineFE=8623360 grossFE=86663168 minGross=71424 maxGross=73216 minSteam=279 netStorageFE=66646776 batteryDeltaFE=58023416 dryTicks=0 maxHeatPct=0 reactorPower=194 measuredSPT=9.155689825E-4
+[21:51:56] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 755 ticks per second, or 1.32 ms per tick
+[21:51:58] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+reactor-export.log
+M0_REACTOR_BUILT Test build primary placed. hull 15, 100, 0; drive 15, 125, 13; sg 7, 100, 18; pump 6, 100, 8; emc 37, 100, 12; intake 44, 100, 25; treat 39, 100, 36; sep -7, 100, 13; tur -10, 101, 5; akku -13, 100, -8; Rod target is 0. forced=32
+M0_REACTOR_FILL formed=true coldWater=25400 battery=0 turbineFormed=true
+M0_REACTOR_EXPORT connectedFE=0
+M0_REACTOR_SAMPLE_START totalFE=7536584 batteryFE=5976584 turbineFE=0 turbineSteam=285 reactorPower=198
+M0_REACTOR_SAMPLE_END ticks=1200 totalFE=21569218 batteryFE=20009218 turbineFE=0 grossFE=86663168 minGross=71424 maxGross=73216 minSteam=279 netStorageFE=14032634 batteryDeltaFE=14032634 exportedFE=53293312 netWithExportFE=67325946 dryTicks=0 maxHeatPct=0 reactorPower=194 measuredSPT=7.099757583333334E-4
+[21:54:47] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 761 ticks per second, or 1.31 ms per tick
+[21:54:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+reactor-followup.log
+M0_FE Mekanism_cube PASS initial=0 simIn=12000 afterSimIn=0 in=12000 afterIn=12000 simOut=12000 afterSimOut=12000 out=12000 end=0
+M0_FE Stargate_DHD PASS initial=0 simIn=12000 afterSimIn=0 in=12000 afterIn=12000 simOut=0 afterSimOut=12000 out=0 end=12000
+M0_CRAFT PASS recipe=mekanism:teleportation_core output=mekanism:teleportation_core count=1
+M0_CRAFT PASS recipe=mekanism:quantum_entangloporter output=mekanism:quantum_entangloporter count=1
+[21:55:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

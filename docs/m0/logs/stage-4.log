@@ -1,0 +1,10 @@
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.248 (neoforge)
+[21:07:25] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:crushing/amethyst_dust
+[21:07:25] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:milling/amethyst_dust
+[21:07:25] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe farmersdelight:organic_compost_from_body_parts
+[21:07:25] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:pressing/compound_plate
+[21:07:25] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe create:mixing/compound
+[21:07:29] [Server thread/INFO] [minecraft/DedicatedServer]: Done (2.723s)! For help, type "help"
+[21:07:29] [Server thread/INFO] [minecraft/MinecraftServer]: There are 3 data pack(s) enabled: [vanilla (built-in)], [mod_data], [file/homeworld (world)]
+[21:07:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

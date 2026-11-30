@@ -1,0 +1,12 @@
+name = "Mekanism Extra Modules"
+filename = "mekanism_extra_modules-0.1.0-beta.3.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8873/324/mekanism_extra_modules-0.1.0-beta.3.jar"
+hash-format = "sha256"
+hash = "e1dad061ae5ab9e066441ce6e0c59bcd1c1cf6efc364293edbfeb39774962537"
+
+[update.curseforge]
+file-id = 8873324
+project-id = 1604167

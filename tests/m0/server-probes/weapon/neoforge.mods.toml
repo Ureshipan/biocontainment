@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="m0weaponprobe"
+version="0.0.1"
+displayName="M0 Weapon Probe"
+[[dependencies.m0weaponprobe]]
+modId="mekanism"
+type="required"
+versionRange="[10.7.19]"
+ordering="AFTER"
+side="SERVER"

@@ -1,0 +1,99 @@
+package m0feprobe;
+
+import java.util.ArrayList;
+import java.util.List;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.crafting.CraftingInput;
+import net.minecraft.world.item.crafting.RecipeType;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.capabilities.Capabilities;
+import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.energy.IEnergyStorage;
+import net.neoforged.neoforge.event.RegisterCommandsEvent;
+
+import static net.minecraft.commands.Commands.literal;
+
+@Mod("m0feprobe")
+public final class CapabilityProbe {
+    public CapabilityProbe() {
+        NeoForge.EVENT_BUS.addListener(this::register);
+    }
+
+    private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m0capabilities")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> {
+                try {
+                    return run(context.getSource().getLevel());
+                } catch (RuntimeException error) {
+                    System.out.println("M0_FE_FIXTURE_ERROR " + error);
+                    return 0;
+                }
+            }));
+    }
+
+    private static int run(ServerLevel level) {
+        IEnergyStorage cube = requireEnergy(level, new BlockPos(8, 280, 5));
+        IEnergyStorage dhd = requireEnergy(level, new BlockPos(9, 280, 5));
+        verify("Mekanism_cube", cube, 12000);
+        verify("Stargate_DHD", dhd, 12000);
+
+        String pearl = "minecraft:ender_pearl", gold = "minecraft:gold_ingot";
+        String diamond = "minecraft:diamond", alloy = "mekanism:alloy_atomic";
+        String core = "mekanism:teleportation_core", ingot = "mekanism:ingot_refined_obsidian";
+        String circuit = "mekanism:ultimate_control_circuit";
+        ItemStack producedCore = craft(level, List.of(pearl, alloy, pearl, gold, diamond, gold, pearl, alloy, pearl), core);
+        if (!producedCore.isEmpty()) {
+            craft(level, List.of(ingot, circuit, ingot, alloy, core, alloy, ingot, circuit, ingot),
+                "mekanism:quantum_entangloporter");
+        }
+        return 1;
+    }
+
+    private static IEnergyStorage requireEnergy(ServerLevel level, BlockPos pos) {
+        IEnergyStorage found = Capabilities.EnergyStorage.BLOCK.getCapability(level, pos, null, null, Direction.WEST);
+        if (found == null) throw new IllegalStateException("M0 capability missing at " + pos);
+        return found;
+    }
+
+    private static void verify(String name, IEnergyStorage storage, int amount) {
+        int initial = storage.getEnergyStored();
+        int predictedReceive = storage.receiveEnergy(amount, true);
+        int afterSimReceive = storage.getEnergyStored();
+        int received = storage.receiveEnergy(amount, false);
+        int afterReceive = storage.getEnergyStored();
+        int predictedExtract = storage.extractEnergy(amount, true);
+        int afterSimExtract = storage.getEnergyStored();
+        int extracted = storage.extractEnergy(amount, false);
+        int end = storage.getEnergyStored();
+
+        boolean pass = predictedReceive == amount && predictedReceive == received
+            && afterSimReceive == initial && afterReceive == initial + received
+            && predictedExtract == (storage.canExtract() ? amount : 0) && predictedExtract == extracted
+            && afterSimExtract == afterReceive && end == afterReceive - extracted;
+        System.out.printf("M0_FE %s %s initial=%d simIn=%d afterSimIn=%d in=%d afterIn=%d simOut=%d afterSimOut=%d out=%d end=%d%n",
+            name, pass ? "PASS" : "FAIL", initial, predictedReceive, afterSimReceive, received,
+            afterReceive, predictedExtract, afterSimExtract, extracted, end);
+    }
+
+    private static ItemStack craft(ServerLevel level, List<String> ids, String wanted) {
+        var items = new ArrayList<ItemStack>();
+        for (String id : ids) {
+            items.add(new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse(id))));
+        }
+        CraftingInput input = CraftingInput.of(3, 3, items);
+        var match = level.getRecipeManager().getRecipeFor(RecipeType.CRAFTING, input, level);
+        ItemStack output = match.map(holder -> holder.value().assemble(input, level.registryAccess())).orElse(ItemStack.EMPTY);
+        String outputId = BuiltInRegistries.ITEM.getKey(output.getItem()).toString();
+        System.out.printf("M0_CRAFT %s recipe=%s output=%s count=%d%n",
+            wanted.equals(outputId) && output.getCount() == 1 ? "PASS" : "FAIL",
+            match.map(holder -> holder.id().toString()).orElse("<none>"),
+            outputId, output.getCount());
+        return output;
+    }
+}

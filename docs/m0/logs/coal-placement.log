@@ -1,0 +1,5 @@
+M0 R03 | experimental headless kit placement, seed 211248 | no power measurement
+[22:32:56] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 0] in Overworld to be force loaded
+[22:32:56] [Server thread/INFO] [minecraft/MinecraftServer]: M0 coal generator footprint is blocked at [BlockPos{x=7, y=272, z=5}, BlockPos{x=6, y=272, z=5}, BlockPos{x=5, y=272, z=5}, BlockPos{x=7, y=272, z=4}, BlockPos{x=6, y=272, z=4}, BlockPos{x=5, y=272, z=4}, BlockPos{x=7, y=272, z=3}, BlockPos{x=6, y=272, z=3}, BlockPos{x=5, y=272, z=3}, BlockPos{x=6, y=273, z=4}, BlockPos{x=6, y=273, z=3}, BlockPos{x=5, y=273, z=3}, BlockPos{x=5, y=274, z=3}, BlockPos{x=7, y=273, z=5}, BlockPos{x=7, y=273, z=4}, BlockPos{x=7, y=273, z=3}, BlockPos{x=7, y=274, z=5}, BlockPos{x=7, y=274, z=4}, BlockPos{x=6, y=273, z=5}, BlockPos{x=6, y=274, z=5}, BlockPos{x=6, y=274, z=4}, BlockPos{x=5, y=273, z=5}, BlockPos{x=5, y=273, z=4}]
+[22:32:57] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 740 ticks per second, or 1.35 ms per tick
+[22:32:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

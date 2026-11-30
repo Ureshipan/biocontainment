@@ -1,0 +1,18 @@
+[21:59:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_CDU_ZERO
+[21:59:06] [Server thread/INFO] [minecraft/MinecraftServer]:   infected=117 frontier=155 defenders=0 cdus=0 hunters=0
+[21:59:06] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 600.0f
+[21:59:06] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 600.0f
+[21:59:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_CDU_THREE
+[21:59:12] [Server thread/INFO] [minecraft/MinecraftServer]:   infected=118 frontier=155 defenders=0 cdus=3 hunters=0
+[21:59:12] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 600.0f
+[21:59:12] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 600.0f
+[21:59:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_CDU_FOUR
+[21:59:18] [Server thread/INFO] [minecraft/MinecraftServer]:   infected=118 frontier=155 defenders=0 cdus=4 hunters=0
+[21:59:18] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 600.0f
+[21:59:18] [Server thread/INFO] [minecraft/MinecraftServer]: Applied 10.0 damage to Infection Nexus
+[21:59:18] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 590.0f
+[21:59:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_CDU_DEPLETED
+[21:59:24] [Server thread/INFO] [minecraft/MinecraftServer]:   infected=273 frontier=206 defenders=0 cdus=3 hunters=0
+[21:59:24] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 600.0f
+[21:59:24] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 600.0f
+[21:59:25] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

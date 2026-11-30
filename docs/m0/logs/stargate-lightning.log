@@ -1,0 +1,11 @@
+lightning-default.log
+[22:03:37] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 280, 10 has the following block data: 0L
+[22:03:37] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Lightning Bolt
+[22:03:37] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 280, 10 has the following block data: 100000L
+[22:03:37] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+lightning-disabled.log
+[22:04:50] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 280, 10 has the following block data: 0L
+[22:04:50] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Lightning Bolt
+[22:04:50] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 280, 10 has the following block data: 0L
+[22:04:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

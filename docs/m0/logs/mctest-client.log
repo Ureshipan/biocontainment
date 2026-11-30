@@ -1,0 +1,15 @@
+M0 V01 | MCTest QA client | 1.21.1 / NeoForge 21.1.248 / Java 21
+[23:08:55] [modloading-worker-0/INFO] [MCTest/]: MCTest client init on NeoForge (production)
+[23:08:55] [modloading-worker-0/INFO] [MCTest/]: MCTest control server listening on ws://127.0.0.1:25599/
+[23:09:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[23:09:21] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+DISCOVER 76 tools
+TITLE {"state":"title","screen":{"class":"net.minecraft.client.gui.screens.AccessibilityOnboardingScreen","simpleName":"AccessibilityOnboardingScreen","title":"Welcome to Minecraft!\n\nWould you like to enable the Narrator or visit the Accessibility Settings?"},"version":"1.21.1","loader":"NeoForge","loaderVersion":"21.1.248"}
+SCREENSHOT m0-title screenshots/m0-title.png 458034 bytes
+WORLD {"levelId":"M0 MCTest Smoke (1)","name":"M0 MCTest Smoke","seed":"211248","state":"in-world","loadMs":6508}
+INPUT {"screenBefore":null,"screenAfter":null,"screenChanged":false,"key":"key.keyboard.e","heldKeys":[],"modifiersDown":{"shift":false,"ctrl":false,"alt":false}}
+INVENTORY {"class":"net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen","simpleName":"CreativeModeInventoryScreen","title":""}
+SCREENSHOT m0-inventory screenshots/m0-inventory.png 183694 bytes
+DHD {"class":"net.povstalec.sgjourney.client.screens.dhd.MilkyWayDHDScreen","simpleName":"MilkyWayDHDScreen","title":"Dial Home Device"}
+SCREENSHOT m0-dhd screenshots/m0-dhd.png 322771 bytes
+SAVED "title"

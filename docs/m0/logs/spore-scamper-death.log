@@ -1,0 +1,25 @@
+M0 I03 | seed 211248 | five disposable sites, no AI, generic damage
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Scamper
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Scamper has the following entity data: 25.0f
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Scamper
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Scamper has the following entity data: 25.0f
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Scamper
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Scamper has the following entity data: 25.0f
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Scamper
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Scamper has the following entity data: 25.0f
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Scamper
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Scamper has the following entity data: 25.0f
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_DEATH_BEFORE
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Applied 100.0 damage to Scamper
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Applied 100.0 damage to Scamper
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Applied 100.0 damage to Scamper
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Applied 100.0 damage to Scamper
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Applied 100.0 damage to Scamper
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 764 ticks per second, or 1.31 ms per tick
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_DEATH_CLEAR_AFTER_ow
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_DEATH_CLEAR_AFTER_nether
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_DEATH_CLEAR_AFTER_end
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_DEATH_CLEAR_AFTER_gate
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_DEATH_CLEAR_AFTER_home
+[22:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_DEATH_END
+[22:50:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

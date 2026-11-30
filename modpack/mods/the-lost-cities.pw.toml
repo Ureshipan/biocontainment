@@ -1,0 +1,12 @@
+name = "The Lost Cities"
+filename = "lostcities-1.21-8.4.8.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9730/707/lostcities-1.21-8.4.8.jar"
+hash-format = "sha256"
+hash = "b7de5c873f1b78612c862a711a3ce19c44d057bf9da4b81b5506c84fbe627b5b"
+
+[update.curseforge]
+file-id = 9730707
+project-id = 269024

@@ -1,0 +1,16 @@
+["Mob Evolutions and Infection System".Infections]
+		#Default true
+		"Should the player be infected on death?" = true
+		"Mobs and their infected counterparts" = ["minecraft:zombie|spore:inf_human", "minecraft:zombie_villager|spore:inf_diseased_villager", "minecraft:husk|spore:inf_husk", "minecraft:drowned|spore:inf_drowned", "minecraft:pillager|spore:inf_pillager", "minecraft:villager|spore:inf_villager", "guardvillagers:guard|spore:inf_villager", "recruits:recruit|spore:inf_villager", "recruits:bowman|spore:inf_villager", "recruits:recruit_shieldman|spore:inf_villager", "recruits:nomad|spore:inf_villager", "recruits:horseman|spore:inf_villager", "minecraft:witch|spore:inf_witch", "minecraft:wandering_trader|spore:inf_wanderer", "minecraft:evoker|spore:inf_evoker", "minecraft:vindicator|spore:inf_vindicator", "hunterillager:hunterillager|spore:inf_vindicator", "roamers:roamer|spore:inf_player", "roamers:bandit|spore:inf_player"]
+
+[Spawns]
+	#Default false
+	"Should mobs be also able to spawn in daytime?" = false
+	#Default 40
+	MobCap = 40
+	#Default minecraft:is_overworld
+	"Dictates in what biome the infected spawn" = ["minecraft:is_overworld"]
+	#Default c:is_cold,minecraft:deep_dark
+	"Dictates in what biome the infected will NOT spawn" = ["c:is_cold", "minecraft:deep_dark"]
+	"mob|weight|minimum|maximum" = ["spore:inf_human|80|2|5", "spore:inf_drowned|10|1|2", "spore:inf_pillager|40|1|3", "spore:inf_villager|70|1|3", "spore:inf_player|20|1|2", "spore:inf_wanderer|25|1|2", "spore:inf_witch|25|1|2", "spore:inf_diseased_villager|10|1|2"]
+	"Mobs that spawn in laboratory type structures" = ["spore:inf_hazmat|70|2|5", "spore:saugling|15|1|2", "spore:inebriater|30|2|3", "spore:chemist|30|2|3", "spore:conductor|30|2|3", "spore:inf_player|20|1|2", "spore:plagued|15|1|2", "spore:lacerator|20|1|3", "spore:biobloob|10|1|2"]

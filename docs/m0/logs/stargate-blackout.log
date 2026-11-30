@@ -1,0 +1,81 @@
+M0 P05 | seed 211248 | NeoForge 21.1.248 | stock 11 JAR | disposable profile copies with no players
+
+p05-blackout.log
+[22:37:37] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25594
+[22:37:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_BLACKOUT
+[22:37:48] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:37:48] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:37:48] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Invalid Address (No Region with this Address found)
+[22:37:48] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Not enough power (100.0 kFE required)
+[22:37:48] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0b
+[22:37:48] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0b
+[22:37:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_RECOVERY
+[22:37:50] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 500000L
+[22:37:50] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 100000L
+[22:37:50] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[22:38:02] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 1b
+[22:38:02] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: -1b
+[22:38:02] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 388000L
+[22:38:02] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 150000L
+[22:38:02] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[22:38:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+p05-verified-check.log | two_way_wormholes=CREATIVE_ONLY | reverse_wormhole_kills=true
+[22:41:19] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25594
+[22:41:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_REMOVE_DHD minecraft:overworld 8 212 9
+[22:41:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_REMOVE_DHD lostcities:lostcity 8 212 9
+[22:41:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_BLACKOUT
+[22:41:34] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:34] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:34] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Not enough power (100.0 kFE required)
+[22:41:34] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Not enough power (100.0 kFE required)
+[22:41:34] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0b
+[22:41:34] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0b
+[22:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_IDLE_CHECK
+[22:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_RECOVERY
+[22:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 500000L
+[22:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[22:41:50] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Cow to 5.300000, 213.700000, 18.200000
+[22:41:50] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Cow to 5.700000, 213.700000, 16.800000
+[22:41:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Cow] M0_P05_COW m0_blackout_far lostcities:lostcity
+[22:41:52] [Server thread/INFO] [minecraft/MinecraftServer]: Cow has the following entity data: 10.0f
+[22:41:52] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 1b
+[22:41:52] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: -1b
+[22:41:52] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 385500L
+[22:41:52] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:52] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[22:41:52] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+p05-two-way-check.log | two_way_wormholes=ENABLED | reverse_wormhole_kills=true
+[22:41:19] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25595
+[22:41:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_REMOVE_DHD minecraft:overworld 8 212 9
+[22:41:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_REMOVE_DHD lostcities:lostcity 8 212 9
+[22:41:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_BLACKOUT
+[22:41:35] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:35] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:35] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Not enough power (100.0 kFE required)
+[22:41:35] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Not enough power (100.0 kFE required)
+[22:41:35] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0b
+[22:41:35] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0b
+[22:41:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_IDLE_CHECK
+[22:41:39] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:39] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_P05_RECOVERY
+[22:41:39] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 500000L
+[22:41:39] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:39] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[22:41:51] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Cow to 5.300000, 213.700000, 18.200000
+[22:41:51] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Cow to 5.700000, 213.700000, 16.800000
+[22:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Cow] M0_P05_COW m0_blackout_near minecraft:overworld
+[22:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: Cow has the following entity data: 10.0f
+[22:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Cow] M0_P05_COW m0_blackout_far lostcities:lostcity
+[22:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: Cow has the following entity data: 10.0f
+[22:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 1b
+[22:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: -1b
+[22:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 385500L
+[22:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[22:41:53] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

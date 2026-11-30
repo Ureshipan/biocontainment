@@ -1,0 +1,12 @@
+name = "GeckoLib"
+filename = "geckolib-neoforge-1.21.1-4.9.5.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9843/659/geckolib-neoforge-1.21.1-4.9.5.jar"
+hash-format = "sha256"
+hash = "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca"
+
+[update.curseforge]
+file-id = 9843659
+project-id = 388172

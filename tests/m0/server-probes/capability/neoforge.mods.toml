@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="m0feprobe"
+version="0.0.1"
+displayName="M0 Capability Probe"

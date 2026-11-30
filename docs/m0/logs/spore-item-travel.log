@@ -1,0 +1,13 @@
+M0 I04 | seed 211248 | native dropped items over Stargate
+[22:47:13] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[22:47:24] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Infested Cobblestone to 5.100000, 213.700000, 18.200000
+[22:47:24] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Mound to 5.500000, 213.700000, 18.200000
+[22:47:24] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Stone to 5.900000, 213.700000, 18.200000
+[22:47:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Infested Cobblestone] M0_I04 infected_block minecraft:overworld
+[22:47:25] [Server thread/INFO] [minecraft/MinecraftServer]: Infested Cobblestone has the following entity data: {count: 1, id: "spore:infested_cobblestone"}
+[22:47:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Mound] M0_I04 mound_egg minecraft:overworld
+[22:47:25] [Server thread/INFO] [minecraft/MinecraftServer]: Mound has the following entity data: {count: 1, id: "spore:mound_spawnegg"}
+[22:47:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Stone] M0_I04 control minecraft:overworld
+[22:47:25] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {count: 1, id: "minecraft:stone"}
+[22:47:25] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[22:47:25] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

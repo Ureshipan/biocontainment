@@ -1,0 +1,233 @@
+
+bench.log
+[21:08:28] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[21:08:30] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[21:08:31] [Server thread/INFO] [minecraft/MinecraftServer]: Address of Dimension lostcities:lostcity in Galaxy Milky Way is -3-7-11-15-19-23-
+[21:08:31] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 0] in Overworld to be force loaded
+[21:08:31] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 2, 240, 2
+[21:08:31] [Server thread/INFO] [minecraft/MinecraftServer]: 2, 240, 2 has the following block data: {current_redstone: 0, component_config: {eject0: 0b, config3: [I; 0, 0, 0, 0, 0, 0], eject3: 0b, config0: [I; 0, 0, 0, 0, 0, 0]}, x: 2, y: 240, z: 2, id: "mekanism:ultimate_energy_cube", redstone: 0b, control_type: 0}
+[21:08:31] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 1, 240, 2
+[21:08:31] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 1, 241, 2
+[21:08:31] [Server thread/INFO] [minecraft/MinecraftServer]: Modified block data of 1, 240, 2
+[21:08:31] [Server thread/INFO] [minecraft/MinecraftServer]: Started 10 second performance profiling run (use '/perf stop' to stop early)
+[21:08:41] [Server thread/INFO] [minecraft/MinecraftServer]: Stopped performance profiling after 10.01 second(s) and 202 tick(s) (20.17 tick(s) per second)
+[21:08:42] [IO-Worker-3/INFO] [minecraft/MinecraftServer]: Created debug report in 2026-11-30_21_08_42-m0-test-1_21_1.zip
+[21:08:43] [Server thread/INFO] [minecraft/MinecraftServer]: The game is frozen
+[21:08:43] [Server thread/INFO] [minecraft/MinecraftServer]: 2, 240, 2 has the following block data: {current_redstone: 0, component_config: {eject0: 0b, config3: [I; 0, 0, 0, 0, 0, 0], eject3: 0b, config0: [I; 0, 0, 0, 0, 0, 0]}, x: 2, y: 240, z: 2, id: "mekanism:ultimate_energy_cube", redstone: 0b, control_type: 0}
+[21:08:43] [Server thread/INFO] [minecraft/MinecraftServer]: 1, 240, 2 has the following block data: {capsule: {components: {"minecraft:damage": 1}, count: 1, id: "nuclearsq:plutonium_capsule_sqc"}, x: 1, y: 240, z: 2, id: "nuclearsq:rtg", age: 4}
+[21:08:43] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 0, 240, 2
+[21:08:43] [Server thread/INFO] [minecraft/MinecraftServer]: 0, 240, 2 has the following block data: {address: [I;], crystal_inventory: {Size: 9, Items: []}, energy_inventory: {Size: 2, Items: []}, is_center_button_engaged: 0b, x: 0, y: 240, z: 2, id: "sgjourney:milky_way_dhd", energy: 0L}
+[21:08:43] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 20 tick(s)
+[21:08:47] [Server thread/INFO] [minecraft/MinecraftServer]: 0, 240, 2 has the following block data: {address: [I;], crystal_inventory: {Size: 9, Items: []}, energy_inventory: {Size: 2, Items: []}, is_center_button_engaged: 0b, x: 0, y: 240, z: 2, id: "sgjourney:milky_way_dhd", energy: 179940L}
+[21:08:47] [Server thread/INFO] [minecraft/MinecraftServer]: 2, 240, 2 has the following block data: {current_redstone: 0, component_config: {eject0: 0b, config3: [I; 0, 0, 0, 0, 0, 0], eject3: 0b, config0: [I; 0, 0, 0, 0, 0, 0]}, x: 2, y: 240, z: 2, id: "mekanism:ultimate_energy_cube", redstone: 0b, control_type: 0}
+[21:08:56] [Server thread/INFO] [minecraft/MinecraftServer]: Modified block data of 2, 240, 2
+[21:08:56] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 0, 240, 2
+[21:08:56] [Server thread/INFO] [minecraft/MinecraftServer]: Modified block data of 1, 240, 2
+[21:08:56] [Server thread/INFO] [minecraft/MinecraftServer]: The game is sprinting
+[21:08:57] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 5461 ticks per second, or 0.18 ms per tick
+[21:09:05] [Server thread/INFO] [minecraft/MinecraftServer]: 2, 240, 2 has the following block data: {energy_containers: [{container: 0b, stored: 26974810L}], current_redstone: 2, component_config: {eject0: 0b, config3: [I; 1, 1, 1, 1, 1, 1], eject3: 0b, config0: [I; 1, 1, 1, 1, 1, 1]}, x: 2, y: 240, z: 2, id: "mekanism:ultimate_energy_cube", redstone: 0b, control_type: 0}
+[21:09:05] [Server thread/INFO] [minecraft/MinecraftServer]: No Stargates could be located in Dimension lostcities:lostcity
+[21:09:09] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 0] in lostcities:lostcity to be force loaded
+[21:09:22] [Server thread/INFO] [minecraft/MinecraftServer]: Loaded template "sgjourney:stargate/milky_way/terra_stargate" at 0, 210, 0
+[21:09:22] [Server thread/INFO] [minecraft/MinecraftServer]: Loaded template "sgjourney:stargate/milky_way/terra_stargate" at 0, 210, 0
+[21:09:22] [Server thread/INFO] [minecraft/MinecraftServer]: No Stargates could be located in Dimension lostcities:lostcity
+[21:09:22] [Server thread/INFO] [minecraft/MinecraftServer]: Stargates in Dimension minecraft:overworld
+[21:09:22] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:09:22] [Server thread/INFO] [minecraft/MinecraftServer]: -12-11-34-30-35-8-33-23-0- [X: -762.5 Y: 43.28125 Z: -458.5]
+[21:09:22] [Server thread/INFO] [minecraft/MinecraftServer]: -8-32-31-13-3-18-34-24-0- [X: 655.5 Y: 50.5 Z: 1013.5]
+[21:09:22] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:09:22] [Server thread/INFO] [minecraft/MinecraftServer]: Address of Dimension minecraft:overworld in Galaxy Milky Way is -27-25-4-35-10-28-
+[21:09:22] [Server thread/INFO] [minecraft/MinecraftServer]: The game is sprinting
+[21:09:23] [Server thread/INFO] [minecraft/MinecraftServer]: Something has awoken at the heart of the world.
+[21:09:25] [Server thread/INFO] [co.in.InfNexus/]: [Infnexus] world spawn moved to 676,88,-401 - 750 blocks from the Nexus at 32,-16
+[21:09:26] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 1750 ticks per second, or 0.57 ms per tick
+[21:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: No Stargates could be located in Dimension lostcities:lostcity
+[21:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: Stargates in Dimension minecraft:overworld
+[21:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: -12-11-34-30-35-8-33-23-0- [X: -762.5 Y: 43.28125 Z: -458.5]
+[21:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: -8-32-31-13-3-18-34-24-0- [X: 655.5 Y: 50.5 Z: 1013.5]
+[21:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_NEXUS_IN_OVERWORLD
+[21:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: Started 10 second performance profiling run (use '/perf stop' to stop early)
+[21:09:48] [Server thread/INFO] [minecraft/MinecraftServer]: Stopped performance profiling after 10.02 second(s) and 201 tick(s) (20.07 tick(s) per second)
+[21:09:49] [IO-Worker-6/INFO] [minecraft/MinecraftServer]: Created debug report in 2026-11-30_21_09_49-m0-test-1_21_1.zip
+[21:09:53] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 8, 245, 8
+[21:09:53] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 8, 245, 8
+[21:10:06] [Server thread/INFO] [minecraft/MinecraftServer]: No Stargates could be located in Dimension lostcities:lostcity
+[21:10:06] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 245, 8 has the following block data: {restrict_network: 0b, address: [I;], cover_blocks: {}, iris_progress: 0s, rotation: 0, blacklist: {}, iris_inventory: {Size: 1, Items: []}, whitelist: {}, connection_state: 0b, times_opened: 0, 9_chevron_address: [I;], encoded_symbols: [I;], filter_type: 0, variant: "sgjourney:empty", x: 8, y: 245, z: 8, id: "sgjourney:milky_way_stargate", energy: 0L}
+[21:10:06] [Server thread/INFO] [minecraft/MinecraftServer]: Stargates in Dimension minecraft:overworld
+[21:10:06] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:10:06] [Server thread/INFO] [minecraft/MinecraftServer]: -12-11-34-30-35-8-33-23-0- [X: -762.5 Y: 43.28125 Z: -458.5]
+[21:10:06] [Server thread/INFO] [minecraft/MinecraftServer]: -8-32-31-13-3-18-34-24-0- [X: 655.5 Y: 50.5 Z: 1013.5]
+[21:10:06] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:10:42] [Server thread/INFO] [minecraft/MinecraftServer]: The game is frozen
+[21:10:42] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 18000
+[21:10:42] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 27 block(s)
+[21:10:42] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Zombie
+[21:10:42] [Server thread/INFO] [minecraft/MinecraftServer]: Zombie has the following entity data: 20.0f
+[21:10:42] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 40 tick(s)
+[21:10:49] [Server thread/INFO] [minecraft/MinecraftServer]: Zombie has the following entity data: 20.0f
+[21:10:49] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 6, 249, 5
+[21:10:49] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 40 tick(s)
+[21:10:55] [Server thread/INFO] [minecraft/MinecraftServer]: No entity was found
+[21:10:55] [Server thread/INFO] [minecraft/MinecraftServer]: 6, 249, 5 has the following block data: {rotationPitch: 0.006249913f, rotationYaw: 1.5707964f, FriendlyRules: {ProtectOwnerTeam: 1b, ProtectAllTamed: 0b, ProtectVillagers: 1b, ProtectOwnerTamed: 1b, ProtectWhitelistedTamed: 1b, ProtectBabies: 1b, ProtectNamed: 0b, ProtectIronGolems: 1b}, TargetHostile: 1b, TargetNeutral: 0b, TargetPlayers: 0b, x: 6, y: 249, PlayerWhitelist: [], z: 5, id: "defenseturrets:laser_turret", EntityTypeWhitelist: []}
+[21:10:55] [Server thread/INFO] [minecraft/MinecraftServer]: There is no structure with type "sgjourney:terra_stargate"
+[21:11:01] [Server thread/INFO] [minecraft/MinecraftServer]: Generated structure "sgjourney:stargate/milky_way/terra_stargate" at 8, 200, 8
+[21:11:01] [Server thread/INFO] [minecraft/MinecraftServer]: No Stargates could be located in Dimension lostcities:lostcity
+[21:11:10] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 8731ms or 174 ticks behind
+[21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: Stargates in Dimension lostcities:lostcity
+[21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: -3-13-21-31-34-35-14-9-0- [X: 5.5 Y: 31.5 Z: 17.5]
+[21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [0, 0] in Overworld for force loading
+[21:11:14] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [0, 0] in lostcities:lostcity for force loading
+
+return.log
+[21:11:47] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[21:11:49] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[21:11:50] [Server thread/INFO] [minecraft/MinecraftServer]: An unexpected error occurred trying to execute that command
+[21:11:50] [Server thread/INFO] [minecraft/MinecraftServer]: An unexpected error occurred trying to execute that command
+[21:12:12] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 1] in lostcities:lostcity to be force loaded
+[21:12:12] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [-48, -29] in Overworld to be force loaded
+[21:12:12] [Server thread/INFO] [minecraft/MinecraftServer]: Address of Dimension lostcities:lostcity in Galaxy Milky Way is -3-7-11-15-19-23-
+[21:12:18] [Server thread/INFO] [minecraft/MinecraftServer]: Stargates in Dimension lostcities:lostcity
+[21:12:18] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:12:18] [Server thread/INFO] [minecraft/MinecraftServer]: -17-11-24-23-9-19-28-8-0- [X: 5.5 Y: 214.5 Z: 17.5]
+[21:12:18] [Server thread/INFO] [minecraft/MinecraftServer]: -3-13-21-31-34-35-14-9-0- [X: 5.5 Y: 31.5 Z: 17.5]
+[21:12:18] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:12:18] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Local Stargate is obstructed
+[21:12:37] [Server thread/INFO] [minecraft/MinecraftServer]: No chunks were marked for force loading
+[21:12:37] [Server thread/INFO] [minecraft/MinecraftServer]: Stargates in Dimension minecraft:overworld
+[21:12:37] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:12:37] [Server thread/INFO] [minecraft/MinecraftServer]: -12-11-34-30-35-8-33-23-0- [X: -762.5 Y: 43.28125 Z: -458.5]
+[21:12:37] [Server thread/INFO] [minecraft/MinecraftServer]: -8-32-31-13-3-18-34-24-0- [X: 655.5 Y: 50.5 Z: 1013.5]
+[21:12:37] [Server thread/INFO] [minecraft/MinecraftServer]: -------------------------
+[21:12:37] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[21:12:37] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 150000L
+[21:12:46] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: {dhd_pos: [I; -3, 1, 8], restrict_network: 0b, address: [I;], cover_blocks: {}, iris_progress: 0s, rotation: 0, blacklist: {}, iris_inventory: {Size: 1, Items: []}, whitelist: {}, connection_state: 0b, point_of_origin: "sgjourney:empty", times_opened: 0, symbols: "sgjourney:empty", 9_chevron_address: [I;], encoded_symbols: [I;], filter_type: 0, variant: "sgjourney:empty", x: 5, y: 211, z: 17, id: "sgjourney:milky_way_stargate", generation_step: 2b, energy: 0L}
+[21:12:47] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[21:12:47] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: {cover_blocks: {}, iris_progress: 0s, iris_inventory: {Size: 1, Items: []}, connection_state: 1b, point_of_origin: "sgjourney:terra", symbols: "sgjourney:terra", 9_chevron_address: [I; 17, 11, 24, 23, 9, 19, 28, 8, 0], protected: 1b, encoded_symbols: [I; 27, 25, 4, 35, 10, 28, 0], filter_type: 0, variant: "sgjourney:empty", id: "sgjourney:milky_way_stargate", energy: 50000L, dhd_pos: [I; -3, 1, 8], restrict_network: 0b, address: [I; 27, 25, 4, 35, 10, 28, 0], rotation: 152, blacklist: {}, whitelist: {}, times_opened: 1, connection_id: "551c3085-02a4-44af-a8c1-b1f50dad6cdc", local_point_of_origin: 1b, x: 5, y: 211, z: 17, primary: 1b}
+[21:12:52] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[21:12:52] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [40, 63] in Overworld to be force loaded
+[21:12:53] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[21:13:01] [Server thread/INFO] [minecraft/MinecraftServer]: 27 force loaded chunks were found in Overworld at: [-48, -29], [0, -3], [1, -3], [2, -3], [3, -3], [4, -3], [0, -2], [1, -2], [2, -2], [3, -2], [4, -2], [0, -1], [1, -1], [2, -1], [3, -1], [4, -1], [0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [40, 63]
+[21:13:01] [Server thread/INFO] [minecraft/MinecraftServer]: A force loaded chunk was found in lostcities:lostcity at: [0, 1]
+[21:13:01] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[21:13:01] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [-48, -29] in Overworld for force loading
+[21:13:01] [Server thread/INFO] [minecraft/MinecraftServer]: No chunks were removed from force loading
+[21:13:01] [Server thread/INFO] [minecraft/MinecraftServer]: No chunks were removed from force loading
+[21:13:01] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [0, 1] in Overworld for force loading
+
+native.log
+[21:13:27] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[21:13:33] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[21:13:52] [Server thread/INFO] [minecraft/MinecraftServer]: The game is sprinting
+[21:13:52] [Server thread/INFO] [minecraft/MinecraftServer]: The time is 1
+[21:13:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_NO_LOADED_NEXUS
+[21:13:52] [Server thread/INFO] [minecraft/MinecraftServer]: No force loaded chunks were found in Overworld
+[21:13:53] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 6560 ticks per second, or 0.15 ms per tick
+[21:14:03] [Server thread/INFO] [minecraft/MinecraftServer]: The time is 7297
+[21:14:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_POST_DELAY_CLEAR
+[21:16:29] [Server thread/INFO] [minecraft/MinecraftServer]: New file created with minecraft:item registry's contents is at ...dumps/registry/minecraft/item.txt
+[21:16:29] [Server thread/INFO] [minecraft/MinecraftServer]: New file created with minecraft:block registry's contents is at ...dumps/registry/minecraft/block.txt
+[21:16:29] [Server thread/INFO] [minecraft/MinecraftServer]: New file created with minecraft:block_entity_type registry's contents is at ...dumps/registry/minecraft/block_entity_type.txt
+[21:16:29] [Server thread/INFO] [minecraft/MinecraftServer]: New file created with minecraft:entity_type registry's contents is at ...dumps/registry/minecraft/entity_type.txt
+[21:16:29] [Server thread/INFO] [minecraft/MinecraftServer]: New file created with minecraft:recipe_serializer registry's contents is at ...dumps/registry/minecraft/recipe_serializer.txt
+[21:16:29] [Server thread/INFO] [minecraft/MinecraftServer]: New file created with minecraft:worldgen/structure registry's contents is at ...dumps/registry/minecraft/worldgen_structure.txt
+
+native.log — final observations
+[21:24:03] [Server thread/INFO] [minecraft/MinecraftServer]: The time is 19299
+[21:24:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+crossing.log — final observations
+[21:24:19] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[21:24:24] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 1] in lostcities:lostcity to be force loaded
+[21:24:24] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [40, 63] in Overworld to be force loaded
+[21:24:24] [Server thread/INFO] [minecraft/MinecraftServer]: No chunks were marked for force loading
+[21:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: The game is frozen
+[21:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: Modified block data of 5, 211, 17
+[21:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Not enough power (100.0 kFE required)
+[21:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 5, 209, 17
+[21:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 5, 210, 17
+[21:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: Modified block data of 5, 209, 17
+[21:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_GATE_NORTH
+[21:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 8, 255, 8
+[21:24:30] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 20 tick(s)
+[21:24:32] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 213000L
+[21:24:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_UV_CONTROL_INFESTED
+[21:24:32] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 9, 255, 8
+[21:24:32] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[21:24:32] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 113000L
+[21:24:32] [Server thread/INFO] [minecraft/MinecraftServer]: The game is running normally
+[21:24:36] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 1b
+[21:24:47] [Server thread/INFO] [minecraft/MinecraftServer]: The target block is not a block entity
+[21:24:47] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 1b
+[21:24:47] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Zombie
+[21:24:48] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Zombie to 5.500000, 213.550000, 18.200000
+[21:24:49] [Server thread/INFO] [minecraft/MinecraftServer]: Zombie has the following entity data: [656.2d, 48.0d, 1013.5d]
+[21:25:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_UV_RESTORED_WITHOUT_FE
+[21:25:05] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Infected Human
+[21:25:06] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Infected Human to 5.500000, 213.550000, 18.200000
+[21:25:07] [Server thread/INFO] [minecraft/MinecraftServer]: Infected Human has the following entity data: [656.2d, 48.0d, 1013.5d]
+[21:25:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_UV_RESTORED_WITHOUT_FE
+[21:25:24] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[21:25:24] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[21:25:24] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 0] in lostcities:lostcity to be force loaded
+[21:25:26] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 245, 8 has the following block data: 0L
+[21:25:26] [Server thread/INFO] [minecraft/MinecraftServer]: The game is frozen
+[21:25:26] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 8, 243, 8
+[21:25:26] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 8, 244, 8
+[21:25:26] [Server thread/INFO] [minecraft/MinecraftServer]: Modified block data of 8, 243, 8
+[21:25:26] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 20 tick(s)
+[21:25:28] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 245, 8 has the following block data: 180000L
+[21:25:28] [Server thread/INFO] [minecraft/MinecraftServer]: The game is running normally
+[21:25:28] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Zombie
+[21:25:29] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Zombie to 654.800000, 49.550000, 1013.500000
+[21:25:30] [Server thread/INFO] [minecraft/MinecraftServer]: Zombie has the following entity data: [654.8d, 49.55d, 1013.5d]
+[21:25:39] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: -1b
+[21:25:39] [Server thread/INFO] [minecraft/MinecraftServer]: No entity was found
+[21:25:39] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 8, 255, 11
+[21:25:39] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 255, 11 has the following block data: {fuel: 0, x: 8, y: 255, z: 11, id: "spore:cdu"}
+[21:25:40] [Server thread/INFO] [minecraft/MinecraftServer]: No entity was found
+[21:25:48] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 18000
+[21:25:48] [Server thread/INFO] [minecraft/MinecraftServer]: Modified block data of 8, 255, 11
+[21:25:48] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 7, 255, 11
+[21:25:48] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 255, 11 has the following block data: 12000
+[21:25:48] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: -1b
+[21:25:59] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 9, 255, 8
+[21:25:59] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 7, 255, 11
+[21:25:59] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 255, 11 has the following block data: 11786
+[21:25:59] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Zombie
+[21:26:00] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Zombie to 654.800000, 49.550000, 1013.500000
+[21:26:01] [Server thread/INFO] [minecraft/MinecraftServer]: Zombie has the following entity data: [5.5d, 212.0d, 16.799999999999955d]
+[21:26:01] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 255, 11 has the following block data: 11746
+[21:26:11] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 255, 11 has the following block data: 11542
+[21:26:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_CDU_NOT_LIT
+[21:26:11] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 8, 255, 12
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 255, 11 has the following block data: 11502
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_CDU_CONTROL_STILL_INFESTED
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: No chunks were removed from force loading
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [0, 1] in Overworld for force loading
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [0, 0] in Overworld for force loading
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: No chunks were removed from force loading
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked chunk [0, 0] in lostcities:lostcity for force loading
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[21:26:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+turrets.log — unpowered controls
+[21:27:30] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 80 tick(s)
+[21:27:35] [Server thread/INFO] [minecraft/MinecraftServer]: Zombie has the following entity data: 20.0f
+[21:27:35] [Server thread/INFO] [minecraft/MinecraftServer]: Zombie has the following entity data: 20.0f
+[21:27:35] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 6, 266, 5
+[21:27:35] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 120 tick(s)
+[21:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: No entity was found
+[21:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: 6, 266, 5 has the following block data: {rotationPitch: 0.003200908f, rotationYaw: 2.4468544f, FriendlyRules: {ProtectOwnerTeam: 1b, ProtectAllTamed: 0b, ProtectVillagers: 1b, ProtectOwnerTamed: 1b, ProtectWhitelistedTamed: 1b, ProtectBabies: 1b, ProtectNamed: 0b, ProtectIronGolems: 1b}, TargetHostile: 1b, TargetNeutral: 0b, TargetPlayers: 0b, x: 6, y: 266, PlayerWhitelist: [], z: 5, id: "defenseturrets:machine_gun_turret", EntityTypeWhitelist: []}
+[21:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 6, 266, 5
+[21:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: Zombie has the following entity data: 0.31999946f
+[21:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 6, 266, 11
+[21:27:42] [Server thread/INFO] [minecraft/MinecraftServer]: Stepping 120 tick(s)
+[21:27:49] [Server thread/INFO] [minecraft/MinecraftServer]: No entity was found
+[21:27:49] [Server thread/INFO] [minecraft/MinecraftServer]: 6, 266, 11 has the following block data: {rotationPitch: 0.004999954f, rotationYaw: 0.24f, FriendlyRules: {ProtectOwnerTeam: 1b, ProtectAllTamed: 0b, ProtectVillagers: 1b, ProtectOwnerTamed: 1b, ProtectWhitelistedTamed: 1b, ProtectBabies: 1b, ProtectNamed: 0b, ProtectIronGolems: 1b}, TargetHostile: 1b, TargetNeutral: 0b, TargetPlayers: 0b, x: 6, y: 266, PlayerWhitelist: [], z: 11, id: "defenseturrets:grenade_turret", EntityTypeWhitelist: []}
+[21:27:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

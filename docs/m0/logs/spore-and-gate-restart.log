@@ -1,0 +1,99 @@
+M0 I03/I05/I06/E10 | 1.21.1 NeoForge 21.1.248 | seed 211248 | stock 11 JAR
+
+Server run 1
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Flesh Mound
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Flesh Mound
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Flesh Mound
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Flesh Mound
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Flesh Mound
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_PLACED_ow
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_ow
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_ow
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_PLACED_nether
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_nether
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_nether
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_PLACED_end
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_end
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_end
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_PLACED_gate
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_gate
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_gate
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_PLACED_home
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_home
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_home
+[22:46:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_END_PLACED
+[22:46:27] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 1867 ticks per second, or 0.54 ms per tick
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_TICKED_ow
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_ow
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_ow
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_ow_40_40
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_ow_42_42
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_ow_37_42
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_ow_39_40
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_TICKED_nether
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_nether
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_nether
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_nether_38_38
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_nether_37_42
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_TICKED_end
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_end
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_end
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_end_36_36
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_end_37_42
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_end_39_40
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_TICKED_gate
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_gate
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_gate
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_gate_37_42
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_TICKED_home
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_home
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_home
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_home_36_36
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_home_43_38
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_home_37_42
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_END_TICKED
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_E10_BEFORE_STOP
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 500000L
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:46:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+Server run 2
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_E10_RESTART
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 500000L
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 0L
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 400000L
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Target Stargate is already connected
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 400000L
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 211, 17 has the following block data: 400000L
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_RESTART_ow
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_ow
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_ow
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_ow_40_40
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_ow_42_42
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_ow_37_42
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_ow_39_40
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_RESTART_nether
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_nether
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_nether
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_nether_38_38
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_nether_37_42
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_RESTART_end
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_end
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_end
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_end_36_36
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_end_37_42
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_end_39_40
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_RESTART_gate
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_gate
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_gate
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_gate_37_42
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_RESTART_home
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_MARKER_home
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Flesh Mound] M0_I_MOUND_home
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_home_36_36
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_home_43_38
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_CONVERTED_home_37_42
+[22:47:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_I_END_RESTART
+[22:47:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

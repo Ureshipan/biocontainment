@@ -1,0 +1,31 @@
+M0 R04/E11 | 1.21.1, NeoForge 21.1.248, seed 211248 | FakePlayer probes
+
+release
+[22:28:03] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe mekaweapons:bow_limb
+com.google.gson.JsonParseException: Invalid pattern: each row must be the same width
+[22:28:03] [main/INFO] [minecraft/RecipeManager]: Loaded 4425 recipes
+[22:28:06] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25589
+[22:28:10] [Server thread/INFO] [minecraft/DedicatedServer]: Done (3.912s)! For help, type "help"
+[22:28:16] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Zombie
+M0_WEAPON empty joules=0->0 health=20.000000->20.000000 exception=none
+M0_WEAPON charged joules=10000000->10000000 health=20.000000->20.000000 exception=java.lang.NoClassDefFoundError: net/minecraft/client/renderer/MultiBufferSource
+M0_ARMOR empty hit=1 damage=10.0 absorbed=0.000000 joules=0->0
+M0_ARMOR one_joule hit=1 damage=10.0 absorbed=0.000010 joules=1->0
+M0_ARMOR charged hit=1 damage=10.0 absorbed=4.000000 joules=1000000->600000
+M0_ARMOR charged hit=2 damage=10.0 absorbed=4.000000 joules=600000->200000
+M0_ARMOR charged hit=3 damage=10.0 absorbed=2.000000 joules=200000->0
+[22:28:37] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+fixed
+[22:29:00] [main/INFO] [minecraft/RecipeManager]: Loaded 4426 recipes
+[22:29:02] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25589
+[22:29:06] [Server thread/INFO] [minecraft/DedicatedServer]: Done (3.727s)! For help, type "help"
+[22:29:12] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Zombie
+M0_WEAPON empty joules=0->0 health=20.000000->20.000000 exception=none
+M0_WEAPON charged joules=10000000->9375000 health=20.000000->0.000000 exception=none
+M0_ARMOR empty hit=1 damage=10.0 absorbed=0.000000 joules=0->0
+M0_ARMOR one_joule hit=1 damage=10.0 absorbed=0.000010 joules=1->0
+M0_ARMOR charged hit=1 damage=10.0 absorbed=4.000000 joules=1000000->600000
+M0_ARMOR charged hit=2 damage=10.0 absorbed=4.000000 joules=600000->200000
+M0_ARMOR charged hit=3 damage=10.0 absorbed=2.000000 joules=200000->0
+[22:29:13] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

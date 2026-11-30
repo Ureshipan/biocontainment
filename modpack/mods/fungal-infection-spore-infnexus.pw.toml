@@ -1,0 +1,12 @@
+name = "Spore Infnexus"
+filename = "Infnexus-2.0.4-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8674/335/Infnexus-2.0.4-1.21.1.jar"
+hash-format = "sha256"
+hash = "ee80f0ee15ecd81007af5ac310fe248b6d3344a3560dd835f11f1a74fa7bb40d"
+
+[update.curseforge]
+file-id = 8674335
+project-id = 1543648

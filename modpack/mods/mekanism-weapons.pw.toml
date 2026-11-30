@@ -1,0 +1,12 @@
+name = "Mekanism Weapons"
+filename = "MekanismWeapons-1.21.1-4.3.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8951/656/MekanismWeapons-1.21.1-4.3.jar"
+hash-format = "sha256"
+hash = "dec6bc7304856a2cb14efc7670f73436dd23fce65284aee456eb22716d164cde"
+
+[update.curseforge]
+file-id = 8951656
+project-id = 929829

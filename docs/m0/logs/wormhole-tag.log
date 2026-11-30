@@ -1,0 +1,11 @@
+[21:30:55] [Server thread/INFO] [minecraft/MinecraftServer]: There are 4 data pack(s) enabled: [vanilla (built-in)], [mod_data], [file/homeworld (world)], [file/wormhole-tag (world)]
+[21:30:55] [Server thread/INFO] [minecraft/MinecraftServer]: minecraft:entity_type / sgjourney:wormhole_cannot_teleport
+[Elements: 1] <page 1 / 1>
+ - spore:inf_human
+[21:31:00] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[21:31:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Infected Human] M0_TAG_SOLO_LOSTCITY
+[21:31:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Cow] M0_TAG_CONTROL_OVERWORLD
+[21:31:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Cow] M0_TAG_RIDER_CARRIER_OVERWORLD
+[21:31:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Infected Human] M0_TAG_RIDER_OVERWORLD
+[21:31:14] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Stargate disconnected
+[21:31:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

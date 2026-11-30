@@ -1,0 +1,56 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/defenseturrets.pw.toml"
+hash = "2b76c94aa20017250970e91b6b9ee76e57fb2173516c47caeb649b4a4cc5e20c"
+metafile = true
+
+[[files]]
+file = "mods/fungal-infection-spore-infnexus.pw.toml"
+hash = "e7c267b5f8b166c3218f806f9d28a4fba7ced4f8d6e645426902a250cfdaa908"
+metafile = true
+
+[[files]]
+file = "mods/fungal-infection-spore.pw.toml"
+hash = "c4af704370c03c1d5bfff68ce2e871c442505f91a47953f94d10cf91ae574604"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "0a7846b92b0818c4920edfb8303945c230012083e615730fd08898d7f2c932a1"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-extra-modules.pw.toml"
+hash = "87552bfd2f554c78e6dcbab833ac5d3e145e88c77c7e6d4e55a6f7097bfac83c"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "83811e904487b414fc1b059fbcd27ad94b056b4e7995d317e149bbc8332ed7da"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-weapons.pw.toml"
+hash = "7ab2951b1a3cb6218fa18803956d01d52efb9d302aaf7a4bf7e8eeb710d48e77"
+metafile = true
+
+[[files]]
+file = "mods/mekanism.pw.toml"
+hash = "4f5280e4fd550816b9e34b8261477632b145b4beed9fd2598eff97b6ede1ba32"
+metafile = true
+
+[[files]]
+file = "mods/sgjourney.pw.toml"
+hash = "b9d3bc5167fc5f21818178d0527a1bf7a69d80b32c81e6870ee4b4ca3b83e53a"
+metafile = true
+
+[[files]]
+file = "mods/sq-nuclear.pw.toml"
+hash = "8ad3375f85e40a1c6ae483c5274f3236a301c941f052b19f47a87c4ee8d619ef"
+metafile = true
+
+[[files]]
+file = "mods/the-lost-cities.pw.toml"
+hash = "0e4359e74fd7a0af5784d20d3626d864ba7fc9ede7732708db0e6dfa4d871388"
+metafile = true

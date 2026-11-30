@@ -1,0 +1,28 @@
+M0 R01/R03 | seed 211248 | NeoForge 21.1.248 | SQ coal generator to Mekanism
+
+coal-infuser
+[22:52:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_COAL_LOADED
+M0_COAL kitResult=CONSUME kitCount=0
+M0_COAL fuelInserted=2
+[22:52:08] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 53, 152, 54
+[22:52:08] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 1785 ticks per second, or 0.56 ms per tick
+M0_COAL gametime=39087 formed=true running=true outFE=720 loadFE=86400
+M0_COAL_INFUSER catalyst=1 minecraft:coal input=2 minecraft:iron_ingot output=0 minecraft:air
+[22:52:08] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 2239 ticks per second, or 0.45 ms per tick
+M0_COAL_INFUSER catalyst=0 minecraft:air input=2 minecraft:iron_ingot output=0 minecraft:air
+[22:52:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+coal-steel
+[22:53:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M0_COAL_LOADED
+M0_COAL kitResult=CONSUME kitCount=0
+M0_COAL fuelInserted=2
+[22:53:40] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 53, 152, 54
+[22:53:40] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 1941 ticks per second, or 0.52 ms per tick
+M0_COAL gametime=39088 formed=true running=true outFE=720 loadFE=86400
+M0_COAL_INFUSER energyJ=0 catalyst=2 minecraft:coal input=2 minecraft:iron_ingot output=0 minecraft:air
+[22:53:40] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 2385 ticks per second, or 0.42 ms per tick
+M0_COAL_INFUSER energyJ=20000 catalyst=0 minecraft:air input=0 minecraft:air output=2 mekanism:enriched_iron
+M0_COAL_INFUSER energyJ=20000 catalyst=2 minecraft:coal input=2 mekanism:enriched_iron output=0 minecraft:air
+[22:53:41] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 5444 ticks per second, or 0.18 ms per tick
+M0_COAL_INFUSER energyJ=20000 catalyst=0 minecraft:air input=0 minecraft:air output=2 mekanism:dust_steel
+[22:53:41] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

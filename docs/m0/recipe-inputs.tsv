@@ -1,0 +1,150 @@
+recipe	type	input IDs and tags (distinct)	output
+data/mekanism/recipe/antiprotonic_nucleosynthesizer.json	minecraft:crafting_shaped	c:circuits/ultimate, c:pellets/antimatter, mekanism:alloy_atomic, mekanism:steel_casing	mekanism:antiprotonic_nucleosynthesizer
+data/mekanism/recipe/chemical_conversion/refined_obsidian/from_dust.json	mekanism:chemical_conversion	c:dusts/refined_obsidian	mekanism:refined_obsidian
+data/mekanism/recipe/chemical_conversion/refined_obsidian/from_enriched.json	mekanism:chemical_conversion	mekanism:enriched/obsidian	mekanism:refined_obsidian
+data/mekanism/recipe/control_circuit/advanced.json	minecraft:crafting_shaped	c:circuits/basic, mekanism:alloys/infused	mekanism:advanced_control_circuit
+data/mekanism/recipe/control_circuit/basic.json	mekanism:metallurgic_infusing	c:ingots/osmium, mekanism:redstone	mekanism:basic_control_circuit
+data/mekanism/recipe/control_circuit/elite.json	minecraft:crafting_shaped	c:circuits/advanced, mekanism:alloys/reinforced	mekanism:elite_control_circuit
+data/mekanism/recipe/control_circuit/infused_advanced.json	mekanism:metallurgic_infusing	c:circuits/basic, mekanism:redstone	mekanism:advanced_control_circuit
+data/mekanism/recipe/control_circuit/infused_elite.json	mekanism:metallurgic_infusing	c:circuits/advanced, mekanism:diamond	mekanism:elite_control_circuit
+data/mekanism/recipe/control_circuit/infused_ultimate.json	mekanism:metallurgic_infusing	c:circuits/elite, mekanism:refined_obsidian	mekanism:ultimate_control_circuit
+data/mekanism/recipe/control_circuit/ultimate.json	minecraft:crafting_shaped	c:circuits/elite, mekanism:alloys/atomic	mekanism:ultimate_control_circuit
+data/mekanism/recipe/crusher.json	minecraft:crafting_shaped	c:buckets/lava, c:circuits/basic, c:dusts/redstone, mekanism:steel_casing	mekanism:crusher
+data/mekanism/recipe/crushing/obsidian_to_dust.json	mekanism:crushing	c:obsidians/normal	mekanism:dust_obsidian
+data/mekanism/recipe/enriching/enriched/diamond.json	mekanism:enriching	c:gems/diamond	mekanism:enriched_diamond
+data/mekanism/recipe/enriching/enriched/refined_obsidian.json	mekanism:enriching	c:dusts/refined_obsidian	mekanism:enriched_refined_obsidian
+data/mekanism/recipe/enriching/hdpe_sheet.json	mekanism:enriching	mekanism:hdpe_pellet	mekanism:hdpe_sheet
+data/mekanism/recipe/enrichment_chamber.json	minecraft:crafting_shaped	c:circuits/basic, c:ingots/iron, mekanism:alloys/basic, mekanism:steel_casing	mekanism:enrichment_chamber
+data/mekanism/recipe/meka_tool.json	minecraft:crafting_shaped	c:circuits/ultimate, c:pellets/polonium, mekanism:atomic_disassembler, mekanism:basic_induction_cell, mekanism:configurator, mekanism:hdpe_sheet	mekanism:meka_tool
+data/mekanism/recipe/mekasuit_bodyarmor.json	minecraft:crafting_shaped	c:circuits/ultimate, c:pellets/polonium, mekanism:basic_induction_cell, mekanism:hdpe_sheet, minecraft:netherite_chestplate	mekanism:mekasuit_bodyarmor
+data/mekanism/recipe/mekasuit_boots.json	minecraft:crafting_shaped	c:circuits/ultimate, c:pellets/polonium, mekanism:basic_induction_cell, mekanism:hdpe_sheet, minecraft:netherite_boots	mekanism:mekasuit_boots
+data/mekanism/recipe/mekasuit_helmet.json	minecraft:crafting_shaped	c:circuits/ultimate, c:pellets/polonium, mekanism:basic_induction_cell, mekanism:hdpe_sheet, minecraft:netherite_helmet	mekanism:mekasuit_helmet
+data/mekanism/recipe/mekasuit_pants.json	minecraft:crafting_shaped	c:circuits/ultimate, c:pellets/polonium, mekanism:basic_induction_cell, mekanism:hdpe_sheet, minecraft:netherite_leggings	mekanism:mekasuit_pants
+data/mekanism/recipe/metallurgic_infuser.json	minecraft:crafting_shaped	c:dusts/redstone, c:ingots/iron, c:ingots/osmium, minecraft:furnace	mekanism:metallurgic_infuser
+data/mekanism/recipe/metallurgic_infusing/alloy/atomic.json	mekanism:metallurgic_infusing	mekanism:alloys/reinforced, mekanism:refined_obsidian	mekanism:alloy_atomic
+data/mekanism/recipe/metallurgic_infusing/alloy/infused.json	mekanism:metallurgic_infusing	c:ingots/copper, mekanism:redstone	mekanism:alloy_infused
+data/mekanism/recipe/metallurgic_infusing/alloy/reinforced.json	mekanism:metallurgic_infusing	mekanism:alloys/infused, mekanism:diamond	mekanism:alloy_reinforced
+data/mekanism/recipe/modification_station.json	minecraft:crafting_shaped	c:chests/wooden, c:circuits/ultimate, c:pellets/polonium, mekanism:hdpe_sheet, mekanism:steel_casing	mekanism:modification_station
+data/mekanism/recipe/module_base.json	minecraft:crafting_shaped	c:ingots/tin, c:nuggets/bronze, mekanism:hdpe_sheet	mekanism:module_base
+data/mekanism/recipe/module_blasting_unit.json	minecraft:crafting_shaped	c:alloys/ultimate, c:circuits/ultimate, c:pellets/polonium, mekanism:module_base, minecraft:tnt	mekanism:module_blasting_unit
+data/mekanism/recipe/module_charge_distribution_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:basic_induction_provider, mekanism:module_base	mekanism:module_charge_distribution_unit
+data/mekanism/recipe/module_elytra_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/antimatter, c:pellets/polonium, mekanism:hdpe_elytra, mekanism:module_base	mekanism:module_elytra_unit
+data/mekanism/recipe/module_fortune_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, c:storage_blocks/diamond, c:storage_blocks/refined_glowstone, mekanism:module_base	mekanism:module_fortune_unit
+data/mekanism/recipe/module_frost_walker_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:hydrogen_bucket, mekanism:module_base	mekanism:module_frost_walker_unit
+data/mekanism/recipe/module_gravitational_modulating_unit.json	minecraft:crafting_shaped	c:alloys/ultimate, c:nether_stars, c:pellets/antimatter, mekanism:module_base, mekanism:ultimate_induction_provider	mekanism:module_gravitational_modulating_unit
+data/mekanism/recipe/module_gyroscopic_stabilization_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:module_base, minecraft:obsidian	mekanism:module_gyroscopic_stabilization_unit
+data/mekanism/recipe/module_hydraulic_propulsion_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:energy_tablet, mekanism:free_runners, mekanism:free_runners_armored, mekanism:module_base	mekanism:module_hydraulic_propulsion_unit
+data/mekanism/recipe/module_hydrostatic_repulsor_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:module_base, minecraft:lightning_rod	mekanism:module_hydrostatic_repulsor_unit
+data/mekanism/recipe/module_inhalation_purification_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:hazmat_mask, mekanism:module_base, mekanism:scuba_mask	mekanism:module_inhalation_purification_unit
+data/mekanism/recipe/module_jetpack_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:jetpack, mekanism:jetpack_armored, mekanism:module_base	mekanism:module_jetpack_unit
+data/mekanism/recipe/module_laser_dissipation_unit.json	minecraft:crafting_shaped	c:alloys/advanced, mekanism:hdpe_sheet, mekanism:laser_amplifier, mekanism:module_base	mekanism:module_laser_dissipation_unit
+data/mekanism/recipe/module_locomotive_boosting_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:energy_tablet, mekanism:module_base, minecraft:diamond_leggings	mekanism:module_locomotive_boosting_unit
+data/mekanism/recipe/module_magnetic_attraction_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:circuits/elite, c:pellets/polonium, mekanism:module_base, minecraft:iron_bars	mekanism:module_magnetic_attraction_unit
+data/mekanism/recipe/module_motorized_servo_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:circuits/elite, c:pellets/polonium, mekanism:module_base, minecraft:blue_ice	mekanism:module_motorized_servo_unit
+data/mekanism/recipe/module_nutritional_injection_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:canteen, mekanism:module_base	mekanism:module_nutritional_injection_unit
+data/mekanism/recipe/module_silk_touch_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, c:storage_blocks/refined_glowstone, mekanism:module_base, minecraft:diamond_pickaxe	mekanism:module_silk_touch_unit
+data/mekanism/recipe/module_soul_surfer_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:free_runners, mekanism:free_runners_armored, mekanism:module_base, minecraft:soul_fire_base_blocks	mekanism:module_soul_surfer_unit
+data/mekanism/recipe/module_teleportation_unit.json	minecraft:crafting_shaped	c:alloys/ultimate, c:pellets/antimatter, mekanism:module_base, mekanism:teleportation_core	mekanism:module_teleportation_unit
+data/mekanism/recipe/module_vein_mining_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:module_base, minecraft:diamond_axe, minecraft:diamond_pickaxe, minecraft:diamond_shovel	mekanism:module_vein_mining_unit
+data/mekanism/recipe/module_vision_enhancement_unit.json	minecraft:crafting_shaped	c:alloys/elite, c:pellets/polonium, mekanism:module_base, minecraft:emerald	mekanism:module_vision_enhancement_unit
+data/mekanism/recipe/nucleosynthesizing/chorus_flower.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:small_flowers	minecraft:chorus_flower
+data/mekanism/recipe/nucleosynthesizing/crossbow.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:bow	minecraft:crossbow
+data/mekanism/recipe/nucleosynthesizing/crying_obsidian.json	mekanism:nucleosynthesizing	c:obsidians/normal, mekanism:antimatter	minecraft:crying_obsidian
+data/mekanism/recipe/nucleosynthesizing/diamond.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:coal	minecraft:diamond
+data/mekanism/recipe/nucleosynthesizing/dragon_egg.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:egg	minecraft:dragon_egg
+data/mekanism/recipe/nucleosynthesizing/echo_shard.json	mekanism:nucleosynthesizing	c:gems/amethyst, mekanism:antimatter	minecraft:echo_shard
+data/mekanism/recipe/nucleosynthesizing/emerald.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:diamond	minecraft:emerald
+data/mekanism/recipe/nucleosynthesizing/enchanted_golden_apple.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:golden_apple	minecraft:enchanted_golden_apple
+data/mekanism/recipe/nucleosynthesizing/end_crystal.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:beacon	minecraft:end_crystal
+data/mekanism/recipe/nucleosynthesizing/ender_chest.json	mekanism:nucleosynthesizing	c:chests/wooden, mekanism:antimatter	minecraft:ender_chest
+data/mekanism/recipe/nucleosynthesizing/glowstone_block.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:yellow_wool	minecraft:glowstone
+data/mekanism/recipe/nucleosynthesizing/heart_of_the_sea.json	mekanism:nucleosynthesizing	c:nether_stars, mekanism:antimatter	minecraft:heart_of_the_sea
+data/mekanism/recipe/nucleosynthesizing/iron.json	mekanism:nucleosynthesizing	c:ingots/tin, mekanism:antimatter	minecraft:iron_ingot
+data/mekanism/recipe/nucleosynthesizing/lapis_block.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:blue_wool	minecraft:lapis_block
+data/mekanism/recipe/nucleosynthesizing/nautilus_shell.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:flower_pot	minecraft:nautilus_shell
+data/mekanism/recipe/nucleosynthesizing/phantom_membrane.json	mekanism:nucleosynthesizing	c:leathers, mekanism:antimatter	minecraft:phantom_membrane
+data/mekanism/recipe/nucleosynthesizing/quartz_block.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:light_gray_wool	minecraft:quartz_block
+data/mekanism/recipe/nucleosynthesizing/redstone_block.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:red_wool	minecraft:redstone_block
+data/mekanism/recipe/nucleosynthesizing/respawn_anchor.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:beds	minecraft:respawn_anchor
+data/mekanism/recipe/nucleosynthesizing/trident.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:diamond_sword	minecraft:trident
+data/mekanism/recipe/nucleosynthesizing/wither_skeleton_skull.json	mekanism:nucleosynthesizing	mekanism:antimatter, minecraft:skeleton_skull	minecraft:wither_skeleton_skull
+data/mekanism/recipe/nuggets/refined_obsidian.json	minecraft:crafting_shapeless	mekanism:ingot_refined_obsidian	mekanism:nugget_refined_obsidian
+data/mekanism/recipe/osmium_compressor.json	minecraft:crafting_shaped	c:circuits/advanced, mekanism:alloys/infused, mekanism:steel_casing, minecraft:bucket	mekanism:osmium_compressor
+data/mekanism/recipe/oxidizing/refined_obsidian/from_dust.json	mekanism:oxidizing	c:dusts/refined_obsidian	mekanism:refined_obsidian
+data/mekanism/recipe/oxidizing/refined_obsidian/from_enriched.json	mekanism:oxidizing	mekanism:enriched/obsidian	mekanism:refined_obsidian
+data/mekanism/recipe/portable_qio_dashboard.json	minecraft:crafting_shaped	c:pellets/polonium, mekanism:qio_dashboard, mekanism:teleportation_core	mekanism:portable_qio_dashboard
+data/mekanism/recipe/processing/lategame/antimatter/from_pellet.json	mekanism:oxidizing	c:pellets/antimatter	mekanism:antimatter
+data/mekanism/recipe/processing/lategame/antimatter_pellet/from_gas.json	mekanism:crystallizing	mekanism:antimatter	mekanism:pellet_antimatter
+data/mekanism/recipe/processing/lategame/plutonium.json	mekanism:centrifuging	mekanism:nuclear_waste	mekanism:plutonium
+data/mekanism/recipe/processing/lategame/plutonium_pellet/from_reaction.json	mekanism:reaction	c:dusts/fluorite, mekanism:plutonium, minecraft:water	mekanism:pellet_plutonium
+data/mekanism/recipe/processing/lategame/polonium.json	mekanism:activating	mekanism:nuclear_waste	mekanism:polonium
+data/mekanism/recipe/processing/lategame/polonium_pellet/from_reaction.json	mekanism:reaction	c:dusts/fluorite, mekanism:polonium, minecraft:water	mekanism:pellet_polonium
+data/mekanism/recipe/processing/refined_obsidian/dust/from_ingot.json	mekanism:crushing	c:ingots/refined_obsidian	mekanism:dust_refined_obsidian
+data/mekanism/recipe/processing/refined_obsidian/dust/from_obsidian_dust.json	mekanism:metallurgic_infusing	c:dusts/obsidian, mekanism:diamond	mekanism:dust_refined_obsidian
+data/mekanism/recipe/processing/refined_obsidian/ingot/from_block.json	minecraft:crafting_shapeless	mekanism:block_refined_obsidian	mekanism:ingot_refined_obsidian
+data/mekanism/recipe/processing/refined_obsidian/ingot/from_dust.json	mekanism:compressing	c:dusts/refined_obsidian, mekanism:osmium	mekanism:ingot_refined_obsidian
+data/mekanism/recipe/processing/refined_obsidian/ingot/from_nuggets.json	minecraft:crafting_shaped	c:nuggets/refined_obsidian, mekanism:nugget_refined_obsidian	mekanism:ingot_refined_obsidian
+data/mekanism/recipe/processing/steel/enriched_iron_to_dust.json	mekanism:metallurgic_infusing	mekanism:carbon, mekanism:enriched_iron	mekanism:dust_steel
+data/mekanism/recipe/processing/steel/ingot/from_block.json	minecraft:crafting_shapeless	mekanism:block_steel	mekanism:ingot_steel
+data/mekanism/recipe/processing/steel/ingot/from_dust_blasting.json	minecraft:blasting	mekanism:dust_steel	mekanism:ingot_steel
+data/mekanism/recipe/processing/steel/ingot/from_dust_smelting.json	minecraft:smelting	mekanism:dust_steel	mekanism:ingot_steel
+data/mekanism/recipe/processing/steel/ingot/from_nuggets.json	minecraft:crafting_shaped	c:nuggets/steel, mekanism:nugget_steel	mekanism:ingot_steel
+data/mekanism/recipe/processing/steel/ingot_to_dust.json	mekanism:crushing	c:ingots/steel	mekanism:dust_steel
+data/mekanism/recipe/processing/uranium/reprocessing/from_plutonium.json	mekanism:injecting	c:pellets/plutonium, mekanism:hydrogen_chloride	mekanism:reprocessed_fissile_fragment
+data/mekanism/recipe/qio_drive_hyper_dense.json	mekanism:mek_data	c:pellets/plutonium, mekanism:qio_drive_base, mekanism:teleportation_core	mekanism:qio_drive_hyper_dense
+data/mekanism/recipe/qio_drive_supermassive.json	mekanism:mek_data	c:pellets/antimatter, c:pellets/polonium, mekanism:qio_drive_time_dilating	mekanism:qio_drive_supermassive
+data/mekanism/recipe/qio_drive_time_dilating.json	mekanism:mek_data	c:pellets/plutonium, c:pellets/polonium, mekanism:qio_drive_hyper_dense	mekanism:qio_drive_time_dilating
+data/mekanism/recipe/quantum_entangloporter.json	minecraft:crafting_shaped	c:circuits/ultimate, c:ingots/refined_obsidian, mekanism:alloys/atomic, mekanism:teleportation_core	mekanism:quantum_entangloporter
+data/mekanism/recipe/reaction/substrate/ethene_oxygen.json	mekanism:reaction	c:ethene, mekanism:oxygen, mekanism:substrate	mekanism:hdpe_pellet
+data/mekanism/recipe/reaction/substrate/water_ethene.json	mekanism:reaction	mekanism:ethene, mekanism:substrate, minecraft:water	mekanism:substrate
+data/mekanism/recipe/reaction/substrate/water_hydrogen.json	mekanism:reaction	c:fuels/bio, mekanism:hydrogen, minecraft:water	mekanism:substrate
+data/mekanism/recipe/sps_casing.json	minecraft:crafting_shaped	c:pellets/plutonium, c:pellets/polonium, mekanism:hdpe_sheet	mekanism:sps_casing
+data/mekanism/recipe/steel_casing.json	minecraft:crafting_shaped	c:glass_blocks/cheap, c:ingots/osmium, c:ingots/steel	mekanism:steel_casing
+data/mekanism/recipe/storage_blocks/refined_obsidian.json	minecraft:crafting_shaped	c:ingots/refined_obsidian, mekanism:ingot_refined_obsidian	mekanism:block_refined_obsidian
+data/mekanism/recipe/supercharged_coil.json	minecraft:crafting_shaped	c:circuits/ultimate, c:ingots/copper, c:pellets/polonium, mekanism:laser	mekanism:supercharged_coil
+data/mekanism/recipe/teleportation_core.json	minecraft:crafting_shaped	c:ender_pearls, c:gems/diamond, c:ingots/gold, mekanism:alloys/atomic	mekanism:teleportation_core
+data/mekanismtools/recipe/refined_obsidian/armor/boots.json	minecraft:crafting_shaped	c:ingots/refined_obsidian	mekanismtools:refined_obsidian_boots
+data/mekanismtools/recipe/refined_obsidian/armor/chestplate.json	minecraft:crafting_shaped	c:ingots/refined_obsidian	mekanismtools:refined_obsidian_chestplate
+data/mekanismtools/recipe/refined_obsidian/armor/helmet.json	minecraft:crafting_shaped	c:ingots/refined_obsidian	mekanismtools:refined_obsidian_helmet
+data/mekanismtools/recipe/refined_obsidian/armor/leggings.json	minecraft:crafting_shaped	c:ingots/refined_obsidian	mekanismtools:refined_obsidian_leggings
+data/mekanismtools/recipe/refined_obsidian/nugget_from_blasting.json	minecraft:blasting	mekanismtools:refined_obsidian_axe, mekanismtools:refined_obsidian_boots, mekanismtools:refined_obsidian_chestplate, mekanismtools:refined_obsidian_helmet, mekanismtools:refined_obsidian_hoe, mekanismtools:refined_obsidian_leggings, mekanismtools:refined_obsidian_paxel, mekanismtools:refined_obsidian_pickaxe, mekanismtools:refined_obsidian_shovel, mekanismtools:refined_obsidian_sword	mekanism:nugget_refined_obsidian
+data/mekanismtools/recipe/refined_obsidian/nugget_from_smelting.json	minecraft:smelting	mekanismtools:refined_obsidian_axe, mekanismtools:refined_obsidian_boots, mekanismtools:refined_obsidian_chestplate, mekanismtools:refined_obsidian_helmet, mekanismtools:refined_obsidian_hoe, mekanismtools:refined_obsidian_leggings, mekanismtools:refined_obsidian_paxel, mekanismtools:refined_obsidian_pickaxe, mekanismtools:refined_obsidian_shovel, mekanismtools:refined_obsidian_sword	mekanism:nugget_refined_obsidian
+data/mekanismtools/recipe/refined_obsidian/shield.json	minecraft:crafting_shaped	c:ingots/refined_obsidian, minecraft:shield	mekanismtools:refined_obsidian_shield
+data/mekanismtools/recipe/refined_obsidian/tools/axe.json	minecraft:crafting_shaped	c:ingots/refined_obsidian, c:rods/wooden	mekanismtools:refined_obsidian_axe
+data/mekanismtools/recipe/refined_obsidian/tools/hoe.json	minecraft:crafting_shaped	c:ingots/refined_obsidian, c:rods/wooden	mekanismtools:refined_obsidian_hoe
+data/mekanismtools/recipe/refined_obsidian/tools/paxel.json	mekanismtools:paxel	c:rods/wooden, mekanismtools:refined_obsidian_axe, mekanismtools:refined_obsidian_pickaxe, mekanismtools:refined_obsidian_shovel	mekanismtools:refined_obsidian_paxel
+data/mekanismtools/recipe/refined_obsidian/tools/pickaxe.json	minecraft:crafting_shaped	c:ingots/refined_obsidian, c:rods/wooden	mekanismtools:refined_obsidian_pickaxe
+data/mekanismtools/recipe/refined_obsidian/tools/shovel.json	minecraft:crafting_shaped	c:ingots/refined_obsidian, c:rods/wooden	mekanismtools:refined_obsidian_shovel
+data/mekanismtools/recipe/refined_obsidian/tools/sword.json	minecraft:crafting_shaped	c:ingots/refined_obsidian, c:rods/wooden	mekanismtools:refined_obsidian_sword
+data/mekanismtools/recipe/steel/armor/boots.json	minecraft:crafting_shaped	c:ingots/steel	mekanismtools:steel_boots
+data/mekanismtools/recipe/steel/armor/chestplate.json	minecraft:crafting_shaped	c:ingots/steel	mekanismtools:steel_chestplate
+data/mekanismtools/recipe/steel/armor/helmet.json	minecraft:crafting_shaped	c:ingots/steel	mekanismtools:steel_helmet
+data/mekanismtools/recipe/steel/armor/leggings.json	minecraft:crafting_shaped	c:ingots/steel	mekanismtools:steel_leggings
+data/mekanismtools/recipe/steel/nugget_from_blasting.json	minecraft:blasting	mekanismtools:steel_axe, mekanismtools:steel_boots, mekanismtools:steel_chestplate, mekanismtools:steel_helmet, mekanismtools:steel_hoe, mekanismtools:steel_leggings, mekanismtools:steel_paxel, mekanismtools:steel_pickaxe, mekanismtools:steel_shovel, mekanismtools:steel_sword	mekanism:nugget_steel
+data/mekanismtools/recipe/steel/nugget_from_smelting.json	minecraft:smelting	mekanismtools:steel_axe, mekanismtools:steel_boots, mekanismtools:steel_chestplate, mekanismtools:steel_helmet, mekanismtools:steel_hoe, mekanismtools:steel_leggings, mekanismtools:steel_paxel, mekanismtools:steel_pickaxe, mekanismtools:steel_shovel, mekanismtools:steel_sword	mekanism:nugget_steel
+data/mekanismtools/recipe/steel/shield.json	minecraft:crafting_shaped	c:ingots/steel, minecraft:shield	mekanismtools:steel_shield
+data/mekanismtools/recipe/steel/tools/axe.json	minecraft:crafting_shaped	c:ingots/iron, c:ingots/steel	mekanismtools:steel_axe
+data/mekanismtools/recipe/steel/tools/hoe.json	minecraft:crafting_shaped	c:ingots/iron, c:ingots/steel	mekanismtools:steel_hoe
+data/mekanismtools/recipe/steel/tools/paxel.json	mekanismtools:paxel	c:ingots/iron, mekanismtools:steel_axe, mekanismtools:steel_pickaxe, mekanismtools:steel_shovel	mekanismtools:steel_paxel
+data/mekanismtools/recipe/steel/tools/pickaxe.json	minecraft:crafting_shaped	c:ingots/iron, c:ingots/steel	mekanismtools:steel_pickaxe
+data/mekanismtools/recipe/steel/tools/shovel.json	minecraft:crafting_shaped	c:ingots/iron, c:ingots/steel	mekanismtools:steel_shovel
+data/mekanismtools/recipe/steel/tools/sword.json	minecraft:crafting_shaped	c:ingots/iron, c:ingots/steel	mekanismtools:steel_sword
+data/mekaweapons/recipe/bow_limb.json	minecraft:crafting_shaped	c:glass_panes, minecraft:string	mekaweapons:bow_limb
+data/mekaweapons/recipe/bow_riser.json	minecraft:crafting_shaped	c:circuits/ultimate, c:ingots/refined_obsidian, c:ingots/steel, mekanism:alloy_atomic	mekaweapons:bow_riser
+data/mekaweapons/recipe/fiber_optic_glass.json	minecraft:crafting_shaped	c:glass_panes, c:ingots/refined_glowstone, mekanism:hdpe_sheet	mekaweapons:fiber_optic_glass
+data/mekaweapons/recipe/katana_blade.json	minecraft:crafting_shaped	c:ingots/refined_obsidian, c:ingots/steel, mekanism:alloy_atomic	mekaweapons:katana_blade
+data/mekaweapons/recipe/magnetizer.json	minecraft:crafting_shaped	c:circuits/ultimate, c:ingots/iron, c:ingots/refined_obsidian, mekanism:energy_tablet, mekanism:teleportation_core	mekaweapons:magnetizer
+data/mekaweapons/recipe/meka_bow.json	minecraft:crafting_shaped	mekanism:basic_induction_cell, mekanism:hdpe_sheet, mekanism:pellet_plutonium, mekaweapons:bow_limb, mekaweapons:bow_riser	mekaweapons:meka_bow
+data/mekaweapons/recipe/meka_gun.json	minecraft:crafting_shaped	c:circuits/ultimate, mekanism:basic_induction_cell, mekanism:laser, mekanism:laser_amplifier, mekanism:pellet_plutonium, mekaweapons:fiber_optic_glass	mekaweapons:meka_gun
+data/mekaweapons/recipe/meka_tana.json	minecraft:crafting_shaped	c:circuits/ultimate, mekanism:basic_induction_cell, mekanism:hdpe_sheet, mekanism:pellet_plutonium, mekaweapons:katana_blade	mekaweapons:meka_tana
+data/mekaweapons/recipe/module_arrowenergy_unit.json	minecraft:crafting_shaped	mekanism:elite_control_circuit, mekanism:energy_tablet, mekanism:module_base, mekanism:pellet_polonium, minecraft:arrow	mekaweapons:module_arrowenergy_unit
+data/mekaweapons/recipe/module_arrowvelocity_unit.json	minecraft:crafting_shaped	mekanism:alloy_reinforced, mekanism:module_base, mekanism:pellet_polonium, mekanism:upgrade_speed, minecraft:arrow	mekaweapons:module_arrowvelocity_unit
+data/mekaweapons/recipe/module_attackamplification_unit.json	minecraft:crafting_shaped	c:ingots/lead, c:ingots/refined_glowstone, mekanism:alloy_atomic, mekanism:module_attack_amplification_unit, mekanism:pellet_plutonium, minecraft:netherite_sword	mekaweapons:module_attackamplification_unit
+data/mekaweapons/recipe/module_autofire_unit.json	minecraft:crafting_shaped	mekanism:alloy_reinforced, mekanism:elite_control_circuit, mekanism:module_base, mekanism:pellet_polonium, minecraft:clock	mekaweapons:module_autofire_unit
+data/mekaweapons/recipe/module_drawspeed_unit.json	minecraft:crafting_shaped	mekanism:alloy_reinforced, mekanism:module_base, mekanism:pellet_polonium, mekanism:upgrade_speed, minecraft:bow	mekaweapons:module_drawspeed_unit
+data/mekaweapons/recipe/module_gravity_dampener_unit.json	minecraft:crafting_shaped	mekanism:alloy_atomic, mekanism:module_base, mekanism:pellet_antimatter, mekanism:pellet_polonium, mekanism:ultimate_control_circuit, minecraft:arrow	mekaweapons:module_gravitydampener_unit
+data/mekaweapons/recipe/module_looting_unit.json	minecraft:crafting_shaped	mekanism:alloy_reinforced, mekanism:hdpe_sheet, mekanism:module_base, mekanism:pellet_polonium, minecraft:emerald	mekaweapons:module_looting_unit
+data/mekaweapons/recipe/module_sweeping_unit.json	minecraft:crafting_shaped	mekanism:alloy_infused, mekanism:hdpe_sheet, mekanism:module_base, minecraft:netherite_sword	mekaweapons:module_sweeping_unit
+data/mekanism_extra_modules/recipe/chaos_anchor_unit.json	minecraft:crafting_shaped	mekanism:alloy_atomic, mekanism:ultimate_control_circuit, mekanism_extra_modules:phase_guard_unit, minecraft:obsidian	mekanism_extra_modules:chaos_anchor_unit
+data/mekanism_extra_modules/recipe/emergency_revival_unit.json	minecraft:crafting_shaped	mekanism:alloy_atomic, mekanism:ultimate_control_circuit, mekanism_extra_modules:phase_guard_unit, minecraft:totem_of_undying	mekanism_extra_modules:emergency_revival_unit
+data/mekanism_extra_modules/recipe/phase_guard_unit.json	minecraft:crafting_shaped	mekanism:alloy_reinforced, mekanism:energy_tablet, mekanism:module_laser_dissipation_unit, mekanism:ultimate_control_circuit	mekanism_extra_modules:phase_guard_unit

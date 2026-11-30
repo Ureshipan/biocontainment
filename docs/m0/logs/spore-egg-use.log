@@ -1,0 +1,7 @@
+M0 I03 | seed 211248 | actual SpawnEggItem.useOn with NeoForge FakePlayer
+M0_SPORE_EGG dimension=minecraft:overworld result=CONSUME eggCount=0 mounds=0->1
+M0_SPORE_EGG dimension=minecraft:the_nether result=CONSUME eggCount=0 mounds=0->1
+M0_SPORE_EGG dimension=minecraft:the_end result=CONSUME eggCount=0 mounds=0->1
+M0_SPORE_EGG dimension=sgjourney:athos result=CONSUME eggCount=0 mounds=0->1
+M0_SPORE_EGG dimension=lostcities:lostcity result=CONSUME eggCount=0 mounds=0->1
+[22:48:16] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

@@ -1,0 +1,12 @@
+name = "Biocontainment: Reclamation"
+version = "0.0.1-m0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3d9890f475e31645d565b3950ea11b4858bc6ddf0bb2ff1942c4e3e958e0e6f2"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.248"
