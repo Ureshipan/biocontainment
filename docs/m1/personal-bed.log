@@ -1,0 +1,6 @@
+[00:04:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Respawn point set
+[00:05:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [[Upcoming Engineer] M0TestClient] BED_RESPAWN_CONFIRMED
+[00:05:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [[Upcoming Engineer] M0TestClient] BED_RESPAWN_CONFIRMED
+REJOIN lostcities:lostcity survival
+RESPAWN minecraft:overworld 20 survival
+PERSONAL_BED_RESPAWN minecraft:overworld survival 20

@@ -33,4 +33,19 @@ export async function testRespawn(call,worldId) {
   assert.match(JSON.stringify(death),/Killed|died|fell out/);
   const alive = await awaitLiving(refuge);
   console.log('RESPAWN',alive.dimension,alive.health,alive.gamemode);
+  await cmd('fill 62 100 62 68 100 68 minecraft:stone');
+  await cmd('setblock 65 101 65 minecraft:red_bed[facing=north,part=head]');
+  await cmd('setblock 65 101 66 minecraft:red_bed[facing=north,part=foot]');
+  await cmd('tp @s 66.5 101 65.5');
+  await cmd('time set noon');
+  await call('mc_use_on',{x:65,y:101,z:65,face:'up'});
+  const spawn = await cmd('data get entity @s SpawnX');
+  assert.match(JSON.stringify(spawn),/65/);
+  await cmd('execute in lostcities:lostcity run tp @s 2.5 171 2.5');
+  await awaitLiving(home);
+  await cmd('kill @s');
+  const atBed = await awaitLiving(refuge);
+  const position = await cmd('execute if entity @s[x=65,y=101,z=65,distance=..4] run say BED_RESPAWN_CONFIRMED');
+  assert.match(JSON.stringify(position.output),/BED_RESPAWN_CONFIRMED/);
+  console.log('PERSONAL_BED_RESPAWN',atBed.dimension,atBed.gamemode,atBed.health);
 }
