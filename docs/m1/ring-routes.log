@@ -1,0 +1,4 @@
+M1_RINGS minecraft:overworld -> lostcities:lostcity feedback=NONE connected=false/false
+M1_RINGS lostcities:lostcity -> minecraft:overworld feedback=NONE connected=false/false
+M1_RINGS minecraft:overworld -> minecraft:overworld feedback=CONNECTION_ESTABLISHED_DIMENSIONAL connected=true/true
+[00:16:38] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

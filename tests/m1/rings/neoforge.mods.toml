@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="m1ringsprobe"
+version="0.0.1"
+displayName="M1 Rings Probe"

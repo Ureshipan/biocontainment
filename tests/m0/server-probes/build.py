@@ -20,7 +20,7 @@ def build(server: Path, destination: Path, include_m1: bool = False) -> None:
     source_root = Path(__file__).resolve().parent
     probes = [(f"m0-{name}", source_root / name) for name in ("reactor", "capability", "bed", "weapon", "spore")]
     if include_m1:
-        probes.extend((f"m1-{name}", source_root.parents[1] / "m1" / name) for name in ("worldgen", "frequency"))
+        probes.extend((f"m1-{name}", source_root.parents[1] / "m1" / name) for name in ("worldgen", "frequency", "rings"))
     for name, source in probes:
         with TemporaryDirectory() as scratch:
             classes = Path(scratch)
@@ -41,6 +41,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("server", type=Path, help="installed M0 server directory")
     parser.add_argument("destination", type=Path, help="new directory outside mods")
-    parser.add_argument("--include-m1", action="store_true", help="also compile the M1 worldgen probe")
+    parser.add_argument("--include-m1", action="store_true", help="also compile the M1 integration probes")
     args = parser.parse_args()
     build(args.server.resolve(), args.destination.resolve(), args.include_m1)
