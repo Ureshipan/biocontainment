@@ -4,8 +4,10 @@ import net.minecraft.commands.Commands;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import mekanism.common.registries.MekanismDataComponents;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.Container;
+import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.SpawnEggItem;
@@ -31,21 +33,29 @@ final class Evacuation {
     private static String refusal(ServerPlayer player) {
         if (!Homeworld.KEY.equals(player.level().dimension())) return "Эвакуация доступна только на родине.";
         if (!player.isAlive() || player.isPassenger() || player.isVehicle()) return "Для эвакуации сойдите с транспорта.";
-        if (player.getActiveEffects().stream().anyMatch(effect -> effect.getEffect().unwrapKey()
-                .map(key -> key.location().getNamespace().equals("spore")).orElse(false))) {
+        if (player.getActiveEffects().stream().anyMatch(Evacuation::sporeEffect)) {
             return "Эвакуация отклонена. Обнаружен эффект Spore.";
         }
         if (player.containerMenu != player.inventoryMenu || !player.inventoryMenu.getCarried().isEmpty()) {
             return "Перед эвакуацией закройте меню и освободите курсор.";
         }
-        if (unsafeContents(player.getInventory()) || unsafeContents(player.getEnderChestInventory())
-                || unsafeContents(player.inventoryMenu.getCraftSlots())) {
+        if (playerCargoUnsafe(player)) {
             return "Эвакуация отклонена. Оставьте заражённый или непроверяемый груз на родине.";
         }
         return null;
     }
 
-    private static boolean unsafeContents(Container container) {
+    static boolean sporeEffect(MobEffectInstance effect) {
+        return effect.getEffect().unwrapKey().map(key -> key.location().getNamespace().equals("spore")).orElse(false);
+    }
+
+    static boolean playerCargoUnsafe(ServerPlayer player) {
+        return unsafeContents(player.getInventory()) || unsafeContents(player.getEnderChestInventory())
+            || unsafeContents(player.inventoryMenu.getCraftSlots())
+            || unsafeCargo(player.containerMenu.getCarried(), 0);
+    }
+
+    static boolean unsafeContents(Container container) {
         for (int slot = 0; slot < container.getContainerSize(); slot++) {
             if (unsafeCargo(container.getItem(slot), 0)) return true;
         }
@@ -61,6 +71,7 @@ final class Evacuation {
                 || stack.has(DataComponents.BUCKET_ENTITY_DATA) || stack.has(DataComponents.CUSTOM_DATA)) return true;
         // An opaque mod component may hold a portable machine inventory or a captured block.
         for (var entry : stack.getComponentsPatch().entrySet()) {
+            if (entry.getKey() == MekanismDataComponents.ATTACHED_ENERGY.get()) continue;
             if (entry.getValue().isPresent() && !BuiltInRegistries.DATA_COMPONENT_TYPE.getKey(entry.getKey())
                     .getNamespace().equals("minecraft")) return true;
         }

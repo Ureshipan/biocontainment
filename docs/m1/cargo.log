@@ -1,0 +1,7 @@
+[23:36:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Shulker Box] M1_CARGO boxed lostcities:lostcity
+[23:36:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [MekaSuit Bodyarmor] M1_CARGO charged minecraft:overworld
+[23:36:24] [Server thread/INFO] [minecraft/MinecraftServer]: MekaSuit Bodyarmor has the following entity data: {components: {"mekanism:energy": {energy_containers: [L; 42000L]}}, count: 1, id: "mekanism:mekasuit_bodyarmor"}
+[23:36:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Cow] M1_P07 infected lostcities:lostcity
+[23:36:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Infected Human] M1_P07 infected_rider lostcities:lostcity
+[23:36:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Cow] M1_P07 clean minecraft:overworld
+[23:36:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Pig] M1_P07 clean_rider minecraft:overworld

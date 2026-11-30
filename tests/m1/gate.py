@@ -60,6 +60,17 @@ with log.open('w') as stream:
             for dim in ('minecraft:overworld','lostcities:lostcity'):
                 command=f'execute as @e[type=minecraft:item,tag=m0_i04_{tag}] at @s if dimension {dim} run '
                 send(command+f'say M0_I04 {tag} {dim}',command+'data get entity @s Item')
+        for tag,stack in [
+            ('boxed', '{id:"minecraft:shulker_box",count:1,components:{"minecraft:container":[{slot:0,item:{id:"spore:mound_spawnegg",count:1}}]}}'),
+            ('charged', '{id:"mekanism:mekasuit_bodyarmor",count:1,components:{"mekanism:energy":{energy_containers:[42000L]}}}'),
+        ]:
+            send(remote+f'summon minecraft:item 5.2 213.7 16.8 {{Item:{stack},Tags:["m1_{tag}"],NoGravity:1b,PickupDelay:32767s}}')
+            time.sleep(.5)
+            send(remote+f'tp @e[tag=m1_{tag},limit=1] 5.2 213.7 18.2')
+            time.sleep(.8)
+            for dim in ('minecraft:overworld','lostcities:lostcity'):
+                prefix=f'execute as @e[tag=m1_{tag}] at @s if dimension {dim} run '
+                send(prefix+f'say M1_CARGO {tag} {dim}',prefix+'data get entity @s Item')
         for tag,rider in [('infected','spore:inf_human'),('clean','minecraft:pig')]:
             send(remote+f'summon minecraft:cow 5.5 213.7 16.8 {{Tags:["m1_{tag}"],NoAI:1b,NoGravity:1b,Passengers:[{{id:"{rider}",Tags:["m1_{tag}_rider"],NoAI:1b,NoGravity:1b}}]}}')
             time.sleep(.5)
@@ -79,6 +90,8 @@ for name, dimension in {
     "M0_I04 infected_block": "lostcities:lostcity",
     "M0_I04 mound_egg": "lostcities:lostcity",
     "M0_I04 control": "minecraft:overworld",
+    "M1_CARGO boxed": "lostcities:lostcity",
+    "M1_CARGO charged": "minecraft:overworld",
     "M1_P07 infected": "lostcities:lostcity",
     "M1_P07 infected_rider": "lostcities:lostcity",
     "M1_P07 clean": "minecraft:overworld",

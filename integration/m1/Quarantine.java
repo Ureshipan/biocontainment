@@ -5,6 +5,11 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.Container;
+import net.neoforged.neoforge.event.entity.living.MobEffectEvent;
+import net.neoforged.neoforge.event.entity.living.LivingConversionEvent;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.InteractionResult;
@@ -25,6 +30,8 @@ public final class Quarantine {
         NeoForge.EVENT_BUS.addListener(this::beforeTravel);
         NeoForge.EVENT_BUS.addListener(Evacuation::register);
         NeoForge.EVENT_BUS.addListener(this::beforeJoin);
+        NeoForge.EVENT_BUS.addListener(this::beforeEffect);
+        NeoForge.EVENT_BUS.addListener(this::beforeConversion);
         NeoForge.EVENT_BUS.addListener(this::beforeUse);
     }
 
@@ -47,6 +54,19 @@ public final class Quarantine {
         }
     }
 
+    private void beforeEffect(MobEffectEvent.Applicable event) {
+        if (!Homeworld.KEY.equals(event.getEntity().level().dimension())
+                && Evacuation.sporeEffect(event.getEffectInstance())) {
+            event.setResult(MobEffectEvent.Applicable.Result.DO_NOT_APPLY);
+        }
+    }
+
+    private void beforeConversion(LivingConversionEvent.Pre event) {
+        if (!Homeworld.KEY.equals(event.getEntity().level().dimension()) && event.getOutcome().is(CARRIERS)) {
+            event.setCanceled(true);
+        }
+    }
+
     private void beforeUse(PlayerInteractEvent.RightClickBlock event) {
         if (!Homeworld.KEY.equals(event.getLevel().dimension()) && event.getItemStack().is(MATERIALS)) {
             event.setCancellationResult(InteractionResult.FAIL);
@@ -55,7 +75,14 @@ public final class Quarantine {
     }
 
     private static boolean infectious(Entity entity) {
-        return entity.getType().is(CARRIERS)
-            || entity instanceof ItemEntity item && item.getItem().is(MATERIALS);
+        if (entity.getType().is(CARRIERS)) return true;
+        if (entity instanceof ItemEntity item) return Evacuation.unsafeCargo(item.getItem(), 0);
+        if (entity instanceof Container container && Evacuation.unsafeContents(container)) return true;
+        if (entity instanceof ServerPlayer player && Evacuation.playerCargoUnsafe(player)) return true;
+        if (entity instanceof LivingEntity living) {
+            if (living.getActiveEffects().stream().anyMatch(Evacuation::sporeEffect)) return true;
+            for (var stack : living.getAllSlots()) if (Evacuation.unsafeCargo(stack, 0)) return true;
+        }
+        return false;
     }
 }

@@ -19,3 +19,9 @@ ordering="AFTER"
 side="BOTH"
 [[mixins]]
 config="biocontainment.mixins.json"
+[[dependencies.biocontainment]]
+modId="mekanism"
+type="required"
+versionRange="[10.7.19]"
+ordering="AFTER"
+side="BOTH"
