@@ -1,0 +1,12 @@
+[00:01:09] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25598
+[00:01:44] [Server thread/INFO] [minecraft/MinecraftServer]: M0TestClient joined the game
+[00:01:45] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported [Upcoming Engineer] M0TestClient to 2.500000, 171.000000, 2.500000
+[00:01:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Upcoming Engineer] M0TestClient left the game
+[00:01:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Upcoming Engineer] M0TestClient joined the game
+[00:01:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Upcoming Engineer] M0TestClient left the game
+[00:01:50] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+DEDICATED_REJOIN lostcities:lostcity survival
+DEDICATED_EVACUATION minecraft:overworld survival 20
+SAVED "title"
+ops.json after shutdown
+[]
