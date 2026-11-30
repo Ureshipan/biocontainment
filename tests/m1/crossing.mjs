@@ -31,9 +31,19 @@ export async function testCrossing(call, worldId) {
   assert.equal((await player()).dimension,'minecraft:overworld');
   await cmd('sgjourney stargateNetwork dial '+address+' -3-7-11-15-19-23-0- false');
   await new Promise(resolve=>setTimeout(resolve,8000));
-  await cmd('tp @s 5.5 212 16.8');
-  await cmd('tp @s 5.5 212 18.2');
-  const arrived=await until(async()=>{const p=await player();return p.dimension===city&&p;},'survival gate crossing');
+  let arrived;
+  for (const [front, yaw] of [[15,0], [20,180]]) {
+    await cmd('fill 5 212 '+front+' 5 212 '+(front === 15 ? 16 : 18)+' minecraft:stone');
+    await call('mc_teleport',{x:5.5,y:213,z:front+0.5,yaw,pitch:0});
+    await call('mc_keybind',{name:'forward',action:'hold',ticks:25});
+    const result = await player();
+    console.log('WALK',JSON.stringify(result));
+    if (result.dimension === city) {
+      arrived = result;
+      break;
+    }
+  }
+  assert.ok(arrived,'Player did not cross the active horizon');
   assert.equal(arrived.gamemode,'survival');
   console.log('CROSSED',arrived.dimension,arrived.gamemode,JSON.stringify(arrived.pos));
   await cmd('evacuate');
