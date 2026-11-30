@@ -66,9 +66,15 @@ public final class Quarantine {
     }
 
     private void beforeJoin(EntityJoinLevelEvent event) {
-        if (!event.getLevel().isClientSide() && !Homeworld.KEY.equals(event.getLevel().dimension())
-                && event.getEntity().getType().is(CARRIERS)) {
+        if (event.getLevel().isClientSide() || Homeworld.KEY.equals(event.getLevel().dimension())) return;
+        Entity entity = event.getEntity();
+        if (entity.getType().is(CARRIERS)) {
             event.setCanceled(true);
+        } else if (entity instanceof LivingEntity living) {
+            // Saved effects are restored from NBT without firing MobEffectEvent.Applicable.
+            var infections = living.getActiveEffects().stream().filter(Evacuation::sporeEffect)
+                .map(effect -> effect.getEffect()).toList();
+            infections.forEach(living::removeEffect);
         }
     }
 

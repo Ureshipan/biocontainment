@@ -4,3 +4,6 @@
 REJOIN lostcities:lostcity survival
 RESPAWN minecraft:overworld 20 survival
 PERSONAL_BED_RESPAWN minecraft:overworld survival 20
+Error: mc_world_leave: Error: world.leave timed out after 135000ms (the game may be frozen or still loading)
+	at net.minecraft.server.level.ChunkMap.scheduleUnload(minecraft@1.21.1/ChunkMap.java:506)
+	at net.minecraft.server.MinecraftServer.stopServer(minecraft@1.21.1/MinecraftServer.java:616)

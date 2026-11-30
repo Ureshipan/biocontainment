@@ -1,0 +1,10 @@
+base
+[00:06:43] [Server thread/INFO] [minecraft/MinecraftServer]: Cow has the following entity data: [{duration: -1, show_icon: 1b, "neoforge:cures": ["protected_by_totem", "milk"], id: "spore:mycelium_ef"}, {duration: -1, show_icon: 1b, "neoforge:cures": ["protected_by_totem", "milk"], id: "minecraft:speed"}]
+[00:06:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[00:06:43] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+prepatch
+[00:07:14] [Server thread/INFO] [minecraft/MinecraftServer]: Cow has the following entity data: [{duration: -1, show_icon: 1b, "neoforge:cures": ["protected_by_totem", "milk"], id: "minecraft:speed"}, {duration: -1, show_icon: 1b, "neoforge:cures": ["protected_by_totem", "milk"], id: "spore:mycelium_ef"}]
+[00:07:14] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+guard
+[00:08:00] [Server thread/INFO] [minecraft/MinecraftServer]: Cow has the following entity data: [{duration: -1, show_icon: 1b, "neoforge:cures": ["milk", "protected_by_totem"], id: "minecraft:speed"}]
+[00:08:01] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
