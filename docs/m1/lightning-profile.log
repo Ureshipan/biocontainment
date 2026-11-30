@@ -1,0 +1,6 @@
+[00:22:35] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 5, 280, 10
+[00:22:35] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 280, 10 has the following block data: 0L
+[00:22:35] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Lightning Bolt
+[00:22:37] [Server thread/INFO] [minecraft/MinecraftServer]: 5, 280, 10 has the following block data: 0L
+[00:22:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M1_LIGHTNING_CHECKED
+[00:22:39] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
