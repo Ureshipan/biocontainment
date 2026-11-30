@@ -29,7 +29,13 @@ export async function testCrossing(call, worldId) {
   await cmd('gamemode survival');
   await cmd('tp @s 5.5 212 10.0');
   assert.equal((await player()).dimension,'minecraft:overworld');
-  await cmd('sgjourney stargateNetwork dial '+address+' -3-7-11-15-19-23-0- false');
+  const dial = 'sgjourney stargateNetwork dial '+address+' -3-7-11-15-19-23-0- false';
+  await cmd('data merge block 5 211 17 {energy:0L}');
+  assert.match(await cmd(dial),/not enough power/i);
+  assert.equal((await player()).dimension,'minecraft:overworld');
+  console.log('NO_POWER', 'minecraft:overworld');
+  await cmd('data merge block 5 211 17 {energy:1000000L}');
+  await cmd(dial);
   await new Promise(resolve=>setTimeout(resolve,8000));
   let arrived;
   for (const [front, yaw] of [[15,0], [20,180]]) {

@@ -1,0 +1,7 @@
+[00:18:59] [Server thread/INFO] [minecraft/MinecraftServer]: [[Upcoming Engineer] M0TestClient: Recent Feedback: Not enough power (100.0 kFE required)]
+[00:19:02] [Server thread/INFO] [minecraft/MinecraftServer]: [[Upcoming Engineer] M0TestClient: Recent Feedback: Interstellar connection established]
+NO_POWER minecraft:overworld
+CROSSED lostcities:lostcity survival {"x":5.5,"y":59.27893148717066,"z":15.591208311011759}
+LANDED lostcities:lostcity 20 {"x":5.5,"y":47,"z":15.517975865559348}
+RETURNED minecraft:overworld 16.666668
+SAVED "title"
