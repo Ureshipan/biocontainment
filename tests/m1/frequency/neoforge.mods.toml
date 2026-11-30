@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="m1frequencyprobe"
+version="0.0.1"
+displayName="M1 Frequency Probe"

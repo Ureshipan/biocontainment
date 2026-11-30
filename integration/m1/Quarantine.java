@@ -1,5 +1,6 @@
 package biocontainment;
 
+import mekanism.api.event.MekanismTeleportEvent;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
@@ -28,11 +29,19 @@ public final class Quarantine {
 
     public Quarantine() {
         NeoForge.EVENT_BUS.addListener(this::beforeTravel);
+        NeoForge.EVENT_BUS.addListener(this::beforeMachineTeleport);
         NeoForge.EVENT_BUS.addListener(Evacuation::register);
         NeoForge.EVENT_BUS.addListener(this::beforeJoin);
         NeoForge.EVENT_BUS.addListener(this::beforeEffect);
         NeoForge.EVENT_BUS.addListener(this::beforeConversion);
         NeoForge.EVENT_BUS.addListener(this::beforeUse);
+    }
+
+    private void beforeMachineTeleport(MekanismTeleportEvent.GlobalTeleport event) {
+        if (event.isTransDimensional() && (Homeworld.KEY.equals(event.getTargetDimension())
+                || Homeworld.KEY.equals(event.getEntity().level().dimension()))) {
+            event.setCanceled(true);
+        }
     }
 
     private void beforeTravel(StargateEvent.WormholeTravel event) {

@@ -20,7 +20,7 @@ def build(server: Path, destination: Path, include_m1: bool = False) -> None:
     source_root = Path(__file__).resolve().parent
     probes = [(f"m0-{name}", source_root / name) for name in ("reactor", "capability", "bed", "weapon", "spore")]
     if include_m1:
-        probes.append(("m1-worldgen", source_root.parents[1] / "m1/worldgen"))
+        probes.extend((f"m1-{name}", source_root.parents[1] / "m1" / name) for name in ("worldgen", "frequency"))
     for name, source in probes:
         with TemporaryDirectory() as scratch:
             classes = Path(scratch)

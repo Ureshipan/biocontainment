@@ -14,7 +14,7 @@ import net.minecraft.world.item.SpawnEggItem;
 import net.minecraft.world.level.portal.DimensionTransition;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
-final class Evacuation {
+public final class Evacuation {
     static void register(RegisterCommandsEvent event) {
         event.getDispatcher().register(Commands.literal("evacuate")
             .executes(context -> {
@@ -62,7 +62,7 @@ final class Evacuation {
         return false;
     }
 
-    static boolean unsafeCargo(ItemStack stack, int depth) {
+    public static boolean unsafeCargo(ItemStack stack, int depth) {
         if (stack.isEmpty()) return false;
         if (depth >= 16 || stack.is(Quarantine.MATERIALS)) return true;
         if (BuiltInRegistries.ITEM.getKey(stack.getItem()).getNamespace().equals("spore")
