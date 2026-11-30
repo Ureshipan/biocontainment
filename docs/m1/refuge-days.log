@@ -1,0 +1,6 @@
+REFUGE_DAYS 75022 minecraft:overworld survival 20
+SAVED "title"
+[00:28:55] [Server thread/INFO] [minecraft/MinecraftServer]: Sprint completed with 427 ticks per second, or 2.34 ms per tick
+[00:28:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [[Upcoming Engineer] M0TestClient] REFUGE_CLEAR
+[00:28:58] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+Root Infnexus saved-state files: 0

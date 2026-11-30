@@ -63,7 +63,7 @@ try {
     const world = await call('mc_world_create', {
       name: scenario ? 'M1 '+scenario : 'M0 MCTest Smoke',
       seed:'211248', flat:!naturalWorld, structures:naturalWorld, cheats:true,
-      gamemode: scenario === 'respawn' ? 'survival' : 'creative',
+      gamemode: ['respawn','refuge-days'].includes(scenario) ? 'survival' : 'creative',
       timeoutMs:180_000,
     },200_000);
     console.log('WORLD',contentText(world)[0]);

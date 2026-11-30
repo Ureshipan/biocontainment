@@ -5,6 +5,7 @@ import { testEvacuation } from './evacuate.mjs';
 import { testNexusAudience } from './nexus-audience.mjs';
 import { testPortals } from './portals.mjs';
 import { testRespawn } from './respawn.mjs';
+import { testRefugeDays } from './refuge-days.mjs';
 
 const scenarios = new Map([
   ['minecraft:overworld', call => testBed(call,'minecraft:overworld')],
@@ -13,6 +14,7 @@ const scenarios = new Map([
   ['crossing', testCrossing],
   ['evacuate', testEvacuation],
   ['respawn', testRespawn],
+  ['refuge-days', testRefugeDays],
   ['portals', testPortals],
   ['audience', testNexusAudience],
 ]);

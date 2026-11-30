@@ -1,0 +1,10 @@
+base
+[00:28:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M1_MACHINE inbound lostcities:lostcity 6.5
+[00:28:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M1_MACHINE outbound minecraft:overworld 6.5
+[00:28:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M1_MACHINE local minecraft:overworld 25.5
+[00:28:16] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+guard
+[00:28:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M1_MACHINE inbound minecraft:overworld 6.5
+[00:28:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M1_MACHINE outbound lostcities:lostcity 6.5
+[00:28:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M1_MACHINE local minecraft:overworld 25.5
+[00:28:55] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
