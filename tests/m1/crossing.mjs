@@ -21,7 +21,6 @@ export async function testCrossing(call, worldId) {
   await until(async()=> (await cmd('execute if loaded 5 211 17 run say SOURCE_READY')).includes('SOURCE_READY'),'source chunks');
   await cmd('place template sgjourney:stargate/milky_way/terra_stargate 0 210 0');
   await cmd('data merge block 5 211 17 {generation_step:1b,energy:1000000L}');
-  await cmd('save-all flush');
   await call('mc_world_leave', {}, 140_000);
   await call('mc_world_join', {name:worldId, timeoutMs:120_000}, 145_000);
   const address = await until(async()=> (await site('minecraft:overworld')).match(/(-(?:\d+-){9}) \[X: 5\.5 Y: 214\.5 Z: 17\.5\]/)?.[1], 'source registration');
@@ -59,7 +58,26 @@ export async function testCrossing(call, worldId) {
       (await cmd('execute if entity @s[nbt={OnGround:1b}] run say LANDING_STABLE')).includes('LANDING_STABLE') && p;
   }, 'living player on the landing surface');
   console.log('LANDED',grounded.dimension,grounded.health,JSON.stringify(grounded.pos));
-  await cmd('evacuate');
-  const back=await until(async()=>{const p=await player();return p.dimension==='minecraft:overworld'&&p;},'evacuation after first entry');
-  console.log('RETURNED',back.dimension,back.health);
+  await cmd('fill 5 65 15 5 65 16 minecraft:stone');
+  await cmd('fill 5 65 18 5 65 20 minecraft:stone');
+  await cmd('sgjourney stargateNetwork disconnect '+address+' true');
+  await cmd('data merge block 5 64 17 {energy:2000000L}');
+  await cmd('sgjourney stargateNetwork dial '+keys[0][1]+' '+address+' false');
+  await new Promise(resolve=>setTimeout(resolve,8000));
+
+  async function walkFromHome() {
+    await call('mc_teleport',{x:5.5,y:66,z:15.5,yaw:0,pitch:0});
+    await call('mc_keybind',{name:'forward',action:'hold',ticks:25});
+    return player();
+  }
+  await cmd('give @s spore:mound_spawnegg 1');
+  const held = await walkFromHome();
+  assert.equal(held.dimension,city);
+  assert.ok(held.pos.z > 17.5,'Player did not walk past the horizon');
+  console.log('CARGO_BLOCKED',held.dimension,held.gamemode);
+  await cmd('clear @s spore:mound_spawnegg');
+  await walkFromHome();
+  const back=await until(async()=>{const p=await player();return p.dimension==='minecraft:overworld'&&p;},'clean player through return gate');
+  assert.equal(back.gamemode,'survival');
+  console.log('NATIVE_RETURN',back.dimension,back.gamemode,back.health);
 }

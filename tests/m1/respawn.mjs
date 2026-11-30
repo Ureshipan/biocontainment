@@ -23,7 +23,6 @@ export async function testRespawn(call,worldId) {
   await cmd('tp @s 2.5 171 2.5');
   await cmd('effect clear @s minecraft:slow_falling');
   assert.equal((await player()).gamemode,'survival');
-  await cmd('save-all flush');
   await call('mc_world_leave',{},140_000);
   await call('mc_world_join',{name:worldId,timeoutMs:120_000},145_000);
   const joined = await awaitLiving(home);
