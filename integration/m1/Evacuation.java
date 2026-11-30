@@ -75,6 +75,20 @@ public final class Evacuation {
             if (entry.getValue().isPresent() && !BuiltInRegistries.DATA_COMPONENT_TYPE.getKey(entry.getKey())
                     .getNamespace().equals("minecraft")) return true;
         }
+        var potion = stack.get(DataComponents.POTION_CONTENTS);
+        if (potion != null) {
+            for (var effect : potion.getAllEffects()) if (sporeEffect(effect)) return true;
+        }
+        var stew = stack.get(DataComponents.SUSPICIOUS_STEW_EFFECTS);
+        if (stew != null && stew.effects().stream().anyMatch(entry -> entry.effect().unwrapKey()
+                .map(key -> key.location().getNamespace().equals("spore")).orElse(false))) return true;
+        var food = stack.get(DataComponents.FOOD);
+        if (food != null && (food.effects().stream().anyMatch(entry -> sporeEffect(entry.effect()))
+                || food.usingConvertsTo().map(result -> unsafeCargo(result, depth + 1)).orElse(false))) return true;
+        var projectiles = stack.get(DataComponents.CHARGED_PROJECTILES);
+        if (projectiles != null) {
+            for (var projectile : projectiles.getItems()) if (unsafeCargo(projectile, depth + 1)) return true;
+        }
         var contents = stack.get(DataComponents.CONTAINER);
         if (contents != null) {
             for (var child : contents.nonEmptyItems()) if (unsafeCargo(child, depth + 1)) return true;
