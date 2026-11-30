@@ -1,0 +1,8 @@
+{
+  "point_of_origin": "sgjourney:terra",
+  "symbols": "sgjourney:terra",
+  "address_region": "biocontainment:homeworld",
+  "preload_stargate_structures": [
+    "biocontainment:landing"
+  ]
+}

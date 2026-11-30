@@ -21,7 +21,8 @@ abstract class ChunkMapMixin {
         if (Homeworld.KEY.equals(level.dimension())) return;
         var available = chunkGeneratorState.possibleStructureSets();
         var allowed = available.stream().filter(set -> !set.unwrapKey()
-            .map(key -> key.location().getNamespace().equals("spore")).orElse(false)).toList();
+            .map(key -> key.location().getNamespace().equals("spore")
+                || key.location().toString().equals("biocontainment:landing")).orElse(false)).toList();
         if (allowed.size() != available.size()) {
             ((StructureStateAccess)(Object)chunkGeneratorState).biocontainment$setStructureSets(allowed);
         }

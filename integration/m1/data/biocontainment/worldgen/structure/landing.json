@@ -1,0 +1,22 @@
+{
+  "type": "sgjourney:stargate_pedestal",
+  "start_pool": "sgjourney:stargate/milky_way/terra_stargate",
+  "size": 1,
+  "max_distance_from_center": 80,
+  "biomes": "#minecraft:is_overworld",
+  "step": "strongholds",
+  "start_height": {
+    "absolute": 1
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "use_expansion_hack": false,
+  "spawn_overrides": {},
+  "stargate_modifiers": {
+    "local_point_of_origin": true,
+    "primary": true,
+    "protected": true
+  },
+  "dhd_modifiers": {
+    "protected": true
+  }
+}

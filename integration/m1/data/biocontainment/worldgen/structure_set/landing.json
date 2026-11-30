@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "biocontainment:landing",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "sgjourney:unique_placement",
+    "x": 0,
+    "z": 0,
+    "salt": 211248
+  }
+}
