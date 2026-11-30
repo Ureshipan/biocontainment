@@ -1,0 +1,22 @@
+{
+  "status": "unresolved_candidates_not_a_lock",
+  "minecraft": "1.21.1",
+  "java": 21,
+  "neoforge_min_candidate": "21.1.234",
+  "required_candidates": [
+    {"name":"SQ Nuclear","provider":"curseforge","slug":"sq-nuclear","version":"0.99.6.2","project_id":1803929},
+    {"name":"GeckoLib","provider":"curseforge","slug":"geckolib","version":"resolve >=4.9.3"},
+    {"name":"Stargate Journey","provider":"curseforge","slug":"sgjourney","version":"0.6.55"},
+    {"name":"The Lost Cities","provider":"curseforge","slug":"the-lost-cities","version":"8.4.8","project_id":269024},
+    {"name":"Fungal Infection: Spore","provider":"curseforge","slug":"fungal-infection-spore","version":"2.2.0j","project_id":678295},
+    {"name":"Spore Infnexus","provider":"curseforge","slug":"fungal-infection-spore-infnexus","version":"2.0.4","project_id":1543648},
+    {"name":"Defense Turrets","provider":"curseforge","slug":"defenseturrets","version":"1.2.0 (check 1.3.0 on Modrinth)","project_id":1547729},
+    {"name":"Mekanism","provider":"curseforge","slug":"mekanism","version":"10.7.19.85","project_id":268560},
+    {"name":"Mekanism Tools","provider":"curseforge","slug":"mekanism-tools","version":"resolve compatible with 10.7.19.85"},
+    {"name":"Mekanism Weapons","provider":"curseforge","slug":"mekanism-weapons","version":"4.3","project_id":929829},
+    {"name":"Mekanism Extra Modules","provider":"curseforge","slug":"mekanism-extra-modules","version":"0.1.0-beta.3","project_id":1604167}
+  ],
+  "integration_candidates":["KubeJS","Rhino","JEI","FTB Quests (if needed)","Jade (optional)","In Control! (if needed)","spark"],
+  "performance_candidates":["FerriteCore","ModernFix","Sodium","Lithium","Entity Culling"],
+  "excluded":["Mekanism Generators","Techguns","Create","Oritech","Immersive Engineering","Industrial Foregoing","RFTools","Applied Energistics 2","Draconic Evolution","extra infections","C2ME initial baseline"]
+}
