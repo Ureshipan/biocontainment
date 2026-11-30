@@ -16,9 +16,14 @@ classpath = [patched, *sorted(args.server.glob("libraries/**/*.jar")), *sorted(a
 with tempfile.TemporaryDirectory() as work:
     subprocess.run(["javac", "--release", "21", "-proc:none", "-cp", os.pathsep.join(map(str, classpath)),
                     "-d", work, *map(str, sorted(root.rglob("*.java")))], check=True)
-    with zipfile.ZipFile(args.output, "x", zipfile.ZIP_DEFLATED) as jar:
-        jar.write(root / "neoforge.mods.toml", "META-INF/neoforge.mods.toml")
-        jar.write(root / "biocontainment.mixins.json", "biocontainment.mixins.json")
-        for base, pattern in [(Path(work), "*.class"), (root, "data/**/*.json")]:
-            for path in sorted(base.rglob(pattern)):
-                jar.write(path, path.relative_to(base))
+    entries = {"META-INF/neoforge.mods.toml": root / "neoforge.mods.toml",
+               "biocontainment.mixins.json": root / "biocontainment.mixins.json"}
+    for base, pattern in [(Path(work), "*.class"), (root, "data/**/*.json")]:
+        for path in base.rglob(pattern):
+            entries[path.relative_to(base).as_posix()] = path
+    with zipfile.ZipFile(args.output, "x") as jar:
+        for name, path in sorted(entries.items()):
+            # Fixed ZIP metadata keeps the Packwiz index identical across clean builds.
+            info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            info.external_attr = 0o100644 << 16
+            jar.writestr(info, path.read_bytes(), compress_type=zipfile.ZIP_DEFLATED)

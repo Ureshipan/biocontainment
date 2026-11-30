@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#spore:fungal_blocks",
+    "#spore:ground_foliage",
+    "#spore:wall_foliage",
+    "#spore:roof_foliage",
+    "#spore:underwater_blocks",
+    "spore:hive_spawn",
+    "spore:overgrown_spawner",
+    "spore:infested_cobblestone"
+  ]
+}

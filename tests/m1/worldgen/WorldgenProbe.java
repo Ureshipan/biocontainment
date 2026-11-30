@@ -2,6 +2,9 @@ package biocontainment.tests;
 
 import static net.minecraft.commands.Commands.literal;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
@@ -18,8 +21,30 @@ public final class WorldgenProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m1mutation").requires(s -> s.hasPermission(4))
+            .executes(ctx -> mutation(ctx.getSource().getLevel())));
         event.getDispatcher().register(literal("m1worldgen").requires(s -> s.hasPermission(4))
             .executes(ctx -> check(ctx.getSource().getLevel())));
+    }
+
+    private int mutation(ServerLevel level) {
+        var registry = level.registryAccess().registryOrThrow(Registries.BLOCK);
+        var infected = registry.get(ResourceLocation.parse("spore:infested_cobblestone"));
+        var cdu = registry.get(ResourceLocation.parse("spore:cdu"));
+        var infection = level.registryAccess().registryOrThrow(Registries.MOB_EFFECT)
+            .getHolder(ResourceLocation.parse("spore:mycelium_ef")).orElseThrow();
+        var pos = new BlockPos(49, 117, 49);
+        level.setBlockAndUpdate(pos, Blocks.STONE.defaultBlockState());
+        boolean write = level.setBlockAndUpdate(pos, infected.defaultBlockState());
+        var observed = registry.getKey(level.getBlockState(pos).getBlock());
+        boolean device = level.setBlockAndUpdate(pos, cdu.defaultBlockState());
+        boolean vanilla = level.setBlockAndUpdate(pos, Blocks.MYCELIUM.defaultBlockState());
+        var cow = EntityType.COW.create(level);
+        boolean active = cow.addEffect(new MobEffectInstance(infection,200));
+        boolean speed = cow.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED,200));
+        System.out.printf("M1_MUTATION dim=%s write=%s observed=%s cdu=%s vanillaMycelium=%s infection=%s speed=%s%n",
+            level.dimension().location(), write, observed, device, vanilla, active, speed);
+        return 1;
     }
 
     private int check(ServerLevel level) {

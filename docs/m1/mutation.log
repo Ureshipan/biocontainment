@@ -1,0 +1,5 @@
+M1_MUTATION dim=minecraft:overworld write=false observed=minecraft:stone cdu=true vanillaMycelium=true infection=false speed=true
+M1_MUTATION dim=minecraft:the_nether write=false observed=minecraft:stone cdu=true vanillaMycelium=true infection=false speed=true
+M1_MUTATION dim=minecraft:the_end write=false observed=minecraft:stone cdu=true vanillaMycelium=true infection=false speed=true
+M1_MUTATION dim=sgjourney:athos write=false observed=minecraft:stone cdu=true vanillaMycelium=true infection=false speed=true
+M1_MUTATION dim=lostcities:lostcity write=true observed=spore:infested_cobblestone cdu=true vanillaMycelium=true infection=true speed=true

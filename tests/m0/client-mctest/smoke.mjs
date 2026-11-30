@@ -54,9 +54,11 @@ try {
   console.log('TITLE',JSON.stringify({state:ready.state,screen:ready.screen,version:ready.minecraftVersion,loader:ready.loader,loaderVersion:ready.loaderVersion}));
   if (ready.state !== 'title') throw new Error('Expected a fresh test client at the title screen');
   await screenshot('m0-title');
-  const world = await call('mc_world_create',{name:'M0 MCTest Smoke',seed:'211248',flat:true,structures:false,cheats:true,gamemode:'creative',timeoutMs:120_000},145_000);
+  const world = await call('mc_world_create',{name:'M0 MCTest Smoke',seed:'211248',flat:true,structures:false,cheats:true,gamemode:process.argv[3] === 'respawn' ? 'survival' : 'creative',timeoutMs:120_000},145_000);
   console.log('WORLD',contentText(world)[0]);
-  if (process.argv[3] === 'evacuate') {
+  if (process.argv[3] === 'respawn') {
+    await (await import('../../m1/respawn.mjs')).testRespawn(call, JSON.parse(contentText(world)[0]).levelId);
+  } else if (process.argv[3] === 'evacuate') {
     await (await import('../../m1/evacuate.mjs')).testEvacuation(call);
   } else if (process.argv[3] === 'egg') {
     await (await import('../../m1/egg.mjs')).testEgg(call);
