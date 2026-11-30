@@ -1,0 +1,5 @@
+M1_WORLDGEN dim=minecraft:overworld sets=21 spore=0 foliage=0/16
+M1_WORLDGEN dim=minecraft:the_nether sets=4 spore=0 foliage=0/16
+M1_WORLDGEN dim=minecraft:the_end sets=2 spore=0 foliage=0/16
+M1_WORLDGEN dim=sgjourney:athos sets=1 spore=0 foliage=0/16
+M1_WORLDGEN dim=lostcities:lostcity sets=34 spore=13 foliage=16/16

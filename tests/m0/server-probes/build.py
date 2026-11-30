@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 import zipfile
 
 
-def build(server: Path, destination: Path) -> None:
+def build(server: Path, destination: Path, include_m1: bool = False) -> None:
     patched = server / "libraries/net/neoforged/neoforge/21.1.248/neoforge-21.1.248-server.jar"
     if not patched.is_file():
         raise FileNotFoundError(f"Install the M0 NeoForge server first: {patched}")
@@ -18,8 +18,10 @@ def build(server: Path, destination: Path) -> None:
     mods = sorted(server.glob("mods/*.jar"))
     classpath = os.pathsep.join(map(str, (patched, *libraries, *mods)))
     source_root = Path(__file__).resolve().parent
-    for name in ("reactor", "capability", "bed", "weapon", "spore"):
-        source = source_root / name
+    probes = [(f"m0-{name}", source_root / name) for name in ("reactor", "capability", "bed", "weapon", "spore")]
+    if include_m1:
+        probes.append(("m1-worldgen", source_root.parents[1] / "m1/worldgen"))
+    for name, source in probes:
         with TemporaryDirectory() as scratch:
             classes = Path(scratch)
             subprocess.run(
@@ -27,7 +29,7 @@ def build(server: Path, destination: Path) -> None:
                  "-d", str(classes), str(next(source.glob("*.java")))],
                 check=True,
             )
-            jar = destination / f"m0-{name}-probe.jar"
+            jar = destination / f"{name}-probe.jar"
             with zipfile.ZipFile(jar, "x", zipfile.ZIP_DEFLATED) as archive:
                 archive.write(source / "neoforge.mods.toml", "META-INF/neoforge.mods.toml")
                 for compiled in sorted(classes.rglob("*.class")):
@@ -39,5 +41,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("server", type=Path, help="installed M0 server directory")
     parser.add_argument("destination", type=Path, help="new directory outside mods")
+    parser.add_argument("--include-m1", action="store_true", help="also compile the M1 worldgen probe")
     args = parser.parse_args()
-    build(args.server.resolve(), args.destination.resolve())
+    build(args.server.resolve(), args.destination.resolve(), args.include_m1)
