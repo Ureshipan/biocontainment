@@ -54,42 +54,47 @@ try {
   console.log('TITLE',JSON.stringify({state:ready.state,screen:ready.screen,version:ready.minecraftVersion,loader:ready.loader,loaderVersion:ready.loaderVersion}));
   if (ready.state !== 'title') throw new Error('Expected a fresh test client at the title screen');
   await screenshot('m0-title');
-  const world = await call('mc_world_create',{name:'M0 MCTest Smoke',seed:'211248',flat:true,structures:false,cheats:true,gamemode:process.argv[3] === 'respawn' ? 'survival' : 'creative',timeoutMs:120_000},145_000);
-  console.log('WORLD',contentText(world)[0]);
-  if (process.argv[3] === 'respawn') {
-    await (await import('../../m1/respawn.mjs')).testRespawn(call, JSON.parse(contentText(world)[0]).levelId);
-  } else if (process.argv[3] === 'evacuate') {
-    await (await import('../../m1/evacuate.mjs')).testEvacuation(call);
-  } else if (process.argv[3] === 'egg') {
-    await (await import('../../m1/egg.mjs')).testEgg(call);
-  } else if (process.argv[3]) {
-    const expected = process.argv[3];
-    if (!['lostcities:lostcity','minecraft:overworld'].includes(expected)) throw Error('Unknown expected bed destination');
-    await (await import('../../m1/bed.mjs')).testBed(call,expected);
+  const scenario = process.argv[3];
+  if (scenario === 'dedicated') {
+    const { testDedicated } = await import('../../m1/dedicated.mjs');
+    await testDedicated(call,process.argv[4] ?? '127.0.0.1:25598');
   } else {
-    const control = await call('mc_key',{key:'e'});
-    console.log('INPUT',contentText(control)[0]);
-    await new Promise(resolve => setTimeout(resolve,750));
-    const inventory = JSON.parse(contentText(await call('mc_snapshot'))[0]);
-    if (!JSON.stringify(inventory.screen).toLowerCase().includes('inventory')) {
-      throw new Error(`Input did not open inventory: ${JSON.stringify(inventory.screen)}`);
+    const naturalWorld = scenario === 'crossing';
+    const world = await call('mc_world_create', {
+      name: scenario ? 'M1 '+scenario : 'M0 MCTest Smoke',
+      seed:'211248', flat:!naturalWorld, structures:naturalWorld, cheats:true,
+      gamemode: scenario === 'respawn' ? 'survival' : 'creative',
+      timeoutMs:180_000,
+    },200_000);
+    console.log('WORLD',contentText(world)[0]);
+    if (process.argv[3]) {
+      const { runScenario } = await import('../../m1/client.mjs');
+      await runScenario(process.argv[3], call, JSON.parse(contentText(world)[0]).levelId);
+    } else {
+      const control = await call('mc_key',{key:'e'});
+      console.log('INPUT',contentText(control)[0]);
+      await new Promise(resolve => setTimeout(resolve,750));
+      const inventory = JSON.parse(contentText(await call('mc_snapshot'))[0]);
+      if (!JSON.stringify(inventory.screen).toLowerCase().includes('inventory')) {
+        throw new Error(`Input did not open inventory: ${JSON.stringify(inventory.screen)}`);
+      }
+      console.log('INVENTORY',JSON.stringify(inventory.screen));
+      await screenshot('m0-inventory');
+      await call('mc_key',{key:'escape'});
+      await call('mc_command',{command:'gamerule doMobSpawning false'});
+      await call('mc_command',{command:'fill -3 80 -3 3 80 3 minecraft:stone'});
+      await call('mc_command',{command:'setblock 0 81 0 sgjourney:milky_way_dhd'});
+      await call('mc_teleport',{x:0.5,y:81,z:-1.5});
+      await call('mc_use_on',{x:0,y:81,z:0,face:'up'});
+      await new Promise(resolve => setTimeout(resolve,750));
+      const dhd = JSON.parse(contentText(await call('mc_snapshot'))[0]);
+      if (!JSON.stringify(dhd.screen).includes('MilkyWayDHDScreen')) {
+        throw new Error(`DHD UI did not open: ${JSON.stringify(dhd.screen)}`);
+      }
+      console.log('DHD',JSON.stringify(dhd.screen));
+      await screenshot('m0-dhd');
+      await call('mc_key',{key:'escape'});
     }
-    console.log('INVENTORY',JSON.stringify(inventory.screen));
-    await screenshot('m0-inventory');
-    await call('mc_key',{key:'escape'});
-    await call('mc_command',{command:'gamerule doMobSpawning false'});
-    await call('mc_command',{command:'fill -3 80 -3 3 80 3 minecraft:stone'});
-    await call('mc_command',{command:'setblock 0 81 0 sgjourney:milky_way_dhd'});
-    await call('mc_teleport',{x:0.5,y:81,z:-1.5});
-    await call('mc_use_on',{x:0,y:81,z:0,face:'up'});
-    await new Promise(resolve => setTimeout(resolve,750));
-    const dhd = JSON.parse(contentText(await call('mc_snapshot'))[0]);
-    if (!JSON.stringify(dhd.screen).includes('MilkyWayDHDScreen')) {
-      throw new Error(`DHD UI did not open: ${JSON.stringify(dhd.screen)}`);
-    }
-    console.log('DHD',JSON.stringify(dhd.screen));
-    await screenshot('m0-dhd');
-    await call('mc_key',{key:'escape'});
   }
   await call('mc_world_leave',{},140_000);
   console.log('SAVED',JSON.stringify((await state()).state));

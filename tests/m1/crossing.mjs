@@ -1,0 +1,42 @@
+import assert from 'node:assert/strict';
+
+export async function testCrossing(call, worldId) {
+  const cmd = async command => JSON.parse((await call('mc_command',{command,ticks:20})).content[0].text).output.map(line => line.text).join('\n');
+  const player = async () => JSON.parse((await call('mc_player')).content[0].text);
+  const city = 'lostcities:lostcity';
+  const site = async dim=>cmd('sgjourney stargateNetwork getAllStargates '+dim);
+  async function until(fn,label) {
+    for(let i=0;i<60;i++) {
+      const result = await fn();
+      if(result) return result;
+      await new Promise(resolve=>setTimeout(resolve,300));
+    }
+    throw Error('Timed out waiting for '+label);
+  }
+  const lines = await until(async()=>{const s=await site(city);return s.includes('[X:')&&s;},'native home landing');
+  const keys = [...lines.matchAll(/(-(?:\d+-){9}) \[X:/g)];
+  assert.equal(keys.length,1,lines);
+  await cmd('tp @s 5.5 213 14.5');
+  await cmd('forceload add 0 0 15 31');
+  await until(async()=> (await cmd('execute if loaded 5 211 17 run say SOURCE_READY')).includes('SOURCE_READY'),'source chunks');
+  await cmd('place template sgjourney:stargate/milky_way/terra_stargate 0 210 0');
+  await cmd('data merge block 5 211 17 {generation_step:1b,energy:1000000L}');
+  await cmd('save-all flush');
+  await call('mc_world_leave', {}, 140_000);
+  await call('mc_world_join', {name:worldId, timeoutMs:120_000}, 145_000);
+  const address = await until(async()=> (await site('minecraft:overworld')).match(/(-(?:\d+-){9}) \[X: 5\.5 Y: 214\.5 Z: 17\.5\]/)?.[1], 'source registration');
+  await cmd('gamemode survival');
+  await cmd('tp @s 5.5 212 10.0');
+  assert.equal((await player()).dimension,'minecraft:overworld');
+  const feedback=await cmd('sgjourney stargateNetwork dial '+address+' -3-7-11-15-19-23-0- false');
+  assert.match(feedback,/connection established/i);
+  await new Promise(resolve=>setTimeout(resolve,8000));
+  await cmd('tp @s 5.5 212 16.8');
+  await cmd('tp @s 5.5 212 18.2');
+  const arrived=await until(async()=>{const p=await player();return p.dimension===city&&p;},'survival gate crossing');
+  assert.equal(arrived.gamemode,'survival');
+  console.log('CROSSED',arrived.dimension,arrived.gamemode,JSON.stringify(arrived.pos));
+  await cmd('evacuate');
+  const back=await until(async()=>{const p=await player();return p.dimension==='minecraft:overworld'&&p;},'evacuation after first entry');
+  console.log('RETURNED',back.dimension,back.health);
+}
