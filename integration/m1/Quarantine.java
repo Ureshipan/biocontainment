@@ -18,11 +18,12 @@ import net.povstalec.sgjourney.common.events.custom.StargateEvent;
 public final class Quarantine {
     private static final TagKey<EntityType<?>> CARRIERS = TagKey.create(Registries.ENTITY_TYPE,
         ResourceLocation.parse("biocontainment:infectious_carriers"));
-    private static final TagKey<Item> MATERIALS = TagKey.create(Registries.ITEM,
+    static final TagKey<Item> MATERIALS = TagKey.create(Registries.ITEM,
         ResourceLocation.parse("biocontainment:infectious_materials"));
 
     public Quarantine() {
         NeoForge.EVENT_BUS.addListener(this::beforeTravel);
+        NeoForge.EVENT_BUS.addListener(Evacuation::register);
         NeoForge.EVENT_BUS.addListener(this::beforeJoin);
         NeoForge.EVENT_BUS.addListener(this::beforeUse);
     }

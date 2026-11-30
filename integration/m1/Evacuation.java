@@ -1,0 +1,77 @@
+package biocontainment;
+
+import net.minecraft.commands.Commands;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.Container;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.SpawnEggItem;
+import net.minecraft.world.level.portal.DimensionTransition;
+import net.neoforged.neoforge.event.RegisterCommandsEvent;
+
+final class Evacuation {
+    static void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(Commands.literal("evacuate")
+            .executes(context -> {
+                ServerPlayer player = context.getSource().getPlayerOrException();
+                String reason = refusal(player);
+                if (reason != null) {
+                    context.getSource().sendFailure(Component.literal(reason));
+                    return 0;
+                }
+                var refuge = player.server.overworld();
+                return player.changeDimension(new DimensionTransition(refuge, player,
+                    DimensionTransition.PLAY_PORTAL_SOUND)) == null ? 0 : 1;
+            }));
+    }
+
+    private static String refusal(ServerPlayer player) {
+        if (!Homeworld.KEY.equals(player.level().dimension())) return "Эвакуация доступна только на родине.";
+        if (!player.isAlive() || player.isPassenger() || player.isVehicle()) return "Для эвакуации сойдите с транспорта.";
+        if (player.getActiveEffects().stream().anyMatch(effect -> effect.getEffect().unwrapKey()
+                .map(key -> key.location().getNamespace().equals("spore")).orElse(false))) {
+            return "Эвакуация отклонена. Обнаружен эффект Spore.";
+        }
+        if (player.containerMenu != player.inventoryMenu || !player.inventoryMenu.getCarried().isEmpty()) {
+            return "Перед эвакуацией закройте меню и освободите курсор.";
+        }
+        if (unsafeContents(player.getInventory()) || unsafeContents(player.getEnderChestInventory())
+                || unsafeContents(player.inventoryMenu.getCraftSlots())) {
+            return "Эвакуация отклонена. Оставьте заражённый или непроверяемый груз на родине.";
+        }
+        return null;
+    }
+
+    private static boolean unsafeContents(Container container) {
+        for (int slot = 0; slot < container.getContainerSize(); slot++) {
+            if (unsafeCargo(container.getItem(slot), 0)) return true;
+        }
+        return false;
+    }
+
+    static boolean unsafeCargo(ItemStack stack, int depth) {
+        if (stack.isEmpty()) return false;
+        if (depth >= 16 || stack.is(Quarantine.MATERIALS)) return true;
+        if (BuiltInRegistries.ITEM.getKey(stack.getItem()).getNamespace().equals("spore")
+                && (stack.getItem() instanceof BlockItem || stack.getItem() instanceof SpawnEggItem)) return true;
+        if (stack.has(DataComponents.BLOCK_ENTITY_DATA) || stack.has(DataComponents.ENTITY_DATA)
+                || stack.has(DataComponents.BUCKET_ENTITY_DATA) || stack.has(DataComponents.CUSTOM_DATA)) return true;
+        // An opaque mod component may hold a portable machine inventory or a captured block.
+        for (var entry : stack.getComponentsPatch().entrySet()) {
+            if (entry.getValue().isPresent() && !BuiltInRegistries.DATA_COMPONENT_TYPE.getKey(entry.getKey())
+                    .getNamespace().equals("minecraft")) return true;
+        }
+        var contents = stack.get(DataComponents.CONTAINER);
+        if (contents != null) {
+            for (var child : contents.nonEmptyItems()) if (unsafeCargo(child, depth + 1)) return true;
+        }
+        var bundle = stack.get(DataComponents.BUNDLE_CONTENTS);
+        if (bundle != null) {
+            for (var child : bundle.items()) if (unsafeCargo(child, depth + 1)) return true;
+        }
+        return false;
+    }
+}

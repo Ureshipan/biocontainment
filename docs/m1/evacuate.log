@@ -1,0 +1,7 @@
+DENIED egg lostcities:lostcity
+DENIED shulker lostcities:lostcity
+DENIED ender_chest lostcities:lostcity
+DENIED infection lostcities:lostcity
+ARRIVED minecraft:overworld survival stone=3
+DENIED from_refuge minecraft:overworld
+SAVED "title"
