@@ -1,0 +1,5 @@
+[23:26:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M1_RESTART_REFUGE_CLEAR
+[23:26:40] [Server thread/INFO] [minecraft/MinecraftServer]:   dome=shell=0/2 layer=0 biomass-ring=5/4 sweep=6 (working, last at (45,95,49)@r4) ground-map=98 siege=idle phase-timer=1080t garrison=0/0(loaded) kill-pressure=0.0 creep=0
+[23:26:40] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 1084L
+[23:26:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Infection Nexus] M1_NEXUS lostcities:lostcity
+[23:26:52] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 1911L

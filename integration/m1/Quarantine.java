@@ -16,7 +16,6 @@ import net.povstalec.sgjourney.common.events.custom.StargateEvent;
 
 @Mod("biocontainment")
 public final class Quarantine {
-    private static final ResourceLocation HOME = ResourceLocation.parse("lostcities:lostcity");
     private static final TagKey<EntityType<?>> CARRIERS = TagKey.create(Registries.ENTITY_TYPE,
         ResourceLocation.parse("biocontainment:infectious_carriers"));
     private static final TagKey<Item> MATERIALS = TagKey.create(Registries.ITEM,
@@ -34,21 +33,21 @@ public final class Quarantine {
             event.setCanceled(true);
             return;
         }
-        if (!HOME.equals(event.getDestinationStargate().getDimension().location())
+        if (!Homeworld.KEY.equals(event.getDestinationStargate().getDimension())
                 && event.getTraveler().getSelfAndPassengers().anyMatch(Quarantine::infectious)) {
             event.setCanceled(true);
         }
     }
 
     private void beforeJoin(EntityJoinLevelEvent event) {
-        if (!event.getLevel().isClientSide() && !HOME.equals(event.getLevel().dimension().location())
+        if (!event.getLevel().isClientSide() && !Homeworld.KEY.equals(event.getLevel().dimension())
                 && event.getEntity().getType().is(CARRIERS)) {
             event.setCanceled(true);
         }
     }
 
     private void beforeUse(PlayerInteractEvent.RightClickBlock event) {
-        if (!HOME.equals(event.getLevel().dimension().location()) && event.getItemStack().is(MATERIALS)) {
+        if (!Homeworld.KEY.equals(event.getLevel().dimension()) && event.getItemStack().is(MATERIALS)) {
             event.setCancellationResult(InteractionResult.FAIL);
             event.setCanceled(true);
         }

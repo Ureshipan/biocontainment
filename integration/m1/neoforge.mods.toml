@@ -11,3 +11,11 @@ type="required"
 versionRange="[0.6.55]"
 ordering="AFTER"
 side="BOTH"
+[[dependencies.biocontainment]]
+modId="infnexus"
+type="required"
+versionRange="[2.0.4]"
+ordering="AFTER"
+side="BOTH"
+[[mixins]]
+config="biocontainment.mixins.json"

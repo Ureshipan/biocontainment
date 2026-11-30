@@ -1,0 +1,5 @@
+[23:25:37] [Server thread/INFO] [minecraft/MinecraftServer]: Nexus summoned at x=49 y=98 z=49.
+[23:25:39] [Server thread/INFO] [minecraft/MinecraftServer]:   dome=shell=0/2 layer=0 biomass-ring=0/0 sweep=0 (working) ground-map=0 siege=idle phase-timer=40t garrison=0/0(loaded) kill-pressure=0.0 creep=0
+[23:25:39] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 40L
+[23:25:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Infection Nexus] M1_NEXUS lostcities:lostcity
+[23:25:51] [Server thread/INFO] [minecraft/MinecraftServer]: Infection Nexus has the following entity data: 862L
