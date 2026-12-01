@@ -1,0 +1,13 @@
+# Minecraft 1.21.1 / NeoForge 21.1.248 / Java 21.0.13.1 / adapter 0.3.5
+# Zero-FE interval 250 ticks, interval with two SQ RTGs 300 ticks.
+[11:41:20] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 6, 256, 10
+[11:41:20] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 6, 257, 10
+M3_SG_CRYSTAL raw=1 sgjourney:raw_naquadah lava=0 liquidOut=0 liquidIn=0 base=1 sgjourney:crystal_base output=0 minecraft:air liquidizerFE=0 crystallizerFE=0
+M3_SG_CRYSTAL raw=1 sgjourney:raw_naquadah lava=1000 liquidOut=0 liquidIn=0 base=1 sgjourney:crystal_base output=0 minecraft:air liquidizerFE=0 crystallizerFE=0
+[11:41:25] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 5, 256, 10
+[11:41:25] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 5, 257, 10
+[11:41:25] [Server thread/INFO] [minecraft/MinecraftServer]: Modified block data of 5, 256, 10
+[11:41:25] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 7, 257, 10
+[11:41:25] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 7, 258, 10
+[11:41:25] [Server thread/INFO] [minecraft/MinecraftServer]: Modified block data of 7, 257, 10
+M3_SG_CRYSTAL raw=0 minecraft:air lava=900 liquidOut=0 liquidIn=0 base=0 minecraft:air output=1 sgjourney:transfer_crystal liquidizerFE=1000000 crystallizerFE=1000000

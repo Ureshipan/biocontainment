@@ -26,6 +26,8 @@ import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.energy.IEnergyStorage;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
+import net.povstalec.sgjourney.common.block_entities.tech.CrystallizerEntity;
+import net.povstalec.sgjourney.common.block_entities.tech.NaquadahLiquidizerEntity;
 
 import static net.minecraft.commands.Commands.literal;
 
@@ -36,6 +38,12 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m3sgcrystal")
+            .requires(source -> source.hasPermission(4))
+            .then(literal("load").executes(context -> checkSgCrystalLine(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()), true)))
+            .then(literal("report").executes(context -> checkSgCrystalLine(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()), false))));
         event.getDispatcher().register(literal("m3enrich")
             .requires(source -> source.hasPermission(4))
             .then(literal("seven").executes(context -> checkNaquadahEnrichment(context.getSource().getLevel(),
@@ -210,6 +218,30 @@ public final class CapabilityProbe {
         }
         System.out.printf("M3_NAQUADAH ore=none chunk=%s%n", position);
         return 0;
+    }
+
+    private static int checkSgCrystalLine(ServerLevel level, BlockPos pos, boolean load) {
+        if (!(level.getBlockEntity(pos.above()) instanceof NaquadahLiquidizerEntity liquidizer)
+                || !(level.getBlockEntity(pos) instanceof CrystallizerEntity crystallizer)) {
+            throw new IllegalStateException("Expected a Liquidizer directly above a Crystallizer");
+        }
+        if (load) {
+            var raw = BuiltInRegistries.ITEM.get(ResourceLocation.parse("sgjourney:raw_naquadah"));
+            var base = BuiltInRegistries.ITEM.get(ResourceLocation.parse("sgjourney:crystal_base"));
+            liquidizer.itemInputHandler.setStackInSlot(0, new ItemStack(raw));
+            liquidizer.fluidItemInputHandler.setStackInSlot(0, new ItemStack(Items.LAVA_BUCKET));
+            crystallizer.crystalBaseHandler.setStackInSlot(0, new ItemStack(base));
+            crystallizer.primaryIngredientHandler.setStackInSlot(0, new ItemStack(Items.REDSTONE, 3));
+            crystallizer.secondaryIngredientHandler.setStackInSlot(0, new ItemStack(Items.GLOWSTONE_DUST, 3));
+        }
+        int liquidizerFe = requireEnergy(level, pos.above()).getEnergyStored();
+        int crystallizerFe = requireEnergy(level, pos).getEnergyStored();
+        System.out.printf("M3_SG_CRYSTAL raw=%s lava=%d liquidOut=%d liquidIn=%d base=%s output=%s liquidizerFE=%d crystallizerFE=%d%n",
+                liquidizer.itemInputHandler.getStackInSlot(0), liquidizer.getInputFluidStack().getAmount(),
+                liquidizer.getOutputFluidStack().getAmount(), crystallizer.getFluidStack().getAmount(),
+                crystallizer.crystalBaseHandler.getStackInSlot(0), crystallizer.outputHandler.getStackInSlot(0),
+                liquidizerFe, crystallizerFe);
+        return 1;
     }
 
     private static int checkNaquadahEnrichment(ServerLevel level, BlockPos pos, int count) {
