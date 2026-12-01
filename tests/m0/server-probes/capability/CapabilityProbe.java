@@ -25,6 +25,10 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m2cdufe")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> verifyCdu(requireEnergy(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition())))));
         event.getDispatcher().register(literal("m0capabilities")
             .requires(source -> source.hasPermission(4))
             .executes(context -> {
@@ -59,6 +63,25 @@ public final class CapabilityProbe {
         IEnergyStorage found = Capabilities.EnergyStorage.BLOCK.getCapability(level, pos, null, null, Direction.WEST);
         if (found == null) throw new IllegalStateException("M0 capability missing at " + pos);
         return found;
+    }
+
+    private static int verifyCdu(IEnergyStorage storage) {
+        int initial = storage.getEnergyStored();
+        int predicted = storage.receiveEnergy(Integer.MAX_VALUE, true);
+        int afterSimulation = storage.getEnergyStored();
+        int actual = storage.receiveEnergy(Integer.MAX_VALUE, false);
+        int afterReceive = storage.getEnergyStored();
+        int negative = storage.receiveEnergy(-1, false);
+        int simulatedExtract = storage.extractEnergy(Integer.MAX_VALUE, true);
+        int actualExtract = storage.extractEnergy(Integer.MAX_VALUE, false);
+        int end = storage.getEnergyStored();
+        boolean pass = initial == 0 && predicted > 0 && predicted == storage.getMaxEnergyStored()
+            && afterSimulation == initial && actual == predicted && afterReceive == actual
+            && negative == 0 && simulatedExtract == 0 && actualExtract == 0 && end == actual;
+        System.out.printf("M2_CDU_FE %s initial=%d simIn=%d afterSim=%d received=%d afterIn=%d negative=%d simOut=%d out=%d end=%d%n",
+            pass ? "PASS" : "FAIL", initial, predicted, afterSimulation, actual, afterReceive,
+            negative, simulatedExtract, actualExtract, end);
+        return pass ? 1 : 0;
     }
 
     private static void verify(String name, IEnergyStorage storage, int amount) {

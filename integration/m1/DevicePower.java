@@ -1,22 +1,26 @@
 package biocontainment;
 
 import com.Harbinger.Spore.core.SblockEntities;
+import com.example.turrets.client.registry.ModBlockEntities;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.energy.EnergyStorage;
 import net.neoforged.neoforge.energy.IEnergyStorage;
 
-public interface CduPower {
+public interface DevicePower {
     IEnergyStorage biocontainmentEnergy();
 
     static void register(RegisterCapabilitiesEvent event) {
         event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, SblockEntities.CDU.get(),
-                (cdu, side) -> ((CduPower) cdu).biocontainmentEnergy());
+                (device, side) -> ((DevicePower) device).biocontainmentEnergy());
+        event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, ModBlockEntities.UV_SEARCHLIGHT.get(),
+                (device, side) -> ((DevicePower) device).biocontainmentEnergy());
     }
 
     final class Input extends EnergyStorage {
         private final BlockEntity owner;
+        private long lastPaid = Long.MIN_VALUE;
 
         public Input(BlockEntity owner, int capacity) {
             super(capacity, capacity, 0);
@@ -36,17 +40,21 @@ public interface CduPower {
             return received;
         }
 
-        public boolean hasCharge() {
-            return energy == capacity;
+        public boolean payForTick(long tick) {
+            if (energy < capacity || lastPaid == tick) return false;
+            energy = 0;
+            lastPaid = tick;
+            owner.setChanged();
+            return true;
         }
 
-        public void spendCharge() {
-            energy = 0;
-            owner.setChanged();
+        public boolean paidRecently(long tick) {
+            return lastPaid == tick || lastPaid == tick - 1;
         }
 
         public void restore(int stored) {
             energy = Math.clamp(stored, 0, capacity);
+            lastPaid = Long.MIN_VALUE;
         }
     }
 }

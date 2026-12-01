@@ -18,10 +18,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(value = CDUBlockEntity.class, remap = false)
-public abstract class CduPowerMixin extends BlockEntity implements biocontainment.CduPower {
+public abstract class CduPowerMixin extends BlockEntity implements biocontainment.DevicePower {
     @Unique private static final int biocontainment$cost = 14_000;
     @Unique private static final String biocontainment$energyKey = "biocontainment:cdu_energy";
-    @Unique private long biocontainment$lastPaid = Long.MIN_VALUE;
 
     protected CduPowerMixin(BlockEntityType<?> type, BlockPos pos, BlockState state) {
         super(type, pos, state);
@@ -33,8 +32,8 @@ public abstract class CduPowerMixin extends BlockEntity implements biocontainmen
     }
 
     @Unique
-    private final biocontainment.CduPower.Input biocontainment$input =
-            new biocontainment.CduPower.Input(this, biocontainment$cost);
+    private final biocontainment.DevicePower.Input biocontainment$input =
+            new biocontainment.DevicePower.Input(this, biocontainment$cost);
 
     @Inject(method = "serverTick", at = @At("HEAD"), cancellable = true)
     private static void biocontainment$charge(Level level, BlockPos pos, BlockState state,
@@ -42,19 +41,16 @@ public abstract class CduPowerMixin extends BlockEntity implements biocontainmen
         var power = (CduPowerMixin) (Object) cdu;
         long tick = level.getGameTime();
         if (level.isClientSide || cdu.getFuel() <= 0 || !CDUBlock.isCDUUsable(pos, level)
-                || !power.biocontainment$input.hasCharge() || power.biocontainment$lastPaid == tick) {
+                || !power.biocontainment$input.payForTick(tick)) {
             callback.cancel();
-            return;
         }
-        power.biocontainment$input.spendCharge();
-        power.biocontainment$lastPaid = tick;
     }
 
     @Inject(method = "isRunning", at = @At("RETURN"), cancellable = true)
     private void biocontainment$requirePaidWork(CallbackInfoReturnable<Boolean> callback) {
         if (level == null || level.isClientSide) return;
         long tick = level.getGameTime();
-        if (biocontainment$lastPaid != tick && biocontainment$lastPaid != tick - 1) {
+        if (!biocontainment$input.paidRecently(tick)) {
             callback.setReturnValue(false);
         }
     }
@@ -67,6 +63,5 @@ public abstract class CduPowerMixin extends BlockEntity implements biocontainmen
     @Inject(method = "loadAdditional", at = @At("TAIL"))
     private void biocontainment$loadEnergy(CompoundTag tag, HolderLookup.Provider provider, CallbackInfo callback) {
         biocontainment$input.restore(tag.getInt(biocontainment$energyKey));
-        biocontainment$lastPaid = Long.MIN_VALUE;
     }
 }

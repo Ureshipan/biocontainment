@@ -30,7 +30,7 @@ public final class Quarantine {
         ResourceLocation.parse("biocontainment:infectious_materials"));
 
     public Quarantine(IEventBus modBus) {
-        modBus.addListener(CduPower::register);
+        modBus.addListener(DevicePower::register);
         NeoForge.EVENT_BUS.addListener(this::beforeTravel);
         NeoForge.EVENT_BUS.addListener(this::beforeMachineTeleport);
         NeoForge.EVENT_BUS.addListener(this::beforeRingConnection);
