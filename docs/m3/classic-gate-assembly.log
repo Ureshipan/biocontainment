@@ -1,0 +1,5 @@
+# Minecraft 1.21.1 / NeoForge 21.1.248 / Java 21.0.13.1 / adapter 0.3.5
+# Disposable Overworld, seed 211248, base at 8/265/7
+M3_GATE result=SUCCESS formed=true rings=14 chevrons=9
+[11:44:39] [Server thread/INFO] [minecraft/MinecraftServer]: 8, 265, 7 has the following block data: 0L
+[11:44:40] [Server thread/INFO] [minecraft/MinecraftServer]: -8-29-21-15-23-28-4-6-0- [X: 8.5 Y: 268.5 Z: 7.5]

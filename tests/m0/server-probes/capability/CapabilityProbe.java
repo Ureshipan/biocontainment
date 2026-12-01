@@ -2,7 +2,10 @@ package m0feprobe;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
+import java.util.UUID;
 import java.util.stream.StreamSupport;
+import com.mojang.authlib.GameProfile;
 import mekanism.api.Action;
 import mekanism.api.AutomationType;
 import mekanism.common.recipe.MekanismRecipeType;
@@ -13,20 +16,28 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.tags.BiomeTags;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.tags.BiomeTags;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CraftingInput;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.item.crafting.SingleRecipeInput;
 import net.minecraft.world.level.ChunkPos;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.Vec3;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.common.util.FakePlayer;
 import net.neoforged.neoforge.energy.IEnergyStorage;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import net.povstalec.sgjourney.common.block_entities.tech.CrystallizerEntity;
+import net.povstalec.sgjourney.common.blocks.stargate.ClassicStargateBaseBlock;
+import net.povstalec.sgjourney.common.blocks.stargate.ClassicStargateBlock;
+import net.povstalec.sgjourney.common.blockstates.Orientation;
+import net.povstalec.sgjourney.common.blockstates.StargatePart;
 import net.povstalec.sgjourney.common.block_entities.tech.NaquadahLiquidizerEntity;
 
 import static net.minecraft.commands.Commands.literal;
@@ -38,6 +49,10 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m3assemblegate")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> assembleClassicGate(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()))));
         event.getDispatcher().register(literal("m3sgcrystal")
             .requires(source -> source.hasPermission(4))
             .then(literal("load").executes(context -> checkSgCrystalLine(context.getSource().getLevel(),
@@ -218,6 +233,44 @@ public final class CapabilityProbe {
         }
         System.out.printf("M3_NAQUADAH ore=none chunk=%s%n", position);
         return 0;
+    }
+
+    private static int assembleClassicGate(ServerLevel level, BlockPos pos) {
+        var gate = (ClassicStargateBlock) BuiltInRegistries.BLOCK.get(ResourceLocation.parse("sgjourney:classic_stargate"));
+        var base = (ClassicStargateBaseBlock) BuiltInRegistries.BLOCK.get(ResourceLocation.parse("sgjourney:classic_stargate_base_block"));
+        var ring = BuiltInRegistries.BLOCK.get(ResourceLocation.parse("sgjourney:classic_stargate_ring_block"));
+        var chevron = BuiltInRegistries.BLOCK.get(ResourceLocation.parse("sgjourney:classic_stargate_chevron_block"));
+        var chevrons = Set.of(StargatePart.LEFT, StargatePart.LEFT3_ABOVE, StargatePart.LEFT3_ABOVE4,
+                StargatePart.LEFT2_ABOVE6, StargatePart.ABOVE6, StargatePart.RIGHT2_ABOVE6,
+                StargatePart.RIGHT3_ABOVE4, StargatePart.RIGHT3_ABOVE, StargatePart.RIGHT);
+        var facing = Direction.NORTH;
+        var state = base.defaultBlockState().setValue(ClassicStargateBaseBlock.FACING, facing);
+        int rings = 0;
+        int locks = 0;
+        for (var part : gate.getParts()) {
+            var target = part.getRingPos(pos, facing, Orientation.REGULAR);
+            if (!level.isLoaded(target) || !level.isEmptyBlock(target)) {
+                throw new IllegalStateException("Expected empty, loaded fixture position at " + target);
+            }
+        }
+        for (var part : gate.getParts()) {
+            var target = part.getRingPos(pos, facing, Orientation.REGULAR);
+            if (part == StargatePart.BASE) {
+                level.setBlockAndUpdate(target, state);
+            } else if (chevrons.contains(part)) {
+                level.setBlockAndUpdate(target, chevron.defaultBlockState());
+                locks++;
+            } else {
+                level.setBlockAndUpdate(target, ring.defaultBlockState());
+                rings++;
+            }
+        }
+        var player = new FakePlayer(level, new GameProfile(UUID.randomUUID(), "M3GateBuilder"));
+        var hit = new BlockHitResult(Vec3.atCenterOf(pos), facing, pos, false);
+        var result = base.useItemOn(ItemStack.EMPTY, state, level, pos, player, InteractionHand.MAIN_HAND, hit);
+        System.out.printf("M3_GATE result=%s formed=%s rings=%d chevrons=%d%n",
+                result, level.getBlockState(pos).is(gate), rings, locks);
+        return level.getBlockState(pos).is(gate) ? 1 : 0;
     }
 
     private static int checkSgCrystalLine(ServerLevel level, BlockPos pos, boolean load) {
