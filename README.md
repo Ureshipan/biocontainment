@@ -9,7 +9,7 @@ Minecraft Java 1.21.1 / NeoForge / Java 21. Спецификация от 30.11.
 python3 tools/build_m1_pack.py "$server" "$new_pack_dir" --packwiz "$packwiz"
 ```
 
-[Результаты приёмки M1](docs/M1_REPORT.md) · [Ход работ и проверки M2](docs/M2_REPORT.md) · [Рецепты и проверки M3](docs/M3_REPORT.md)
+[Результаты приёмки M1](docs/M1_REPORT.md) · [Ход работ и проверки M2](docs/M2_REPORT.md) · [Рецепты и проверки M3](docs/M3_REPORT.md) · [Заражение родины M4](docs/M4_REPORT.md)
 
 ## Начало
 1. Распаковать в новый каталог, `git init`, открыть его в агенте.

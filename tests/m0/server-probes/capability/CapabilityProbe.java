@@ -49,6 +49,10 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m4outbreak")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> reportNearbyBiomass(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()))));
         event.getDispatcher().register(literal("m3assemblegate")
             .requires(source -> source.hasPermission(4))
             .executes(context -> assembleClassicGate(context.getSource().getLevel(),
@@ -233,6 +237,20 @@ public final class CapabilityProbe {
         }
         System.out.printf("M3_NAQUADAH ore=none chunk=%s%n", position);
         return 0;
+    }
+
+    private static int reportNearbyBiomass(ServerLevel level, BlockPos center) {
+        var biomass = BuiltInRegistries.BLOCK.get(ResourceLocation.parse("spore:biomass_block"));
+        var rooted = BuiltInRegistries.BLOCK.get(ResourceLocation.parse("spore:rooted_biomass"));
+        int count = 0;
+        for (var pos : BlockPos.betweenClosed(center.getX() - 12, level.getMinBuildHeight(), center.getZ() - 12,
+                center.getX() + 12, level.getMaxBuildHeight() - 1, center.getZ() + 12)) {
+            if (!level.isLoaded(pos)) continue;
+            var state = level.getBlockState(pos);
+            if (state.is(biomass) || state.is(rooted)) count++;
+        }
+        System.out.printf("M4_OUTBREAK biomass=%d x=%d z=%d%n", count, center.getX(), center.getZ());
+        return count;
     }
 
     private static int assembleClassicGate(ServerLevel level, BlockPos pos) {

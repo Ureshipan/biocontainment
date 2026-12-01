@@ -1,0 +1,15 @@
+{
+  "structures": [
+    { "structure": "spore:homeworld_biomass_outbreak", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 9,
+    "separation": 4,
+    "salt": 38214571,
+    "exclusion_zone": {
+      "other_set": "biocontainment:landing",
+      "chunk_count": 4
+    }
+  }
+}

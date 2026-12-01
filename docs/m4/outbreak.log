@@ -1,0 +1,35 @@
+# Minecraft 1.21.1 / NeoForge 21.1.248 / Java 21.0.13.1 / adapter 0.3.6
+# Disposable seed 211248
+[12:11:37] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest biocontainment:landing is at [0, ~, 0] (35 blocks away)
+[12:11:38] [Server thread/INFO] [minecraft/MinecraftServer]: Could not find a structure of type "spore:homeworld_biomass_outbreak" nearby
+[12:11:38] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest spore:homeworld_biomass_outbreak is at [-128, ~, -128] (181 blocks away)
+[12:11:39] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest spore:homeworld_biomass_outbreak is at [160, ~, 32] (35 blocks away)
+[12:11:39] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest spore:homeworld_biomass_outbreak is at [48, ~, 160] (50 blocks away)
+[12:11:40] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest spore:homeworld_biomass_outbreak is at [-128, ~, 0] (16 blocks away)
+[12:11:40] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest spore:homeworld_biomass_outbreak is at [0, ~, -80] (64 blocks away)
+M4_OUTBREAK biomass=132 x=-128 z=-128
+M4_OUTBREAK biomass=75 x=-128 z=0
+M4_OUTBREAK biomass=75 x=0 z=-80
+M4_OUTBREAK biomass=51 x=48 z=160
+M4_OUTBREAK biomass=0 x=160 z=32
+M4_OUTBREAK biomass=0 x=160 z=32
+[12:14:22] [Server thread/INFO] [minecraft/MinecraftServer]: Marked 25 chunks in lostcities:lostcity from [435, 435] to [439, 439] to be force loaded
+[12:14:23] [Server thread/INFO] [minecraft/MinecraftServer]: Nexus summoned at x=6992 y=96 z=6992.
+[12:14:39] [Server thread/INFO] [minecraft/MinecraftServer]: Nexus #1 at (6992,96,6992): phase=I state=ACTIVE points=1/100 (total 1/500) age=1200t
+[12:14:39] [Server thread/INFO] [minecraft/MinecraftServer]:   dome=shell=0/2 layer=0 biomass-ring=3/4 sweep=7 (settled) ground-map=97 siege=idle phase-timer=1200t garrison=0/0(loaded) kill-pressure=0.0 creep=0
+[12:14:39] [Server thread/INFO] [minecraft/MinecraftServer]: Unmarked 25 chunks in lostcities:lostcity from [435, 435] to [439, 439] for force loading
+[12:14:39] [Server thread/INFO] [minecraft/MinecraftServer]: No force loaded chunks were found in lostcities:lostcity
+M4_SAVED chunk=10,2 status=minecraft:full bbox=[160, 162, 32, 166, 174, 38] biomass=75
+# Disposable seed 671039
+[12:14:40] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest biocontainment:landing is at [0, ~, 0] (45 blocks away)
+[12:14:41] [Server thread/INFO] [minecraft/MinecraftServer]: Could not find a structure of type "spore:homeworld_biomass_outbreak" nearby
+[12:14:41] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest spore:homeworld_biomass_outbreak is at [-112, ~, -96] (147 blocks away)
+[12:14:42] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest spore:homeworld_biomass_outbreak is at [208, ~, 32] (71 blocks away)
+[12:14:42] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest spore:homeworld_biomass_outbreak is at [32, ~, 192] (57 blocks away)
+[12:14:43] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest spore:homeworld_biomass_outbreak is at [-128, ~, 16] (22 blocks away)
+[12:14:43] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest spore:homeworld_biomass_outbreak is at [48, ~, -112] (57 blocks away)
+M4_OUTBREAK biomass=132 x=-128 z=16
+M4_OUTBREAK biomass=51 x=-112 z=-96
+M4_OUTBREAK biomass=75 x=32 z=192
+M4_OUTBREAK biomass=132 x=48 z=-112
+M4_OUTBREAK biomass=35 x=208 z=32
