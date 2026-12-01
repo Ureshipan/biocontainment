@@ -7,6 +7,7 @@ import mekanism.api.Action;
 import mekanism.api.AutomationType;
 import mekanism.common.recipe.MekanismRecipeType;
 import mekanism.common.tile.machine.TileEntityCrusher;
+import mekanism.common.tile.machine.TileEntityEnrichmentChamber;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -15,6 +16,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.BiomeTags;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CraftingInput;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.item.crafting.SingleRecipeInput;
@@ -34,6 +36,18 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m3enrich")
+            .requires(source -> source.hasPermission(4))
+            .then(literal("seven").executes(context -> checkNaquadahEnrichment(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()), 7)))
+            .then(literal("one").executes(context -> checkNaquadahEnrichment(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()), 1)))
+            .then(literal("report").executes(context -> checkNaquadahEnrichment(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()), 0))));
+        event.getDispatcher().register(literal("m3crystalbase")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> checkCrystalBase(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()))));
         event.getDispatcher().register(literal("m3findnaquadah")
             .requires(source -> source.hasPermission(4))
             .executes(context -> findNaquadah(context.getSource().getLevel(),
@@ -198,6 +212,38 @@ public final class CapabilityProbe {
         return 0;
     }
 
+    private static int checkNaquadahEnrichment(ServerLevel level, BlockPos pos, int count) {
+        if (!(level.getBlockEntity(pos) instanceof TileEntityEnrichmentChamber chamber)) {
+            throw new IllegalStateException("Expected an Enrichment Chamber at " + pos);
+        }
+        var slots = chamber.getInventorySlots(null);
+        var input = slots.get(0);
+        var output = slots.get(1);
+        if (count > 0) {
+            var raw = new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse("sgjourney:raw_naquadah")), count);
+            if (!input.insertItem(raw, Action.EXECUTE, AutomationType.MANUAL).isEmpty()) {
+                throw new IllegalStateException("Enrichment Chamber rejected the raw naquadah");
+            }
+        }
+        System.out.printf("M3_ENRICH input=%s output=%s joules=%d%n",
+                input.getStack(), output.getStack(), chamber.getEnergyContainer().getEnergy());
+        return 1;
+    }
+
+    private static int checkCrystalBase(ServerLevel level, BlockPos pos) {
+        if (!(level.getBlockEntity(pos) instanceof TileEntityEnrichmentChamber chamber)) {
+            throw new IllegalStateException("Expected an Enrichment Chamber at " + pos);
+        }
+        var pure = chamber.getInventorySlots(null).get(1).getStack().copy();
+        var diamond = new ItemStack(Items.DIAMOND);
+        var empty = ItemStack.EMPTY;
+        var input = CraftingInput.of(3, 3, List.of(
+                empty, diamond, empty,
+                diamond, pure, diamond,
+                empty, diamond, empty));
+        return craft(level, input, "sgjourney:crystal_base", 1).isEmpty() ? 0 : 1;
+    }
+
     private static int checkCrusher(ServerLevel level, BlockPos pos, boolean load) {
         if (!(level.getBlockEntity(pos) instanceof TileEntityCrusher crusher)) {
             throw new IllegalStateException("Expected a Crusher at " + pos);
@@ -286,7 +332,10 @@ public final class CapabilityProbe {
         for (String id : ids) {
             items.add(new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse(id))));
         }
-        CraftingInput input = CraftingInput.of(width, height, items);
+        return craft(level, CraftingInput.of(width, height, items), wanted, count);
+    }
+
+    private static ItemStack craft(ServerLevel level, CraftingInput input, String wanted, int count) {
         var match = level.getRecipeManager().getRecipeFor(RecipeType.CRAFTING, input, level);
         ItemStack output = match.map(holder -> holder.value().assemble(input, level.registryAccess())).orElse(ItemStack.EMPTY);
         String outputId = BuiltInRegistries.ITEM.getKey(output.getItem()).toString();

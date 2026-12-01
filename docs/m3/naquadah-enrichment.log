@@ -1,0 +1,9 @@
+# Minecraft 1.21.1 / NeoForge 21.1.248 / Java 21.0.13.1 / adapter 0.3.5
+# Each observation after loading input follows a separate 250-tick sprint.
+[11:38:05] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 15, 246, 5
+[11:38:05] [Server thread/INFO] [minecraft/MinecraftServer]: Modified block data of 15, 246, 5
+M3_ENRICH input=7 sgjourney:raw_naquadah output=0 minecraft:air joules=20000
+M3_ENRICH input=7 sgjourney:raw_naquadah output=0 minecraft:air joules=20000
+M3_ENRICH input=8 sgjourney:raw_naquadah output=0 minecraft:air joules=20000
+M3_ENRICH input=0 minecraft:air output=1 sgjourney:pure_naquadah joules=10000
+M0_CRAFT PASS recipe=sgjourney:crystal_base output=sgjourney:crystal_base count=1

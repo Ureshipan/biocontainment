@@ -1,0 +1,10 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "count": 8,
+    "item": "sgjourney:raw_naquadah"
+  },
+  "output": {
+    "id": "sgjourney:pure_naquadah"
+  }
+}
