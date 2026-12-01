@@ -1,0 +1,4 @@
+[10:52:07] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+M2_ARMOR_CHARGE before cubeJ=1000000 armorJ=0
+M2_ARMOR_CHARGE after cubeJ=0 armorJ=1000000
+[10:52:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

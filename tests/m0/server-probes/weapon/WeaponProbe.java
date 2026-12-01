@@ -6,7 +6,9 @@ import mekanism.api.Action;
 import mekanism.api.AutomationType;
 import mekanism.api.energy.IEnergyContainer;
 import mekanism.common.item.gear.ItemMekaSuitArmor;
+import mekanism.common.tile.TileEntityEnergyCube;
 import mekanism.common.util.StorageUtils;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
@@ -29,6 +31,12 @@ public final class WeaponProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m2chargearmor")
+            .requires(source -> source.hasPermission(4))
+            .then(literal("prepare").executes(context -> checkCharging(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()), true)))
+            .then(literal("measure").executes(context -> checkCharging(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()), false))));
         event.getDispatcher().register(literal("m0weapon")
             .requires(source -> source.hasPermission(4))
             .executes(context -> check(context.getSource().getLevel())));
@@ -68,6 +76,26 @@ public final class WeaponProbe {
         }
         System.out.printf("M0_WEAPON %s joules=%d->%d health=%f->%f exception=%s%n",
             caseName, initial, energy.getEnergy(), health, target.getHealth(), thrown);
+    }
+
+    private static int checkCharging(ServerLevel level, BlockPos pos, boolean prepare) {
+        if (!(level.getBlockEntity(pos) instanceof TileEntityEnergyCube cube)) {
+            throw new IllegalStateException("Expected Mekanism energy cube at " + pos);
+        }
+        var chargeSlot = cube.getInventorySlots(null).get(1);
+        if (prepare) {
+            if (!chargeSlot.isEmpty()) throw new IllegalStateException("Expected an empty charge slot");
+            ItemStack armor = new ItemStack(BuiltInRegistries.ITEM.get(
+                ResourceLocation.parse("mekanism:mekasuit_bodyarmor")));
+            if (!chargeSlot.insertItem(armor, Action.EXECUTE, AutomationType.MANUAL).isEmpty()) {
+                throw new IllegalStateException("The charge slot rejected the chestplate");
+            }
+        }
+        IEnergyContainer energy = StorageUtils.getEnergyContainer(chargeSlot.getStack(), 0);
+        if (energy == null) throw new IllegalStateException("Expected a chargeable chestplate");
+        System.out.printf("M2_ARMOR_CHARGE %s cubeJ=%d armorJ=%d%n",
+            prepare ? "before" : "after", cube.getEnergyContainer().getEnergy(), energy.getEnergy());
+        return 1;
     }
 
     private static int checkArmor(ServerLevel level) {
