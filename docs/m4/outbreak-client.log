@@ -1,0 +1,14 @@
+# Minecraft 1.21.1 / NeoForge 21.1.248 / Java 21.0.13.1 / adapter 0.3.6 / seed 211248
+# First arrival. First selector is Nexus only, second is any tagged infectious carrier within 128 blocks.
+[12:19:32] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported [Upcoming Engineer] M0TestClient to 5.500000, 68.000000, 18.500000
+[12:19:33] [Server thread/INFO] [minecraft/MinecraftServer]: The time is 1000
+[12:19:33] [Server thread/INFO] [minecraft/MinecraftServer]: Test failed
+[12:20:10] [Server thread/INFO] [minecraft/MinecraftServer]: Test failed
+# Retry at an outbreak. The same 96-block selector followed each 600-tick window.
+[12:23:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Upcoming Engineer] M0TestClient joined the game
+[12:23:17] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported [Upcoming Engineer] M0TestClient to 3.500000, 73.000000, -76.500000
+[12:23:17] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 1000
+[12:23:39] [Server thread/INFO] [minecraft/MinecraftServer]: Test passed, count: 14
+[12:23:40] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 18000
+[12:24:17] [Server thread/INFO] [minecraft/MinecraftServer]: Test passed, count: 41
+[12:24:17] [Server thread/INFO] [minecraft/MinecraftServer]: No force loaded chunks were found in lostcities:lostcity
