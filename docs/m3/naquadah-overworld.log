@@ -1,0 +1,19 @@
+# Minecraft 1.21.1 / NeoForge 21.1.248 / Java 21.0.13.1 / disposable seed 211248
+# Adapter 0.3.2
+M3_ORES feature=nuclearsq:ore_lithium overworld=53 nether=0
+M3_ORES feature=sgjourney:ore_naquadah overworld=0 nether=0
+M3_ORES feature=sgjourney:ore_naquadah_extra overworld=0 nether=0
+M3_ORES feature=sgjourney:ore_naquadah_nether overworld=0 nether=0
+# Adapter 0.3.3, first generation in region 8/8
+M3_ORES feature=nuclearsq:ore_lithium overworld=53 nether=0
+M3_ORES feature=sgjourney:ore_naquadah overworld=53 nether=0
+M3_ORES feature=sgjourney:ore_naquadah_extra overworld=0 nether=0
+M3_ORES feature=sgjourney:ore_naquadah_nether overworld=0 nether=0
+[11:25:37] [Server thread/INFO] [minecraft/MinecraftServer]: Test passed
+[11:25:46] [Server thread/INFO] [minecraft/MinecraftServer]: Marked 4 chunks in Overworld from [256, 256] to [257, 257] to be force loaded
+M3_NAQUADAH ore=sgjourney:naquadah_ore position=4101 40 4096
+M3_NAQUADAH ore=sgjourney:naquadah_ore position=4096 9 4112
+M3_NAQUADAH ore=sgjourney:deepslate_naquadah_ore position=4123 -4 4096
+M3_NAQUADAH ore=sgjourney:deepslate_naquadah_ore position=4122 -9 4112
+[11:26:09] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 1 [Raw Naquadah] from loot table sgjourney:blocks/naquadah_ore
+[11:26:09] [Server thread/INFO] [minecraft/MinecraftServer]: Raw Naquadah has the following entity data: {count: 1, id: "sgjourney:raw_naquadah"}

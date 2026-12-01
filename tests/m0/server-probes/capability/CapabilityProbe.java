@@ -2,6 +2,7 @@ package m0feprobe;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.stream.StreamSupport;
 import mekanism.api.Action;
 import mekanism.api.AutomationType;
 import mekanism.common.recipe.MekanismRecipeType;
@@ -9,12 +10,15 @@ import mekanism.common.tile.machine.TileEntityCrusher;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.BiomeTags;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.CraftingInput;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.item.crafting.SingleRecipeInput;
+import net.minecraft.world.level.ChunkPos;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.common.NeoForge;
@@ -30,6 +34,13 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m3findnaquadah")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> findNaquadah(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()))));
+        event.getDispatcher().register(literal("m3ores")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> reportOreFeatures(context.getSource().getLevel())));
         event.getDispatcher().register(literal("m3crusher")
             .requires(source -> source.hasPermission(4))
             .then(literal("load").executes(context -> checkCrusher(context.getSource().getLevel(),
@@ -146,6 +157,45 @@ public final class CapabilityProbe {
         var station = List.of(sheet, "minecraft:chest", sheet, circuit, "mekanism:steel_casing", circuit, sheet, board, sheet);
         if (!craft(level, station, "mekanism:modification_station").isEmpty()) crafted++;
         return crafted;
+    }
+
+    private static int reportOreFeatures(ServerLevel level) {
+        var biomes = level.registryAccess().registryOrThrow(Registries.BIOME);
+        var features = level.registryAccess().registryOrThrow(Registries.PLACED_FEATURE);
+        for (String id : List.of("nuclearsq:ore_lithium", "sgjourney:ore_naquadah",
+                "sgjourney:ore_naquadah_extra",
+                "sgjourney:ore_naquadah_nether")) {
+            var feature = features.get(ResourceLocation.parse(id));
+            if (feature == null) {
+                System.out.printf("M3_ORES feature=%s missing%n", id);
+                continue;
+            }
+            long overworld = StreamSupport.stream(biomes.getTagOrEmpty(BiomeTags.IS_OVERWORLD).spliterator(), false)
+                    .filter(biome -> biome.value().getGenerationSettings().hasFeature(feature)).count();
+            long nether = StreamSupport.stream(biomes.getTagOrEmpty(BiomeTags.IS_NETHER).spliterator(), false)
+                    .filter(biome -> biome.value().getGenerationSettings().hasFeature(feature)).count();
+            System.out.printf("M3_ORES feature=%s overworld=%d nether=%d%n", id, overworld, nether);
+        }
+        return 1;
+    }
+
+    private static int findNaquadah(ServerLevel level, BlockPos origin) {
+        var chunk = level.getChunkSource().getChunkNow(origin.getX() >> 4, origin.getZ() >> 4);
+        if (chunk == null) throw new IllegalStateException("Expected a loaded chunk at " + origin);
+        ChunkPos position = chunk.getPos();
+        var stoneOre = BuiltInRegistries.BLOCK.get(ResourceLocation.parse("sgjourney:naquadah_ore"));
+        var deepslateOre = BuiltInRegistries.BLOCK.get(ResourceLocation.parse("sgjourney:deepslate_naquadah_ore"));
+        for (BlockPos block : BlockPos.betweenClosed(position.getMinBlockX(), -32, position.getMinBlockZ(),
+                position.getMaxBlockX(), 64, position.getMaxBlockZ())) {
+            var state = chunk.getBlockState(block);
+            if (state.is(stoneOre) || state.is(deepslateOre)) {
+                System.out.printf("M3_NAQUADAH ore=%s position=%d %d %d%n",
+                        BuiltInRegistries.BLOCK.getKey(state.getBlock()), block.getX(), block.getY(), block.getZ());
+                return 1;
+            }
+        }
+        System.out.printf("M3_NAQUADAH ore=none chunk=%s%n", position);
+        return 0;
     }
 
     private static int checkCrusher(ServerLevel level, BlockPos pos, boolean load) {
