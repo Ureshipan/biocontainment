@@ -11,6 +11,14 @@ python3 tools/build_m1_pack.py "$server" "$new_pack_dir" --packwiz "$packwiz"
 
 [Результаты приёмки M1](docs/M1_REPORT.md) · [Ход работ и проверки M2](docs/M2_REPORT.md) · [Рецепты и проверки M3](docs/M3_REPORT.md) · [Заражение родины M4](docs/M4_REPORT.md)
 
+## Сборка 0.3.6
+
+- [Архив импорта CurseForge](releases/Biocontainment-0.3.6-CurseForge.zip)
+- [Профиль Packwiz](releases/Biocontainment-0.3.6-Packwiz.zip)
+- [Проверки и контрольные суммы](releases/README.md)
+
+Для самостоятельной сборки профиля этой версии добавьте `--release` к команде выше. Для первой игры создайте новый мир, чтобы Lost Cities сгенерировал очаги на родине.
+
 ## Начало
 1. Распаковать в новый каталог, `git init`, открыть его в агенте.
 2. Установить JDK 21, Git, Python 3.11+ и [Packwiz](https://packwiz.infra.link/). Для ручных клиентских испытаний использовать Prism Launcher или CurseForge.
