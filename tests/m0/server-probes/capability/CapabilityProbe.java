@@ -2,7 +2,10 @@ package m0feprobe;
 
 import java.util.ArrayList;
 import java.util.List;
+import mekanism.api.Action;
+import mekanism.api.AutomationType;
 import mekanism.common.recipe.MekanismRecipeType;
+import mekanism.common.tile.machine.TileEntityCrusher;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -27,6 +30,12 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m3crusher")
+            .requires(source -> source.hasPermission(4))
+            .then(literal("load").executes(context -> checkCrusher(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()), true)))
+            .then(literal("report").executes(context -> checkCrusher(context.getSource().getLevel(),
+                    BlockPos.containing(context.getSource().getPosition()), false))));
         event.getDispatcher().register(literal("m3lithium")
             .requires(source -> source.hasPermission(4))
             .executes(context -> checkLithium(context.getSource().getLevel())));
@@ -137,6 +146,25 @@ public final class CapabilityProbe {
         var station = List.of(sheet, "minecraft:chest", sheet, circuit, "mekanism:steel_casing", circuit, sheet, board, sheet);
         if (!craft(level, station, "mekanism:modification_station").isEmpty()) crafted++;
         return crafted;
+    }
+
+    private static int checkCrusher(ServerLevel level, BlockPos pos, boolean load) {
+        if (!(level.getBlockEntity(pos) instanceof TileEntityCrusher crusher)) {
+            throw new IllegalStateException("Expected a Crusher at " + pos);
+        }
+        var slots = crusher.getInventorySlots(null);
+        var input = slots.get(0);
+        var output = slots.get(1);
+        if (load) {
+            if (!input.isEmpty() || !output.isEmpty()) throw new IllegalStateException("Expected empty Crusher slots");
+            var ingot = new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse("nuclearsq:lithium_ingot_sqc")));
+            if (!input.insertItem(ingot, Action.EXECUTE, AutomationType.MANUAL).isEmpty()) {
+                throw new IllegalStateException("Crusher rejected the SQ ingot");
+            }
+        }
+        System.out.printf("M3_CRUSHER input=%s output=%s joules=%d%n",
+            input.getStack(), output.getStack(), crusher.getEnergyContainer().getEnergy());
+        return 1;
     }
 
     private static int checkLithium(ServerLevel level) {
