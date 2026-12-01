@@ -40,6 +40,7 @@ def main():
     parser.add_argument("output", type=Path, help="new directory for the profile and archives")
     parser.add_argument("mods", nargs="*", type=provider, help="mod URLs or provider:slug")
     parser.add_argument("--packwiz", default="packwiz", help="Packwiz binary")
+    parser.add_argument("--overlay", type=Path, action="append", default=[], help="directory with additional mods and configs")
     parser.add_argument("--base", type=Path, help="previous script output's profile directory")
     args = parser.parse_intermixed_args()
     output = args.output.resolve()
@@ -52,11 +53,11 @@ def main():
         staged = Path(temp) / "result"
         staged.mkdir()
         profile = staged / "profile"
-        subprocess.run(
-            [sys.executable, ROOT / "tools/build_m1_pack.py", args.server.resolve(), profile,
-             "--packwiz", packwiz, "--release"],
-            check=True,
-        )
+        build = [sys.executable, ROOT / "tools/build_m1_pack.py", args.server.resolve(), profile,
+                 "--packwiz", packwiz, "--release"]
+        for overlay in args.overlay:
+            build.extend(["--overlay", overlay.resolve()])
+        subprocess.run(build, check=True)
         locked = mod_metadata(profile)
         if args.base:
             previous = mod_metadata(args.base.resolve())

@@ -4,6 +4,7 @@ import net.minecraft.commands.Commands;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
 import mekanism.common.registries.MekanismDataComponents;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.Container;
@@ -13,8 +14,10 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.SpawnEggItem;
 import net.minecraft.world.level.portal.DimensionTransition;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
+import net.neoforged.neoforge.registries.NeoForgeRegistries;
 
 public final class Evacuation {
+    private static final ResourceLocation CARRY_ON_DATA = ResourceLocation.parse("carryon:carry_on_data");
     static void register(RegisterCommandsEvent event) {
         event.getDispatcher().register(Commands.literal("evacuate")
             .executes(context -> {
@@ -39,7 +42,10 @@ public final class Evacuation {
         if (player.containerMenu != player.inventoryMenu || !player.inventoryMenu.getCarried().isEmpty()) {
             return "Перед эвакуацией закройте меню и освободите курсор.";
         }
-        if (playerCargoUnsafe(player)) {
+        if (hasCarryOnCargo(player)) {
+            return "Поставьте переносимый блок или животное на землю перед эвакуацией.";
+        }
+        if (hasUnsafeInventory(player)) {
             return "Эвакуация отклонена. Оставьте заражённый или непроверяемый груз на родине.";
         }
         return null;
@@ -50,9 +56,23 @@ public final class Evacuation {
     }
 
     static boolean playerCargoUnsafe(ServerPlayer player) {
+        return hasCarryOnCargo(player) || hasUnsafeInventory(player);
+    }
+
+    private static boolean hasUnsafeInventory(ServerPlayer player) {
         return unsafeContents(player.getInventory()) || unsafeContents(player.getEnderChestInventory())
             || unsafeContents(player.inventoryMenu.getCraftSlots())
             || unsafeCargo(player.containerMenu.getCarried(), 0);
+    }
+
+    private static boolean hasCarryOnCargo(ServerPlayer player) {
+        var attachment = NeoForgeRegistries.ATTACHMENT_TYPES.get(CARRY_ON_DATA);
+        if (attachment == null || !player.hasData(attachment)) return false;
+        var attachments = player.serializeAttachments(player.registryAccess());
+        if (attachments == null) return true;
+        var carry = attachments.getCompound(CARRY_ON_DATA.toString());
+        String type = carry.getString("type");
+        return !type.isEmpty() && !type.equals("INVALID");
     }
 
     static boolean unsafeContents(Container container) {

@@ -1,0 +1,7 @@
+# Minecraft 1.21.1 / NeoForge 21.1.248 / Java 21 / Xvfb
+[Chunky] Task finished for minecraft:overworld. Processed: 1 chunks (100.00%), Total time: 0:00:59
+> [15:30:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Upcoming Engineer] M0TestClient joined the game
+EMI_PROBE PASS recipe=mekanism:mekasuit_helmet input=nuclearsq:control_board_3_sqc amount=2 output=true tree=true
+EMI_PROBE PASS recipe=mekaweapons:meka_gun input=nuclearsq:control_board_3_sqc amount=2 output=true tree=true
+EMI_PROBE PASS recipe=biocontainment:lithium_dust_from_sq_ingot input=nuclearsq:lithium_ingot_sqc amount=1 output=true tree=true
+EMI_PROBE PASS recipe=biocontainment:pure_naquadah_from_raw input=sgjourney:raw_naquadah amount=8 output=true tree=true

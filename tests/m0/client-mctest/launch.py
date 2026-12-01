@@ -14,6 +14,7 @@ parser.add_argument('assets', type=Path)
 parser.add_argument('mctest', help="path to the MCTest JAR, or '-' for a client without MCTest")
 parser.add_argument('java', type=Path)
 parser.add_argument('--m1-adapter', type=Path, help='local build of the independent M1 adapter for integration tests')
+parser.add_argument('--pack', type=Path, help='assembled Packwiz profile to launch')
 parser.add_argument('--port', type=int, default=25599)
 parser.add_argument('--local-server-port', type=int, metavar='PORT',
                     help='connect directly to a test server at 127.0.0.1')
@@ -25,7 +26,7 @@ reference = options.manifest_root.resolve()
 neo_version = 'neoforge-21.1.248'
 mc_version = '1.21.1'
 port = options.port
-pack = Path(__file__).resolve().parents[3] / "modpack"
+pack = options.pack.resolve() if options.pack else Path(__file__).resolve().parents[3] / "modpack"
 
 
 def definition(version):
@@ -126,7 +127,19 @@ for entry in tomllib.loads(index_content.decode())['files']:
     metadata = (pack/entry['file']).read_bytes()
     if hashlib.sha256(metadata).hexdigest() != entry['hash']:
         raise SystemExit(f'Mod metadata SHA256 mismatch: {entry["file"]}')
+    if not entry.get('metafile'):
+        if entry['file'].startswith('config/'):
+            destination = area / entry['file']
+            if not destination.exists():
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                destination.write_bytes(metadata)
+        elif entry['file'] == 'mods/biocontainment.jar' and not options.m1_adapter:
+            allowed_mods.add('biocontainment.jar')
+            link(pack / entry['file'], mods / 'biocontainment.jar')
+        continue
     mf = tomllib.loads(metadata.decode())
+    if mf['side'] == 'server':
+        continue
     filename = mf['filename']
     allowed_mods.add(filename)
     artifact = (reference/'mods'/filename).resolve()

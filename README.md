@@ -17,6 +17,7 @@ python3 tools/build_m1_pack.py "$server" "$new_pack_dir" --packwiz "$packwiz"
 - [Профиль Packwiz](releases/Biocontainment-0.3.6-Packwiz.zip)
 - [Проверки и контрольные суммы](releases/README.md)
 - [Как добавлять моды, менять настройки и обновлять клиент](docs/PACK_MAINTENANCE.md)
+- [Расширенный профиль и проверки](docs/EXPANDED_PROFILE.md)
 
 Для самостоятельной сборки профиля этой версии добавьте `--release` к команде выше. Для первой игры создайте новый мир, чтобы Lost Cities сгенерировал очаги на родине.
 

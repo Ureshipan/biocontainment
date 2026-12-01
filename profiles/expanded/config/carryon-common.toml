@@ -1,0 +1,9 @@
+[settings]
+useWhitelistBlocks = true
+useWhitelistEntities = true
+pickupPlayers = false
+stackableEntities = false
+
+[whitelist]
+allowedBlocks = ["minecraft:chest", "minecraft:trapped_chest", "minecraft:barrel", "minecraft:furnace", "minecraft:smoker", "minecraft:blast_furnace"]
+allowedEntities = ["minecraft:chicken", "minecraft:cow", "minecraft:pig", "minecraft:rabbit", "minecraft:sheep", "minecraft:goat", "minecraft:cat", "minecraft:wolf"]
