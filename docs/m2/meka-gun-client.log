@@ -1,0 +1,8 @@
+DISCOVER 76 tools
+TITLE {"state":"title","screen":{"class":"net.minecraft.client.gui.screens.TitleScreen","simpleName":"TitleScreen","title":"Title Screen"},"version":"1.21.1","loader":"NeoForge","loaderVersion":"21.1.248"}
+SCREENSHOT m0-title /tmp/bcr-m2/client-weapon/mctest/screenshots/m0-title.png 1129697 bytes
+WORLD {"levelId":"M2 Meka-Gun","name":"M2 Meka-Gun","seed":"211248","state":"in-world","loadMs":64014}
+SCREENSHOT m2-meka-gun-ready /tmp/bcr-m2/client-weapon/mctest/screenshots/m2-meka-gun-ready.png 186471 bytes
+SCREENSHOT m2-meka-gun-fired /tmp/bcr-m2/client-weapon/mctest/screenshots/m2-meka-gun-fired.png 170127 bytes
+SCREENSHOT m2-meka-gun-released /tmp/bcr-m2/client-weapon/mctest/screenshots/m2-meka-gun-released.png 143968 bytes
+SAVED "title"
