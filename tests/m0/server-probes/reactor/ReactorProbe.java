@@ -2,6 +2,7 @@ package m0probe;
 
 import com.mojang.authlib.GameProfile;
 import com.sqc.nuclearsq.kit.MachineKits;
+import com.sqc.nuclearsq.machine.big.BigCrafter;
 import com.sqc.nuclearsq.machine.big.BigMachine;
 import com.sqc.nuclearsq.machine.big.BigMachineBlockEntity;
 import com.sqc.nuclearsq.machine.big.LoopTestBuild;
@@ -46,6 +47,7 @@ public final class ReactorProbe {
     private long firstWall;
     private BigMachineBlockEntity coalGenerator;
     private BlockPos coalLoad;
+    private BigMachineBlockEntity partsAssembler;
 
     public ReactorProbe() {
         NeoForge.EVENT_BUS.addListener(this::register);
@@ -57,6 +59,15 @@ public final class ReactorProbe {
             .requires(source -> source.hasPermission(4))
             .executes(context -> build(context.getSource().getLevel(), false))
             .then(literal("export").executes(context -> build(context.getSource().getLevel(), true))));
+        event.getDispatcher().register(literal("m3board")
+            .requires(source -> source.hasPermission(4))
+            .then(literal("place").executes(context -> placePartsAssembler(context.getSource().getLevel())))
+            .then(literal("plates").executes(context -> loadParts(0)))
+            .then(literal("one").executes(context -> loadParts(1)))
+            .then(literal("two").executes(context -> loadParts(2)))
+            .then(literal("three").executes(context -> loadParts(3)))
+            .then(literal("power").executes(context -> powerParts()))
+            .then(literal("report").executes(context -> reportParts())));
         event.getDispatcher().register(literal("m0coal")
             .requires(source -> source.hasPermission(4))
             .executes(context -> placeCoalGenerator(context.getSource().getLevel()))
@@ -64,6 +75,72 @@ public final class ReactorProbe {
             .then(literal("infuser").executes(context -> connectInfuser(context.getSource().getLevel())))
             .then(literal("steel").executes(context -> startSteel(context.getSource().getLevel())))
             .then(literal("product").executes(context -> reportInfuser(context.getSource().getLevel()))));
+    }
+
+    private int placePartsAssembler(ServerLevel testLevel) {
+        BlockPos target = new BlockPos(8, 220, 8);
+        var player = new FakePlayer(testLevel, new GameProfile(UUID.randomUUID(), "M3PartsProbe"));
+        player.moveTo(8.5, 220, 12.5, 180, 0);
+        var machine = BigMachine.SMALL_PARTS_ASSEMBLER;
+        var placement = MachineKits.placement(MachineKits.def(machine.id), target, player.getDirection());
+        var blocked = MachineKits.blocked(testLevel, placement, player);
+        if (!blocked.isEmpty()) throw new IllegalStateException("Parts fixture obstructed at " + blocked.getFirst());
+
+        var kit = partsItem("nuclearsq:small_parts_assembler_kit_sqc", 1);
+        player.setItemInHand(InteractionHand.MAIN_HAND, kit);
+        var hit = new BlockHitResult(Vec3.atCenterOf(target), Direction.UP, target, false);
+        var result = kit.getItem().useOn(new UseOnContext(player, InteractionHand.MAIN_HAND, hit));
+        if (!(testLevel.getBlockEntity(placement.anchor()) instanceof BigMachineBlockEntity assembler)) {
+            throw new IllegalStateException("No machine at " + placement.anchor() + " after " + result);
+        }
+        partsAssembler = assembler;
+        assembler.setEnabled(true);
+        System.out.printf("M3_PARTS placed result=%s kit=%d pos=%s capacity=%d%n",
+            result, kit.getCount(), placement.anchor(), assembler.energy().getMaxEnergyStored());
+        return 1;
+    }
+
+    private int loadParts(int step) {
+        var items = partsAssembler.items();
+        if (step == 0) {
+            items.setStackInSlot(0, partsItem("minecraft:iron_ingot", 30));
+            return 1;
+        }
+        String needed = step == 1 ? "nuclearsq:reactor_plate_sqc" : "nuclearsq:control_board_" + (step - 1) + "_sqc";
+        int count = step == 1 ? 4 : 1;
+        ItemStack result = items.getStackInSlot(BigCrafter.SMALL_OUT);
+        if (!BuiltInRegistries.ITEM.getKey(result.getItem()).equals(ResourceLocation.parse(needed))
+                || result.getCount() != count) {
+            throw new IllegalStateException("Expected " + count + " " + needed + " before step " + step);
+        }
+        items.setStackInSlot(0, items.extractItem(BigCrafter.SMALL_OUT, count, false));
+        String circuit = switch (step) {
+            case 1 -> "mekanism:basic_control_circuit";
+            case 2 -> "mekanism:elite_control_circuit";
+            case 3 -> "mekanism:ultimate_control_circuit";
+            default -> throw new IllegalArgumentException("Invalid board step " + step);
+        };
+        items.setStackInSlot(1, partsItem(circuit, 4));
+        if (step == 1) items.setStackInSlot(2, partsItem("minecraft:redstone", 30));
+        return 1;
+    }
+
+    private int powerParts() {
+        var storage = partsAssembler.energy();
+        storage.setStored(storage.getMaxEnergyStored());
+        return 1;
+    }
+
+    private int reportParts() {
+        ItemStack out = partsAssembler.items().getStackInSlot(BigCrafter.SMALL_OUT);
+        System.out.printf("M3_PARTS output=%s count=%d status=%d fe=%d drained=%d%n",
+            BuiltInRegistries.ITEM.getKey(out.getItem()), out.getCount(), partsAssembler.crafter().status(),
+            partsAssembler.energy().getEnergyStored(), partsAssembler.energy().drainedTotal());
+        return out.getCount();
+    }
+
+    private static ItemStack partsItem(String id, int count) {
+        return new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse(id)), count);
     }
 
     private int placeCoalGenerator(ServerLevel testLevel) {

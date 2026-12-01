@@ -1,0 +1,7 @@
+M3_PARTS placed result=CONSUME kit=0 pos=BlockPos{x=8, y=220, z=8} capacity=300000
+M3_PARTS output=minecraft:air count=0 status=5 fe=0 drained=0
+M3_PARTS output=nuclearsq:reactor_plate_sqc count=4 status=2 fe=107940 drained=192060
+M3_PARTS output=nuclearsq:control_board_1_sqc count=1 status=2 fe=203970 drained=288090
+M3_PARTS output=nuclearsq:control_board_2_sqc count=1 status=2 fe=203970 drained=384120
+M3_PARTS output=nuclearsq:control_board_3_sqc count=1 status=2 fe=203970 drained=480150
+[11:10:38] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
