@@ -1,0 +1,13 @@
+{
+  "display": {
+    "icon": { "id": "nuclearsq:coal_generator_kit_sqc" },
+    "title": { "translate": "advancements.biocontainment.shelter.title" },
+    "description": { "translate": "advancements.biocontainment.shelter.description" },
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "started": { "trigger": "minecraft:tick" }
+  }
+}

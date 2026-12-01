@@ -1,0 +1,8 @@
+# Minecraft 1.21.1 / NeoForge 21.1.248 / Java 21.0.13.1 / adapter 0.3.4
+# Dedicated localhost server, fresh seed 211248, ops.json empty
+# First selector verifies shelter=true and first_crossing=false; second verifies first_crossing=true after a test-only teleport.
+[11:32:39] [Server thread/INFO] [minecraft/MinecraftServer]: M0TestClient joined the game
+[11:32:40] [Server thread/INFO] [minecraft/MinecraftServer]: Test passed, count: 1
+[11:34:29] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported [Upcoming Engineer] M0TestClient to 5.500000, 68.000000, 18.500000
+[11:35:00] [Server thread/INFO] [minecraft/MinecraftServer]: Test passed, count: 1
+# Xvfb ru_ru screenshot m3-story-address.png, SHA256 0df42b1f0a9b0d01bc6c273f69ce019b9bb1afadd973b8e9537414adbeda71a4

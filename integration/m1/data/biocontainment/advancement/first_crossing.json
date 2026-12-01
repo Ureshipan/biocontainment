@@ -1,0 +1,15 @@
+{
+  "parent": "biocontainment:root",
+  "display": {
+    "icon": { "id": "sgjourney:classic_stargate_base_block" },
+    "title": { "translate": "advancements.biocontainment.first_crossing.title" },
+    "description": { "translate": "advancements.biocontainment.first_crossing.description" },
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "reached_homeworld": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": { "to": "lostcities:lostcity" }
+    }
+  }
+}

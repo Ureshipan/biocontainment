@@ -18,7 +18,7 @@ with tempfile.TemporaryDirectory() as work:
                     "-d", work, *map(str, sorted(root.rglob("*.java")))], check=True)
     entries = {"META-INF/neoforge.mods.toml": root / "neoforge.mods.toml",
                "biocontainment.mixins.json": root / "biocontainment.mixins.json"}
-    for base, pattern in [(Path(work), "*.class"), (root, "data/**/*.json")]:
+    for base, pattern in [(Path(work), "*.class"), (root, "data/**/*.json"), (root, "assets/**/*.json")]:
         for path in base.rglob(pattern):
             entries[path.relative_to(base).as_posix()] = path
     with zipfile.ZipFile(args.output, "x") as jar:
