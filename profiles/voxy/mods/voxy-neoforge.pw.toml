@@ -1,0 +1,8 @@
+name = "Voxy NeoForge"
+filename = "voxy-0.6.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/xiaoancute/voxy-neoforge/releases/download/v0.6.0/voxy-0.6.0.jar"
+hash-format = "sha256"
+hash = "ee147bd4214f076642e146f5c161eb6d708f7b3e5726fbf40fb71f742ef4bd43"

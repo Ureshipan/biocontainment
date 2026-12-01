@@ -1,0 +1,18 @@
+# Voxy 0.6.0 / FFA 0.116.7+2.2.4 / Sodium 0.6.13 / NeoForge 21.1.248
+Voxy dedicated server companion initialized
+Voxy server: storage=./expansion-test/./voxy/server,ingestQueue=0,threads=2,seen=0,ingested=0,updatedSections=0,coalescedUpdates=0,backpressureSkipped=0,networkClients=0,requested=0,served=0,missing=0,rejected=0,sentBytes=0,invalidated=0,invalidationPackets=0
+[Chunky] Task finished for minecraft:overworld. Processed: 1 chunks (100.00%), Total time: 0:00:12
+Voxy server: storage=./expansion-test/./voxy/server,ingestQueue=0,threads=2,seen=1,ingested=1,updatedSections=0,coalescedUpdates=0,backpressureSkipped=0,networkClients=0,requested=0,served=0,missing=0,rejected=0,sentBytes=0,invalidated=0,invalidationPackets=0
+Voxy server: storage=./expansion-test/./voxy/server,ingestQueue=0,threads=2,seen=1,ingested=1,updatedSections=0,coalescedUpdates=0,backpressureSkipped=0,networkClients=0,requested=0,served=0,missing=0,rejected=0,sentBytes=0,invalidated=0,invalidationPackets=0
+[15:35:44] [Render thread/INFO] [Voxy/]: [me.cx.vy.ct.VoxyClient]: Voxy client initialization completed
+[15:36:43] [Render thread/INFO] [mojang/GlDebug]: OpenGL debug message: id=1, source=SHADER COMPILER, type=ERROR, severity=HIGH, message='0:1(10): error: GLSL 4.60 is not supported. Supported versions are: 1.10, 1.20, 1.30, 1.40, 1.50, 3.30, 4.00, 4.10, 4.20, 4.30, 4.40, 4.50, 1.00 ES, 3.00 ES, 3.10 ES, and 3.20 ES'
+[15:36:43] [Render thread/WARN] [Voxy/]: [me.cx.vy.ct.ce.gl.sr.Shader$Builder]: 0:1(10): error: GLSL 4.60 is not supported. Supported versions are: 1.10, 1.20, 1.30, 1.40, 1.50, 3.30, 4.00, 4.10, 4.20, 4.30, 4.40, 4.50, 1.00 ES, 3.00 ES, 3.10 ES, and 3.20 ES
+# Separate software run with Mesa GL 4.6 / GLSL 460 overrides and no Iris
+[15:38:00] [Render thread/INFO] [mojang/Window]: OpenGL Version: 4.6 (Core Profile) Mesa 25.0.7-2+deb13u1
+[15:38:42] [Render thread/INFO] [Voxy/]: [me.cx.vy.ct.ce.VoxyRenderSystem]: Voxy render system created with 268434432 geometry capacity, using pipeline 'NormalRenderPipeline' with renderer 'MDICSectionRenderer'
+EMI_PROBE PASS recipe=mekanism:mekasuit_helmet input=nuclearsq:control_board_3_sqc amount=2 output=true tree=true
+EMI_PROBE PASS recipe=mekaweapons:meka_gun input=nuclearsq:control_board_3_sqc amount=2 output=true tree=true
+EMI_PROBE PASS recipe=biocontainment:lithium_dust_from_sq_ingot input=nuclearsq:lithium_ingot_sqc amount=1 output=true tree=true
+EMI_PROBE PASS recipe=biocontainment:pure_naquadah_from_raw input=sgjourney:raw_naquadah amount=8 output=true tree=true
+[15:39:44] [Render thread/INFO] [Voxy/]: [me.cx.vy.ct.ce.VoxyRenderSystem]: Voxy render system created with 268434432 geometry capacity, using pipeline 'NormalRenderPipeline' with renderer 'MDICSectionRenderer'
+[15:40:14] [Render thread/INFO] [Voxy/]: [me.cx.vy.ct.ce.VoxyRenderSystem]: Voxy render system created with 268434432 geometry capacity, using pipeline 'NormalRenderPipeline' with renderer 'MDICSectionRenderer'
