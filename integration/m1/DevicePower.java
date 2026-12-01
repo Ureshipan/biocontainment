@@ -16,6 +16,12 @@ public interface DevicePower {
                 (device, side) -> ((DevicePower) device).biocontainmentEnergy());
         event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, ModBlockEntities.UV_SEARCHLIGHT.get(),
                 (device, side) -> ((DevicePower) device).biocontainmentEnergy());
+        event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, ModBlockEntities.LASER_TURRET.get(),
+                (device, side) -> ((DevicePower) device).biocontainmentEnergy());
+        event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, ModBlockEntities.MACHINE_GUN_TURRET.get(),
+                (device, side) -> ((DevicePower) device).biocontainmentEnergy());
+        event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, ModBlockEntities.GRENADE_TURRET.get(),
+                (device, side) -> ((DevicePower) device).biocontainmentEnergy());
     }
 
     final class Input extends EnergyStorage {
