@@ -1,0 +1,6 @@
+[10:36:41] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+[10:36:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] M2_ENERGY_LOADING
+[10:37:00] [Server thread/INFO] [minecraft/MinecraftServer]: 2, 240, 2 has the following block data: [{container: 0b, stored: 26968125L}]
+[10:37:01] [Server thread/INFO] [minecraft/MinecraftServer]: 0, 240, 2 has the following block data: 188544L
+[10:37:03] [Server thread/INFO] [minecraft/MinecraftServer]: 115, 230, 51 has the following block data: [{container: 0b, stored: 25000000L}]
+[10:37:05] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
