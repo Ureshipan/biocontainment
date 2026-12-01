@@ -1,0 +1,8 @@
+[11:01:58] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+[11:01:59] [Server thread/INFO] [minecraft/MinecraftServer]: -10-33-27-4-19-3-8-23-0- [X: -762.5 Y: 43.28125 Z: -458.5]
+[11:01:59] [Server thread/INFO] [minecraft/MinecraftServer]: -2-10-12-21-9-6-31-19-0- [X: 655.5 Y: 50.5 Z: 1013.5]
+[11:02:07] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Not enough power (100.0 kFE required)
+[11:02:08] [Server thread/INFO] [minecraft/MinecraftServer]: 655, 47, 1013 has the following block data: 402000L
+[11:02:09] [Server thread/INFO] [minecraft/MinecraftServer]: Recent Feedback: Interstellar connection established
+[11:02:10] [Server thread/INFO] [minecraft/MinecraftServer]: 655, 47, 1013 has the following block data: 301050L
+[11:02:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

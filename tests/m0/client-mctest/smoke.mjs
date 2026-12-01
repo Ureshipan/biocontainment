@@ -71,13 +71,30 @@ try {
   } else {
     const naturalWorld = scenario === 'crossing';
     const world = await call('mc_world_create', {
-      name: scenario ? 'M1 '+scenario : 'M0 MCTest Smoke',
+      name: scenario === 'meka-gun' ? 'M2 Meka-Gun' : scenario ? 'M1 '+scenario : 'M0 MCTest Smoke',
       seed:'211248', flat:!naturalWorld, structures:naturalWorld, cheats:true,
       gamemode: ['respawn','refuge-days'].includes(scenario) ? 'survival' : 'creative',
       timeoutMs:180_000,
     },200_000);
     console.log('WORLD',contentText(world)[0]);
-    if (process.argv[3]) {
+    if (scenario === 'meka-gun') {
+      await call('mc_command', {command:'fill -6 99 -6 6 99 24 minecraft:stone'});
+      await call('mc_command', {command:'fill -6 100 19 6 106 19 minecraft:black_concrete'});
+      await call('mc_teleport', {x:0.5,y:100,z:0.5,yaw:0,pitch:0});
+      await call('mc_command', {command:'item replace entity @s hotbar.0 with mekaweapons:meka_gun[mekanism:energy={energy_containers:[L;10000000L]}]'});
+      await call('mc_select_slot', {slot:0});
+      await call('mc_key', {key:'f5'});
+      await screenshot('m2-meka-gun-ready');
+      await call('mc_keybind', {name:'use',action:'press'});
+      try {
+        await new Promise(resolve => setTimeout(resolve,750));
+        await screenshot('m2-meka-gun-fired');
+      } finally {
+        await call('mc_keybind', {name:'use',action:'release'});
+      }
+      await new Promise(resolve => setTimeout(resolve,1500));
+      await screenshot('m2-meka-gun-released');
+    } else if (process.argv[3]) {
       const { runScenario } = await import('../../m1/client.mjs');
       await runScenario(process.argv[3], call, JSON.parse(contentText(world)[0]).levelId);
     } else {
