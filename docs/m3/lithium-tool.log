@@ -1,0 +1,5 @@
+[11:14:26] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+M3_LITHIUM PASS recipe=biocontainment:lithium_dust_from_sq_ingot output=mekanism:dust_lithium count=1
+M0_CRAFT PASS recipe=mekanism:induction/cell/basic output=mekanism:basic_induction_cell count=1
+M0_CRAFT PASS recipe=mekanism:meka_tool output=mekanism:meka_tool count=1
+[11:14:29] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

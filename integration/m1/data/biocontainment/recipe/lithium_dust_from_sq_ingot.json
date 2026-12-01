@@ -1,0 +1,5 @@
+{
+  "type": "mekanism:crushing",
+  "input": {"count": 1, "item": "nuclearsq:lithium_ingot_sqc"},
+  "output": {"count": 1, "id": "mekanism:dust_lithium"}
+}

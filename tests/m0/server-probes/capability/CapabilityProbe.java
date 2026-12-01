@@ -2,6 +2,7 @@ package m0feprobe;
 
 import java.util.ArrayList;
 import java.util.List;
+import mekanism.common.recipe.MekanismRecipeType;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -10,6 +11,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.CraftingInput;
 import net.minecraft.world.item.crafting.RecipeType;
+import net.minecraft.world.item.crafting.SingleRecipeInput;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.common.NeoForge;
@@ -25,6 +27,9 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m3lithium")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> checkLithium(context.getSource().getLevel())));
         event.getDispatcher().register(literal("m3weaponrecipes")
             .requires(source -> source.hasPermission(4))
             .executes(context -> checkWeaponRecipes(context.getSource().getLevel())));
@@ -132,6 +137,30 @@ public final class CapabilityProbe {
         var station = List.of(sheet, "minecraft:chest", sheet, circuit, "mekanism:steel_casing", circuit, sheet, board, sheet);
         if (!craft(level, station, "mekanism:modification_station").isEmpty()) crafted++;
         return crafted;
+    }
+
+    private static int checkLithium(ServerLevel level) {
+        var ingot = new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse("nuclearsq:lithium_ingot_sqc")));
+        var input = new SingleRecipeInput(ingot);
+        var recipe = level.getRecipeManager().getRecipeFor(MekanismRecipeType.CRUSHING.getRecipeType(), input, level)
+            .orElseThrow(() -> new IllegalStateException("Missing SQ lithium crushing recipe"));
+        var result = recipe.value().assemble(input, level.registryAccess());
+        String dust = BuiltInRegistries.ITEM.getKey(result.getItem()).toString();
+        if (!recipe.id().toString().equals("biocontainment:lithium_dust_from_sq_ingot")
+                || !dust.equals("mekanism:dust_lithium") || result.getCount() != 1) {
+            throw new IllegalStateException("Unexpected lithium crushing result " + recipe.id() + " " + result);
+        }
+        System.out.printf("M3_LITHIUM PASS recipe=%s output=%s count=%d%n", recipe.id(), dust, result.getCount());
+
+        String tablet = "mekanism:energy_tablet";
+        String cell = "mekanism:basic_induction_cell";
+        if (craft(level, List.of(dust, tablet, dust, tablet, "mekanism:basic_energy_cube", tablet, dust, tablet, dust), cell).isEmpty()) return 0;
+
+        String circuit = "mekanism:ultimate_control_circuit";
+        String sheet = "mekanism:hdpe_sheet";
+        String board = "nuclearsq:control_board_3_sqc";
+        return craft(level, List.of(circuit, "mekanism:configurator", circuit, sheet,
+            "mekanism:atomic_disassembler", sheet, board, cell, board), "mekanism:meka_tool").isEmpty() ? 0 : 1;
     }
 
     private static int checkWeaponRecipes(ServerLevel level) {
