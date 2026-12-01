@@ -1,0 +1,47 @@
+[01Dec2026 10:01:19.693] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on 127.0.0.1:25585
+[01Dec2026 10:02:14.838] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (51.803s)! For help, type "help"
+[01Dec2026 10:04:12.209] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+[01Dec2026 10:04:14.422] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marked chunk [3, 3] in lostcities:lostcity to be force loaded
+[01Dec2026 10:04:36.314] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: The game is frozen
+[01Dec2026 10:04:36.418] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Successfully filled 100 block(s)
+[01Dec2026 10:04:36.554] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Nexus summoned at x=53 y=151 z=53.
+[01Dec2026 10:04:36.715] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 52, 151, 53
+[01Dec2026 10:04:36.766] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 53, 151, 52
+[01Dec2026 10:04:36.861] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 54, 151, 53
+[01Dec2026 10:04:36.914] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 53, 151, 54
+[01Dec2026 10:04:37.013] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stepping 60 tick(s)
+[01Dec2026 10:05:13.121] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 52, 151, 53 has the following block data: {"biocontainment:cdu_energy": 0, fuel: 12000, x: 52, y: 151, z: 53, id: "spore:cdu"}
+[01Dec2026 10:05:13.186] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]:   infected=7 frontier=8 defenders=0 cdus=0 hunters=0
+[01Dec2026 10:05:13.302] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Target is invulnerable to the given damage type
+[01Dec2026 10:05:13.414] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Infection Nexus has the following entity data: 600.0f
+[01Dec2026 10:05:20.573] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: M0TestClient joined the game
+[01Dec2026 10:05:22.802] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 52, 153, 53
+[01Dec2026 10:05:22.898] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 52, 152, 53
+[01Dec2026 10:05:23.023] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 53, 153, 52
+[01Dec2026 10:05:23.135] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 53, 152, 52
+[01Dec2026 10:05:23.321] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 54, 153, 53
+[01Dec2026 10:05:23.471] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 54, 152, 53
+[01Dec2026 10:05:23.672] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 53, 153, 54
+[01Dec2026 10:05:23.722] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 53, 152, 54
+[01Dec2026 10:05:23.816] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stepping 60 tick(s)
+[01Dec2026 10:05:37.875] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 52, 151, 53 has the following block data: {"biocontainment:cdu_energy": 14000, fuel: 11942, x: 52, y: 151, z: 53, id: "spore:cdu"}
+[01Dec2026 10:05:38.174] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]:   infected=7 frontier=8 defenders=0 cdus=4 hunters=0
+[01Dec2026 10:05:38.311] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Applied 10.0 damage to Infection Nexus
+[01Dec2026 10:05:38.503] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Infection Nexus has the following entity data: 590.0f
+[01Dec2026 10:05:57.072] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 52, 152, 53
+[01Dec2026 10:05:57.563] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stepping 30 tick(s)
+[01Dec2026 10:06:06.115] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 52, 151, 53 has the following block data: {"biocontainment:cdu_energy": 0, fuel: 11941, x: 52, y: 151, z: 53, id: "spore:cdu"}
+[01Dec2026 10:06:06.306] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]:   infected=8 frontier=8 defenders=0 cdus=3 hunters=0
+[01Dec2026 10:06:06.324] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Target is invulnerable to the given damage type
+[01Dec2026 10:06:06.413] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Infection Nexus has the following entity data: 590.0f
+[01Dec2026 10:06:24.466] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 52, 152, 53
+[01Dec2026 10:06:24.612] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stepping 30 tick(s)
+[01Dec2026 10:06:52.272] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 53, 151, 52 has the following block data: {"biocontainment:cdu_energy": 14000, fuel: 0, x: 53, y: 151, z: 52, id: "spore:cdu"}
+[01Dec2026 10:06:52.329] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]:   infected=9 frontier=12 defenders=0 cdus=2 hunters=0
+[01Dec2026 10:06:52.363] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Target is invulnerable to the given damage type
+[01Dec2026 10:06:52.462] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Infection Nexus has the following entity data: 600.0f
+[01Dec2026 10:06:52.473] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Changed the block at 52, 152, 53
+[01Dec2026 10:06:52.599] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 52, 151, 53 has the following block data: {"biocontainment:cdu_energy": 7000, fuel: 11941, x: 52, y: 151, z: 53, id: "spore:cdu"}
+[01Dec2026 10:06:53.028] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[01Dec2026 10:06:53.029] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saved the game
+[01Dec2026 10:06:55.177] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

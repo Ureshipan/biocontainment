@@ -11,11 +11,15 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('game_dir', type=Path)
 parser.add_argument('manifest_root', type=Path)
 parser.add_argument('assets', type=Path)
-parser.add_argument('mctest', type=Path)
+parser.add_argument('mctest', help="path to the MCTest JAR, or '-' for a client without MCTest")
 parser.add_argument('java', type=Path)
 parser.add_argument('--m1-adapter', type=Path, help='local build of the independent M1 adapter for integration tests')
 parser.add_argument('--port', type=int, default=25599)
+parser.add_argument('--local-server-port', type=int, metavar='PORT',
+                    help='connect directly to a test server at 127.0.0.1')
 options = parser.parse_args()
+if options.local_server_port is not None and not 1 <= options.local_server_port <= 65535:
+    parser.error('--local-server-port must be between 1 and 65535')
 area = options.game_dir.resolve()
 reference = options.manifest_root.resolve()
 neo_version = 'neoforge-21.1.248'
@@ -69,6 +73,7 @@ marker = area / '.biocontainment-mctest'
 if not area.exists():
     area.mkdir()
     marker.touch()
+    (area/'options.txt').write_text('onboardAccessibility:false\nrenderDistance:6\nsimulationDistance:5\nmaxFps:30\n')
 elif not marker.is_file():
     raise SystemExit('Choose a new game directory or reuse a directory created by this launcher')
 assets = options.assets.resolve()
@@ -113,7 +118,10 @@ index = manifest['index']
 index_content = (pack/index['file']).read_bytes()
 if hashlib.sha256(index_content).hexdigest() != index['hash']:
     raise SystemExit('Packwiz index SHA256 mismatch')
-allowed_mods = {'mctest-client.jar'}
+allowed_mods = set()
+if options.mctest != '-':
+    allowed_mods.add('mctest-client.jar')
+    link(Path(options.mctest), mods/'mctest-client.jar')
 for entry in tomllib.loads(index_content.decode())['files']:
     metadata = (pack/entry['file']).read_bytes()
     if hashlib.sha256(metadata).hexdigest() != entry['hash']:
@@ -132,7 +140,6 @@ if options.m1_adapter:
     link(options.m1_adapter.resolve(strict=True), mods/'biocontainment.jar')
 if {path.name for path in mods.iterdir()} - allowed_mods:
     raise SystemExit('Unexpected entries in the test profile mods directory')
-link(options.mctest, mods/'mctest-client.jar')
 
 values = {
     'natives_directory': str(area/'natives'), 'launcher_name': 'Biocontainment test', 'launcher_version': '0.1',
@@ -144,6 +151,8 @@ values = {
 }
 args = ['-Xms1G','-Xmx4G', f'-Dmctest.port={port}', *arguments(definitions, 'jvm'), neo['mainClass'],
         *arguments(definitions,'game'), '--width','960','--height','540']
+if options.local_server_port:
+    args.extend(['--quickPlayMultiplayer', f'127.0.0.1:{options.local_server_port}'])
 resolved = [re.sub(r'\$\{([a-zA-Z0-9_]+)\}', lambda match: values[match.group(1)], part) for part in args]
 os.chdir(area)
 print(f'Starting Minecraft {mc_version} / {neo_version} in {area}', flush=True)

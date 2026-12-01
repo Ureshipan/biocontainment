@@ -1,0 +1,5 @@
+58:[10:00:49] [Render thread/INFO] [minecraft/Minecraft]: Setting user: M0TestClient
+59:[10:00:50] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+134:[10:03:14] [Render thread/INFO] [minecraft/ConnectScreen]: Connecting to 127.0.0.1, 25585
+135:[10:05:14] [Render thread/INFO] [minecraft/ConnectScreen]: Connecting to 127.0.0.1, 25585
+143:[10:07:14] [Render thread/INFO] [minecraft/Minecraft]: Stopping!

@@ -1,4 +1,4 @@
-"""Assemble the internal M1 Packwiz profile from its verified M0 baseline."""
+"""Assemble the internal test Packwiz profile from its verified M0 baseline."""
 import argparse
 from pathlib import Path
 import shutil
@@ -24,7 +24,9 @@ with tempfile.TemporaryDirectory(dir=output.parent) as temp:
     manifest = pack / "pack.toml"
     original = manifest.read_text()
     version = tomllib.loads(original)["version"]
-    manifest.write_text(original.replace(f'version = "{version}"', 'version = "0.1.0-m1-test"', 1))
+    adapter_metadata = repo / "integration/m1/neoforge.mods.toml"
+    adapter_version = tomllib.loads(adapter_metadata.read_text())["mods"][0]["version"]
+    manifest.write_text(original.replace(f'version = "{version}"', f'version = "{adapter_version}-test"', 1))
     subprocess.run([sys.executable, repo / "integration/m1/build.py", args.server.resolve(),
                     pack / "mods/biocontainment.jar"], check=True)
     subprocess.run([args.packwiz, "refresh"], cwd=pack, check=True)

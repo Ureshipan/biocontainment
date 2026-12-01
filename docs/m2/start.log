@@ -1,0 +1,24 @@
+     Mod List:
+		Name Version (Mod Id)
+
+		Biocontainment 0.2.0 (biocontainment)
+		Defense Turrets 1.3.0 (defenseturrets)
+		GeckoLib 4 4.9.5 (geckolib)
+		LostCities 1.21-8.4.8 (lostcities)
+		Mekanism 10.7.19 (mekanism)
+		Mekanism: Extra Modules 0.1.0-beta.3 (mekanism_extra_modules)
+		Mekanism: Tools 10.7.19 (mekanismtools)
+		Mekanism: Weapons 4.3 (mekaweapons)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.248 (neoforge)
+		Sable Companion 1.6.0 (sablecompanion)
+		Spore 2.2.0j (spore)
+		Spore: Infnexus 2.0.4 (infnexus)
+		SQ-Nuclear 0.99.6.2 (nuclearsq)
+		Stargate Journey 0.6.55 (sgjourney)
+[09:49:24.214] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[09:49:24.363] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui, --port, 25585]
+[09:49:24.571] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[09:49:27] [main/WARN] [minecraft/Eula]: Failed to load eula.txt
+[09:49:27] [main/INFO] [minecraft/Main]: You need to agree to the EULA in order to run the server. Go to eula.txt for more info.

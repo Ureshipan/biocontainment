@@ -1,0 +1,6 @@
+DISCOVER 76 tools
+TITLE {"state":"title","screen":{"class":"net.minecraft.client.gui.screens.TitleScreen","simpleName":"TitleScreen","title":"Title Screen"},"version":"1.21.1","loader":"NeoForge","loaderVersion":"21.1.248"}
+SCREENSHOT m0-title /tmp/bcr-m2/client-mcp/mctest/screenshots/m0-title.png 955956 bytes
+JOIN minecraft:overworld survival 20
+SCREENSHOT m2-dedicated /tmp/bcr-m2/client-mcp/mctest/screenshots/m2-dedicated.png 121992 bytes
+SAVED "title"

@@ -55,7 +55,17 @@ try {
   if (ready.state !== 'title') throw new Error('Expected a fresh test client at the title screen');
   await screenshot('m0-title');
   const scenario = process.argv[3];
-  if (scenario === 'dedicated') {
+  if (scenario === 'join') {
+    const address = process.argv[4] ?? '127.0.0.1:25585';
+    if (!/^127\.0\.0\.1:[0-9]+$/.test(address)) throw new Error('Use a localhost test server');
+    await call('mc_connect', {address, timeoutMs:120_000}, 140_000);
+    const player = JSON.parse(contentText(await call('mc_player'))[0]);
+    if (player.dimension !== 'minecraft:overworld' || !(player.health > 0)) {
+      throw new Error('Expected a living player in the refuge: '+JSON.stringify(player));
+    }
+    console.log('JOIN',player.dimension,player.gamemode,player.health);
+    await screenshot('m2-dedicated');
+  } else if (scenario === 'dedicated') {
     const { testDedicated } = await import('../../m1/dedicated.mjs');
     await testDedicated(call,process.argv[4] ?? '127.0.0.1:25598');
   } else {

@@ -17,6 +17,7 @@ import net.minecraft.world.InteractionResult;
 import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.common.NeoForge;
 import net.povstalec.sgjourney.common.events.custom.StargateEvent;
 import net.povstalec.sgjourney.common.events.custom.TransporterEvent;
@@ -28,7 +29,8 @@ public final class Quarantine {
     static final TagKey<Item> MATERIALS = TagKey.create(Registries.ITEM,
         ResourceLocation.parse("biocontainment:infectious_materials"));
 
-    public Quarantine() {
+    public Quarantine(IEventBus modBus) {
+        modBus.addListener(CduPower::register);
         NeoForge.EVENT_BUS.addListener(this::beforeTravel);
         NeoForge.EVENT_BUS.addListener(this::beforeMachineTeleport);
         NeoForge.EVENT_BUS.addListener(this::beforeRingConnection);

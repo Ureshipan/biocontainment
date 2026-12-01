@@ -1,0 +1,26 @@
+[01Dec2026 10:09:26.597] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on 127.0.0.1:25585
+[01Dec2026 10:10:13.179] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (45.290s)! For help, type "help"
+[01Dec2026 10:10:14.393] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+[01Dec2026 10:11:11.177] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: The game is frozen
+[01Dec2026 10:11:11.303] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: That position is not loaded
+[01Dec2026 10:11:27.656] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: No force loaded chunks were found in lostcities:lostcity
+[01Dec2026 10:11:28.115] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Marked chunk [3, 3] in lostcities:lostcity to be force loaded
+[01Dec2026 10:11:42.451] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: M0TestClient[/127.0.0.1:34114] logged in with entity id 32 at (30.5, 181.0, -9.5)
+[01Dec2026 10:11:43.095] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Upcoming Engineer] M0TestClient joined the game
+[01Dec2026 10:11:51.119] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 52, 151, 53 has the following block data: {"biocontainment:cdu_energy": 7000, fuel: 11941, x: 52, y: 151, z: 53, id: "spore:cdu"}
+[01Dec2026 10:11:51.123] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]:   infected=18 frontier=15 defenders=0 cdus=2 hunters=0
+[01Dec2026 10:11:51.125] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 53, 151, 52 has the following block data: {"biocontainment:cdu_energy": 14000, fuel: 0, x: 53, y: 151, z: 52, id: "spore:cdu"}
+[01Dec2026 10:12:08.591] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Upcoming Engineer] M0TestClient left the game
+[01Dec2026 10:12:16.695] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: The game is frozen
+[01Dec2026 10:12:17.303] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stepping 60 tick(s)
+[01Dec2026 10:12:46.647] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 52, 151, 53 has the following block data: {"biocontainment:cdu_energy": 14000, fuel: 11883, x: 52, y: 151, z: 53, id: "spore:cdu"}
+[01Dec2026 10:12:46.695] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 53, 151, 52 has the following block data: {"biocontainment:cdu_energy": 14000, fuel: 0, x: 53, y: 151, z: 52, id: "spore:cdu"}
+[01Dec2026 10:12:46.714] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]:   infected=46 frontier=24 defenders=0 cdus=1 hunters=0
+[01Dec2026 10:12:47.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Target is invulnerable to the given damage type
+[01Dec2026 10:12:47.646] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Infection Nexus has the following entity data: 600.0f
+[01Dec2026 10:12:59.194] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stepping 60 tick(s)
+[01Dec2026 10:13:19.394] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 53, 151, 52 has the following block data: {"biocontainment:cdu_energy": 14000, fuel: 0, x: 53, y: 151, z: 52, id: "spore:cdu"}
+[01Dec2026 10:13:19.447] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]:   infected=47 frontier=24 defenders=0 cdus=3 hunters=0
+[01Dec2026 10:13:19.495] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Target is invulnerable to the given damage type
+[01Dec2026 10:13:19.505] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Infection Nexus has the following entity data: 600.0f
+[01Dec2026 10:13:20.548] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
