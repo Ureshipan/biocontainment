@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mekaweapons:meka_bow"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "mekaweapons:meka_bow"
+  },
+  "pattern": [
+    "pbp",
+    "heh",
+    "sss"
+  ],
+  "key": {
+    "s": {
+      "item": "mekaweapons:bow_limb"
+    },
+    "h": {
+      "item": "mekanism:hdpe_sheet"
+    },
+    "p": {
+      "item": "nuclearsq:control_board_3_sqc"
+    },
+    "e": {
+      "item": "mekanism:basic_induction_cell"
+    },
+    "b": {
+      "item": "mekaweapons:bow_riser"
+    }
+  }
+}

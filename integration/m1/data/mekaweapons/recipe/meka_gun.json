@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mekaweapons:meka_gun"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "mekaweapons:meka_gun"
+  },
+  "pattern": [
+    "flf",
+    "aca",
+    "pbp"
+  ],
+  "key": {
+    "l": {
+      "item": "mekanism:laser"
+    },
+    "c": {
+      "tag": "c:circuits/ultimate"
+    },
+    "p": {
+      "item": "nuclearsq:control_board_3_sqc"
+    },
+    "b": {
+      "item": "mekanism:basic_induction_cell"
+    },
+    "f": {
+      "item": "mekaweapons:fiber_optic_glass"
+    },
+    "a": {
+      "item": "mekanism:laser_amplifier"
+    }
+  }
+}

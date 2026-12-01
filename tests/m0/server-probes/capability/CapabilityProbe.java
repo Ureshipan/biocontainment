@@ -25,6 +25,9 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m3weaponrecipes")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> checkWeaponRecipes(context.getSource().getLevel())));
         event.getDispatcher().register(literal("m3gearrecipes")
             .requires(source -> source.hasPermission(4))
             .executes(context -> checkGearRecipes(context.getSource().getLevel())));
@@ -131,11 +134,47 @@ public final class CapabilityProbe {
         return crafted;
     }
 
+    private static int checkWeaponRecipes(ServerLevel level) {
+        String board = "nuclearsq:control_board_3_sqc";
+        String sheet = "mekanism:hdpe_sheet";
+        String circuit = "mekanism:ultimate_control_circuit";
+        String cell = "mekanism:basic_induction_cell";
+        String laser = "mekanism:laser_amplifier";
+        String fiber = "mekaweapons:fiber_optic_glass";
+        String limb = "mekaweapons:bow_limb";
+        String base = "mekanism:module_base";
+        String bronze = "mekanism:nugget_bronze";
+        String tin = "mekanism:ingot_tin";
+        String infused = "mekanism:alloy_infused";
+        String atomic = "mekanism:alloy_atomic";
+        String reinforced = "mekanism:alloy_reinforced";
+        String tablet = "mekanism:energy_tablet";
+        String dissipation = "mekanism:module_laser_dissipation_unit";
+        String guard = "mekanism_extra_modules:phase_guard_unit";
+        String obsidian = "minecraft:obsidian";
+        String totem = "minecraft:totem_of_undying";
+
+        craft(level, List.of(fiber, "mekanism:laser", fiber, laser, circuit, laser, board, cell, board), "mekaweapons:meka_gun");
+        craft(level, List.of(board, "mekaweapons:bow_riser", board, sheet, cell, sheet, limb, limb, limb), "mekaweapons:meka_bow");
+        craft(level, List.of(board, "mekaweapons:katana_blade", board, sheet, circuit, sheet, "minecraft:air", cell, "minecraft:air"), "mekaweapons:meka_tana");
+        craft(level, 3, 3, List.of(bronze, tin, bronze, tin, sheet, tin, bronze, tin, bronze), base, 2);
+        craft(level, List.of(infused, cell, infused, infused, base, infused, sheet, sheet, sheet), "mekanism:module_energy_unit");
+        craft(level, List.of(infused, laser, infused, infused, base, infused, sheet, sheet, sheet), dissipation);
+        craft(level, List.of(reinforced, circuit, reinforced, tablet, dissipation, tablet, reinforced, circuit, reinforced), guard);
+        craft(level, List.of(obsidian, circuit, obsidian, atomic, guard, atomic, obsidian, circuit, obsidian), "mekanism_extra_modules:chaos_anchor_unit");
+        craft(level, List.of(totem, circuit, totem, atomic, guard, atomic, totem, circuit, totem), "mekanism_extra_modules:emergency_revival_unit");
+        return 1;
+    }
+
     private static ItemStack craft(ServerLevel level, List<String> ids, String wanted) {
         return craft(level, 3, 3, ids, wanted);
     }
 
     private static ItemStack craft(ServerLevel level, int width, int height, List<String> ids, String wanted) {
+        return craft(level, width, height, ids, wanted, 1);
+    }
+
+    private static ItemStack craft(ServerLevel level, int width, int height, List<String> ids, String wanted, int count) {
         var items = new ArrayList<ItemStack>();
         for (String id : ids) {
             items.add(new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse(id))));
@@ -145,7 +184,7 @@ public final class CapabilityProbe {
         ItemStack output = match.map(holder -> holder.value().assemble(input, level.registryAccess())).orElse(ItemStack.EMPTY);
         String outputId = BuiltInRegistries.ITEM.getKey(output.getItem()).toString();
         System.out.printf("M0_CRAFT %s recipe=%s output=%s count=%d%n",
-            wanted.equals(outputId) && output.getCount() == 1 ? "PASS" : "FAIL",
+            wanted.equals(outputId) && output.getCount() == count ? "PASS" : "FAIL",
             match.map(holder -> holder.id().toString()).orElse("<none>"),
             outputId, output.getCount());
         return output;

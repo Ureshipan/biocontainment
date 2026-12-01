@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mekaweapons:meka_tana"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "mekaweapons:meka_tana"
+  },
+  "pattern": [
+    "pkp",
+    "hch",
+    " b "
+  ],
+  "key": {
+    "p": {
+      "item": "nuclearsq:control_board_3_sqc"
+    },
+    "k": {
+      "item": "mekaweapons:katana_blade"
+    },
+    "h": {
+      "item": "mekanism:hdpe_sheet"
+    },
+    "c": {
+      "tag": "c:circuits/ultimate"
+    },
+    "b": {
+      "item": "mekanism:basic_induction_cell"
+    }
+  }
+}

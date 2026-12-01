@@ -1,0 +1,11 @@
+[11:06:38] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+M0_CRAFT PASS recipe=mekaweapons:meka_gun output=mekaweapons:meka_gun count=1
+M0_CRAFT PASS recipe=mekaweapons:meka_bow output=mekaweapons:meka_bow count=1
+M0_CRAFT PASS recipe=mekaweapons:meka_tana output=mekaweapons:meka_tana count=1
+M0_CRAFT PASS recipe=mekanism:module_base output=mekanism:module_base count=2
+M0_CRAFT PASS recipe=mekanism:module_energy_unit output=mekanism:module_energy_unit count=1
+M0_CRAFT PASS recipe=mekanism:module_laser_dissipation_unit output=mekanism:module_laser_dissipation_unit count=1
+M0_CRAFT PASS recipe=mekanism_extra_modules:phase_guard_unit output=mekanism_extra_modules:phase_guard_unit count=1
+M0_CRAFT PASS recipe=mekanism_extra_modules:chaos_anchor_unit output=mekanism_extra_modules:chaos_anchor_unit count=1
+M0_CRAFT PASS recipe=mekanism_extra_modules:emergency_revival_unit output=mekanism_extra_modules:emergency_revival_unit count=1
+[11:06:41] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
