@@ -1,0 +1,15 @@
+[10:31:18] [main/INFO] [minecraft/RecipeManager]: Loaded 4426 recipes
+[10:31:45] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+M0_WEAPON empty joules=0->0 health=20.000000->20.000000 exception=none
+M0_WEAPON charged joules=10000000->9375000 health=20.000000->0.000000 exception=none
+M0_ARMOR empty hit=1 damage=10.0 absorbed=0.000000 joules=0->0
+M0_ARMOR one_joule hit=1 damage=10.0 absorbed=0.000010 joules=1->0
+M0_ARMOR charged hit=1 damage=10.0 absorbed=4.000000 joules=1000000->600000
+M0_ARMOR charged hit=2 damage=10.0 absorbed=4.000000 joules=600000->200000
+M0_ARMOR charged hit=3 damage=10.0 absorbed=2.000000 joules=200000->0
+M0_FE Mekanism_cube PASS initial=0 simIn=12000 afterSimIn=0 in=12000 afterIn=12000 simOut=12000 afterSimOut=12000 out=12000 end=0
+M0_FE Stargate_DHD PASS initial=0 simIn=12000 afterSimIn=0 in=12000 afterIn=12000 simOut=0 afterSimOut=12000 out=0 end=12000
+M0_CRAFT PASS recipe=mekanism:teleportation_core output=mekanism:teleportation_core count=1
+M0_CRAFT PASS recipe=mekanism:quantum_entangloporter output=mekanism:quantum_entangloporter count=1
+M0_CRAFT PASS recipe=mekaweapons:bow_limb output=mekaweapons:bow_limb count=1
+[10:31:55] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

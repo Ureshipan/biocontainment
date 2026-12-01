@@ -25,6 +25,10 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m2bowlimb")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> craft(context.getSource().getLevel(), 1, 2,
+                    List.of("minecraft:string", "minecraft:glass_pane"), "mekaweapons:bow_limb").isEmpty() ? 0 : 1));
         event.getDispatcher().register(literal("m2cdufe")
             .requires(source -> source.hasPermission(4))
             .executes(context -> verifyCdu(requireEnergy(context.getSource().getLevel(),
@@ -105,11 +109,15 @@ public final class CapabilityProbe {
     }
 
     private static ItemStack craft(ServerLevel level, List<String> ids, String wanted) {
+        return craft(level, 3, 3, ids, wanted);
+    }
+
+    private static ItemStack craft(ServerLevel level, int width, int height, List<String> ids, String wanted) {
         var items = new ArrayList<ItemStack>();
         for (String id : ids) {
             items.add(new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse(id))));
         }
-        CraftingInput input = CraftingInput.of(3, 3, items);
+        CraftingInput input = CraftingInput.of(width, height, items);
         var match = level.getRecipeManager().getRecipeFor(RecipeType.CRAFTING, input, level);
         ItemStack output = match.map(holder -> holder.value().assemble(input, level.registryAccess())).orElse(ItemStack.EMPTY);
         String outputId = BuiltInRegistries.ITEM.getKey(output.getItem()).toString();
