@@ -25,6 +25,9 @@ public final class CapabilityProbe {
     }
 
     private void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(literal("m3gearrecipes")
+            .requires(source -> source.hasPermission(4))
+            .executes(context -> checkGearRecipes(context.getSource().getLevel())));
         event.getDispatcher().register(literal("m2bowlimb")
             .requires(source -> source.hasPermission(4))
             .executes(context -> craft(context.getSource().getLevel(), 1, 2,
@@ -106,6 +109,26 @@ public final class CapabilityProbe {
         System.out.printf("M0_FE %s %s initial=%d simIn=%d afterSimIn=%d in=%d afterIn=%d simOut=%d afterSimOut=%d out=%d end=%d%n",
             name, pass ? "PASS" : "FAIL", initial, predictedReceive, afterSimReceive, received,
             afterReceive, predictedExtract, afterSimExtract, extracted, end);
+    }
+
+    private static int checkGearRecipes(ServerLevel level) {
+        String board = "nuclearsq:control_board_3_sqc";
+        String sheet = "mekanism:hdpe_sheet";
+        String circuit = "mekanism:ultimate_control_circuit";
+        String cell = "mekanism:basic_induction_cell";
+        var armor = java.util.Map.of(
+            "mekasuit_helmet", "netherite_helmet",
+            "mekasuit_bodyarmor", "netherite_chestplate",
+            "mekasuit_pants", "netherite_leggings",
+            "mekasuit_boots", "netherite_boots");
+        int crafted = 0;
+        for (String id : armor.keySet().stream().sorted().toList()) {
+            var ingredients = List.of(sheet, circuit, sheet, sheet, "minecraft:" + armor.get(id), sheet, board, cell, board);
+            if (!craft(level, ingredients, "mekanism:" + id).isEmpty()) crafted++;
+        }
+        var station = List.of(sheet, "minecraft:chest", sheet, circuit, "mekanism:steel_casing", circuit, sheet, board, sheet);
+        if (!craft(level, station, "mekanism:modification_station").isEmpty()) crafted++;
+        return crafted;
     }
 
     private static ItemStack craft(ServerLevel level, List<String> ids, String wanted) {

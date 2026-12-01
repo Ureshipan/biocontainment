@@ -1,0 +1,6 @@
+[11:01:58] [Server thread/INFO] [Mekanism: Extra Modules/]: Compat loaded: mekanism=true, mekanismtools=true, draconicevolution=false
+M0_CRAFT PASS recipe=mekanism:mekasuit_bodyarmor output=mekanism:mekasuit_bodyarmor count=1
+M0_CRAFT PASS recipe=mekanism:mekasuit_boots output=mekanism:mekasuit_boots count=1
+M0_CRAFT PASS recipe=mekanism:mekasuit_helmet output=mekanism:mekasuit_helmet count=1
+M0_CRAFT PASS recipe=mekanism:mekasuit_pants output=mekanism:mekasuit_pants count=1
+M0_CRAFT PASS recipe=mekanism:modification_station output=mekanism:modification_station count=1
